@@ -1,72 +1,63 @@
+# Изоҳ — Ўзбек тилининг изоҳли луғати
 
-<div align="center">
+Ўзбек тилидаги **35 491 сўз**нинг маъносини излаш ва ўрганиш учун мўлжалланган, интернетсиз ҳам ишлайдиган веб-илова (SPA / PWA).
 
-<img src="icons/icon-192.png" width="96" height="96" alt="Изоҳ">
+**[Очиш → abuyahyo.github.io/izoh](https://abuyahyo.github.io/izoh/)**
 
-# Изоҳ — Валюта ўзгартириш
+## Имкониятлар
 
-**Валюта /валюта алмаштириш тизими — амали ҳисоб-китоб**
+- **Тезкор қидирув** — 35 491 сўз ичидан керакли сўз ва унинг изоҳини топиш.
+- **Офлайн ишлаш** — `sw.js` (Service Worker) ва `manifest.json` ёрдамида браузерга ўрнатиб, интернетсиз фойдаланиш.
+- **Енгил интерфейс** — алоҳида фреймворкларсиз, тез юкланадиган оддий тузилиш.
 
-[**📖 Очиш → abuyahyo.github.io/izoh**](https://abuyahyo.github.io/izoh/)
+## Лойиҳа тузилиши
 
-</div>
+| Файл / папка | Вазифаси |
+| --- | --- |
+| `index.html` | Асосий веб-саҳифа |
+| `app.js` | Қидирув ва интерфейс мантиқи |
+| `style.css` | Саҳифа безаги ва мослашувчан дизайн |
+| `sw.js` | Офлайн кэшлаш (Service Worker) |
+| `manifest.json` | PWA созламалари |
+| `data/` | Луғат маълумотлари |
+| `build/` | Маълумотларни йиғиш / қайта ишлаш скриптлари |
+| `icons/` | Илова иконкалари |
+| `Izohli_Lugat_5jild.pdf` | Манба PDF материал (5 жилдли изоҳли луғат) |
 
----
-
-## ✨ Имкониятлар
-
-### 💱 Курслар
-- Валюта /валюта алмаштириш курслари — фаолиятда
-- Ҳар бир било учун аниқ ҳисоб-китоб
-
-### 🈺 Изоҳлар
-- Далтиизга изоҳлар ва қайдлар
-- Дунё ички нарсалар
-
----
-
-## 🚀 Ишга тушириш
+## Ишга тушириш
 
 ```bash
 git clone https://github.com/abuyahyo/izoh.git
 cd izoh
-# index.html браузерда очиш етади
+# Локал сервер орқали очиш тавсия этилади (masalan: npx serve .)
 ```
 
----
+## Манба
 
-## 🗂 Лойиҳа тузилиши
+Сўзлар ва изоҳлар репозиторийдаги `Izohli_Lugat_5jild.pdf` (5 жилдли ўзбек тилининг изоҳли луғати) асосида тайёрланган.
 
-| Файл | Вазифаси |
-|------|----------|
-| `index.html` | Бутун илова |
-| `icons/` | Иконкалар |
+## Ҳисса қўшиш
 
----
+Сўзларда ёки иловада хатолик топсангиз, [Issues](https://github.com/abuyahyo/izoh/issues) бўлимида хабар қолдиринг.
 
-## 🤝 Ҳисса қўшиш
+## English
 
-Хатолик топсангиз — [Issue](https://github.com/abuyahyo/izoh/issues) очанг.
+# Izoh — Explanatory Dictionary of the Uzbek Language
 
----
+An offline-capable single-page web application (PWA) for searching and exploring **35,491 Uzbek words** and their definitions.
 
-## 🇬🇧 English
-
-<div align="center">
-
-# Izoh — Notes & Explanations
-
-A compact tool for notes and clarifications: quick calculations with explanatory annotations, wrapped in a minimal interface.
-
-</div>
+**[Live Demo → abuyahyo.github.io/izoh](https://abuyahyo.github.io/izoh/)**
 
 ### Features
-- Quick calculation with inline notes/explanations
-- Minimal, fast single-page layout
 
-### Usage
+- Search across 35,491 Uzbek dictionary entries
+- Offline support via Service Worker (`sw.js`) and PWA manifest (`manifest.json`)
+- Lightweight vanilla HTML, CSS, and JavaScript architecture
+
+### Local Usage
+
 ```bash
 git clone https://github.com/abuyahyo/izoh.git
 cd izoh
-# open index.html in a browser
+# Serve the directory locally (for example: npx serve .)
 ```
