@@ -221,9 +221,9 @@ function renderNotFound(word) {
   return `
     <div class="not-found">
       <div class="nf-rule" aria-hidden="true">—</div>
-      <h1>Topilmadi</h1>
-      <p><strong>${esc(word)}</strong> so‘zi lug‘atda mavjud emas.</p>
-      <p style="margin-top:24px;"><a href="#/">Bosh sahifa</a></p>
+      <h1>${esc(toScript('Topilmadi'))}</h1>
+      <p><strong>${esc(toScript(word))}</strong> ${esc(toScript('so‘zi lug‘atda mavjud emas.'))}</p>
+      <p style="margin-top:24px;"><a href="#/">${esc(toScript('Bosh sahifa'))}</a></p>
     </div>
   `;
 }
@@ -299,9 +299,9 @@ function renderWord(rec) {
       <h1>${esc(wd)}</h1>
       ${pos ? `<p class="pos">${esc(pos)}</p>` : ''}
       ${etymHtml}
-      ${meaningsHtml || '<p style="color:#78716c;">Bu so‘z uchun izoh hali kiritilmagan.</p>'}
-      ${idiomsHtml}${synonyms ? `<div class="synonyms"><b>Sinonimlari:</b> ${esc(synonyms)}</div>` : ''}
-      ${antonyms ? `<div class="antonyms"><b>Antonimlari:</b> ${esc(antonyms)}</div>` : ''}
+      ${meaningsHtml || `<p style="color:#78716c;">${esc(toScript('Bu so‘z uchun izoh hali kiritilmagan.'))}</p>`}
+      ${idiomsHtml}${synonyms ? `<div class="synonyms"><b>${esc(toScript('Sinonimlari:'))}</b> ${esc(synonyms)}</div>` : ''}
+      ${antonyms ? `<div class="antonyms"><b>${esc(toScript('Antonimlari:'))}</b> ${esc(antonyms)}</div>` : ''}
     </article>
   `;
 }
@@ -525,6 +525,10 @@ function setupScript() {
     const isKiril = SCRIPT === 'kiril';
     if (label) label.textContent = isKiril ? 'Kirill' : 'Lotin';
     if (indicator) indicator.textContent = isKiril ? 'Ў' : "O'";
+    const logoText = document.querySelector('.logo-text');
+    if (logoText) logoText.innerHTML = isKiril ? 'Ўзбек тилининг<br>изоҳли луғати' : 'O‘zbek tilining<br>izohli lug‘ati';
+    const searchEl = document.getElementById('search');
+    if (searchEl) searchEl.placeholder = isKiril ? 'Сўзларни қидиринг (лотин ёки кирилл)…' : 'So‘zlarni qidiring (lotin yoki kirill)…';
     route();
   }
 
