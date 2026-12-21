@@ -177,3 +177,11 @@ C:\Users\abu_y\izoh\
 - Kyrill->Lotin konvertori app.js:55-79 dagi CYR_MAP ga mos bo'lishi kerak
 - SW yangilanishi uchun build_sw.py ishga tushirilishi shart (hozir data fayllarni ham hash qiladi)
 - `parse_5vol.py` da `extract_etymology_full()` birinchi `[` dan keyin birinchi `]` yoki `|` ni qidiradi (re.DOTALL). `^` bilan boshlanish sharti bor — bu POS dan keyin kelgan `[` larni topolmasligi mumkin, lekin hozirgi flow da `[` har doim text_start boshida.
+
+
+## Tozalash ishlari (2026-12-21)
+- [x] **17. Dublikatlarni birlashtirish (`build/dedup.py`)**: `'`/`‘`/`’`/`ъ` va katta/kichik harf farqlari sababli hosil bo'lgan **2,419 ta** dublikat birlashtirildi (4 ta `ab` qisqartma juftligi saqlandi; 632 ta etimologiya va 22 ta sinonim/antonim asosiy yozuvlarga ko'chirildi). Jami: **50,228 so'z**.
+- [x] **18. Etimologiyalarni tozalash (`build/clean_etym.py`)**: **3,007 ta** etimologiya tozalandi (qisqartmalar yoyildi, HTML teglar va `Turkum:...` qoldiqlari hamda buzilgan OCR belgilari olib tashlandi; 23 ta bo'sh axlat o'chirildi; `<`, `+` va haqiqiy arabcha yozuvlar saqlandi).
+- [x] **19. Ta'rif va misollarni tozalash (`build/clean_defs.py`)**: **18,134 ta** `
+` qator uzilishli maydon tozalandi, **47 ta** so'z turkumi `part_of_speech` ga ko'chirildi.
+- [x] **20. Service Worker**: `build/build_sw.py` qayta ishga tushirildi (`CACHE_VERSION = befa88bbcce4`).

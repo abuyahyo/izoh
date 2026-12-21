@@ -1,12 +1,12 @@
 # Изоҳ — Ўзбек тилининг изоҳли луғати
 
-Ўзбек тилидаги **35 491 сўз**нинг маъносини излаш ва ўрганиш учун мўлжалланган, интернетсиз ҳам ишлайдиган веб-илова (SPA / PWA).
+Ўзбек тилидаги **50 228 сўз**нинг маъносини излаш ва ўрганиш учун мўлжалланган, интернетсиз ҳам ишлайдиган веб-илова (SPA / PWA).
 
 **[Очиш → abuyahyo.github.io/izoh](https://abuyahyo.github.io/izoh/)**
 
 ## Имкониятлар
 
-- **Тезкор қидирув** — 35 491 сўз ичидан керакли сўз ва унинг изоҳини топиш.
+- **Тезкор қидирув** — 50 228 сўз ичидан керакли сўз ва унинг изоҳини топиш.
 - **Офлайн ишлаш** — `sw.js` (Service Worker) ва `manifest.json` ёрдамида браузерга ўрнатиб, интернетсиз фойдаланиш.
 - **Енгил интерфейс** — алоҳида фреймворкларсиз, тез юкланадиган оддий тузилиш.
 
@@ -44,13 +44,13 @@ cd izoh
 
 # Izoh — Explanatory Dictionary of the Uzbek Language
 
-An offline-capable single-page web application (PWA) for searching and exploring **35,491 Uzbek words** and their definitions.
+An offline-capable single-page web application (PWA) for searching and exploring **50,228 Uzbek words** and their definitions.
 
 **[Live Demo → abuyahyo.github.io/izoh](https://abuyahyo.github.io/izoh/)**
 
 ### Features
 
-- Search across 35,491 Uzbek dictionary entries
+- Search across 50,228 Uzbek dictionary entries
 - Offline support via Service Worker (`sw.js`) and PWA manifest (`manifest.json`)
 - Lightweight vanilla HTML, CSS, and JavaScript architecture
 
