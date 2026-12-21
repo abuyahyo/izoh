@@ -204,7 +204,7 @@ function splitDefMarker(def) {
 function renderHome() {
   const title = toScript('Izoh');
   const sub = toScript('O‘zbek tilining izohli lug‘ati');
-  const meta = toScript('50 228 so‘z · oflayn ishlaydi');
+  const meta = toScript('49 930 so‘z · oflayn ishlaydi');
   const hint = toScript('Qidirish uchun yuqoridagi maydonga so‘z yozing');
   return `
     <section class="home-editorial">

@@ -2,27 +2,27 @@
   {
     "letter": "A",
     "file": "A.json",
-    "count": 2563
+    "count": 2536
   },
   {
     "letter": "B",
     "file": "B.json",
-    "count": 4096
+    "count": 4070
   },
   {
     "letter": "Ch",
     "file": "Ch.json",
-    "count": 1667
+    "count": 1654
   },
   {
     "letter": "D",
     "file": "D.json",
-    "count": 2049
+    "count": 2027
   },
   {
     "letter": "E",
     "file": "E.json",
-    "count": 1096
+    "count": 1081
   },
   {
     "letter": "F",
@@ -32,111 +32,111 @@
   {
     "letter": "G",
     "file": "G.json",
-    "count": 1234
+    "count": 1227
   },
   {
     "letter": "G'",
     "file": "G_.json",
-    "count": 796
+    "count": 790
   },
   {
     "letter": "H",
     "file": "H.json",
-    "count": 1275
+    "count": 1270
   },
   {
     "letter": "I",
     "file": "I.json",
-    "count": 1705
+    "count": 1698
   },
   {
     "letter": "J",
     "file": "J.json",
-    "count": 991
+    "count": 979
   },
   {
     "letter": "K",
     "file": "K.json",
-    "count": 2890
+    "count": 2878
   },
   {
     "letter": "L",
     "file": "L.json",
-    "count": 696
+    "count": 688
   },
   {
     "letter": "M",
     "file": "M.json",
-    "count": 2581
+    "count": 2570
   },
   {
     "letter": "N",
     "file": "N.json",
-    "count": 1172
+    "count": 1169
   },
   {
     "letter": "O",
     "file": "O.json",
-    "count": 1798
+    "count": 1789
   },
   {
     "letter": "O'",
     "file": "O_.json",
-    "count": 872
+    "count": 868
   },
   {
     "letter": "P",
     "file": "P.json",
-    "count": 2009
+    "count": 2001
   },
   {
     "letter": "Q",
     "file": "Q.json",
-    "count": 3324
+    "count": 3318
   },
   {
     "letter": "R",
     "file": "R.json",
-    "count": 1152
+    "count": 1145
   },
   {
     "letter": "S",
     "file": "S.json",
-    "count": 3758
+    "count": 3744
   },
   {
     "letter": "Sh",
     "file": "Sh.json",
-    "count": 1510
+    "count": 1487
   },
   {
     "letter": "T",
     "file": "T.json",
-    "count": 4505
+    "count": 4477
   },
   {
     "letter": "U",
     "file": "U.json",
-    "count": 1007
+    "count": 1003
   },
   {
     "letter": "V",
     "file": "V.json",
-    "count": 809
+    "count": 804
   },
   {
     "letter": "X",
     "file": "X.json",
-    "count": 1153
+    "count": 1148
   },
   {
     "letter": "Y",
     "file": "Y.json",
-    "count": 2011
+    "count": 2004
   },
   {
     "letter": "Z",
     "file": "Z.json",
-    "count": 710
+    "count": 706
   }
 ]
