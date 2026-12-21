@@ -31,7 +31,7 @@ async function loadIndex() {
   if (INDEX.length) return;
   const r = await fetch(DATA + 'index.json');
   INDEX = await r.json();
-  INDEX_LOWER = INDEX.map(w => cyrToLat(w).toLocaleLowerCase('uz'));
+  INDEX_LOWER = INDEX.map(w => normSearch(w));
 }
 
 async function loadLetter(letter) {
@@ -43,12 +43,16 @@ async function loadLetter(letter) {
   return LOADING_LETTER[letter];
 }
 
+function normSearch(s) {
+  return cyrToLat(s || '').replace(/[\u2018\u2019\u02bb\u02bc`]/g, "'").toLocaleLowerCase('uz');
+}
+
 async function findWord(word) {
   const w = cyrToLat(word);
   const letter = letterOf(w);
   const recs = await loadLetter(letter);
-  const wLower = w.toLocaleLowerCase('uz');
-  return recs.find(r => cyrToLat(r.word || '').toLocaleLowerCase('uz') === wLower) || null;
+  const wLower = normSearch(w);
+  return recs.find(r => normSearch(r.word) === wLower) || null;
 }
 
 // === Script toggle ===
@@ -232,8 +236,9 @@ function renderWord(rec) {
 
   const pos = rec.part_of_speech ? toScript(rec.part_of_speech) : '';
   const etym = rec.etymology ? toScript(expandEtym(rec.etymology)) : '';
-  const synonyms = rec.synonyms ? toScript(rec.synonyms) : '';
-  const antonyms = rec.antonyms ? toScript(rec.antonyms) : '';
+  const fmtList = v => Array.isArray(v) ? v.join(', ') : (v || '');
+  const synonyms = fmtList(rec.synonyms) ? toScript(fmtList(rec.synonyms)) : '';
+  const antonyms = fmtList(rec.antonyms) ? toScript(fmtList(rec.antonyms)) : '';
 
   return `
     <article class="word-page">
@@ -299,7 +304,7 @@ function setupSearch() {
     if (!matches.length) { hide(); return; }
     currentSuggestions = matches;
     list.innerHTML = matches.map((w, i) =>
-      `<li data-word="${esc(w)}" data-idx="${i}">${esc(w)}</li>`
+      `<li data-word="${esc(w)}" data-idx="${i}">${esc(toScript(w))}</li>`
     ).join('');
     list.hidden = false;
     activeIdx = -1;
@@ -307,7 +312,7 @@ function setupSearch() {
 
   function search(query) {
     if (!INDEX.length) return [];
-    const q = cyrToLat(query.trim()).toLocaleLowerCase('uz');
+    const q = normSearch(query.trim());
     if (!q) return [];
     const exact = [];
     const prefix = [];
