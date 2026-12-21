@@ -274,7 +274,22 @@ function renderWord(rec) {
   ` : '';
 
   const pos = rec.part_of_speech ? toScript(rec.part_of_speech) : '';
-  const etym = rec.etymology ? toScript(expandEtym(rec.etymology)) : '';
+  const formatEtymHtml = (raw) => {
+    const expanded = expandEtym(raw || '');
+    if (!expanded) return '';
+    let html = esc(toScript(expanded));
+    html = html.replace(/[\u0600-\u06FF]+(?:\s+[\u0600-\u06FF]+)*/g, '<bdi dir="rtl" lang="ar" class="etym-ar">$&</bdi>');
+    html = html.replace(/(?<![\p{L}])(fors-tojikcha|форс-тожикча|arabcha|арабча|forscha|форсча|lotincha|лотинча|yunoncha|юнонча|ruscha|русча|turkcha|туркча|inglizcha|инглизча|nemischa|немисча|fransuzcha|французча|italyancha|италянча|ispancha|испанча|tojikcha|тожикча|sanskritcha|санскритча|mongolcha|монголча|xitoycha|хитойча|yaponcha|японча)(?![\p{L}])/giu, '<span class="etym-lang">$1</span>');
+    return html;
+  };
+  const etymRaw = rec.etymology ? expandEtym(rec.etymology) : '';
+  const etymBody = etymRaw ? formatEtymHtml(rec.etymology) : '';
+  const etymLabel = esc(toScript('Kelib chiqishi'));
+  const etymHtml = etymBody ? (
+    etymRaw.length > 220
+      ? `<details class="etymology etym-long"><summary class="etym-label">${etymLabel} <span class="etym-more">· ${esc(toScript('batafsil'))}</span></summary><p class="etym-body">${etymBody}</p></details>`
+      : `<div class="etymology"><span class="etym-label">${etymLabel}:</span> <span class="etym-body">${etymBody}</span></div>`
+  ) : '';
   const fmtList = v => Array.isArray(v) ? v.join(', ') : (v || '');
   const synonyms = fmtList(rec.synonyms) ? toScript(fmtList(rec.synonyms)) : '';
   const antonyms = fmtList(rec.antonyms) ? toScript(fmtList(rec.antonyms)) : '';
@@ -283,7 +298,7 @@ function renderWord(rec) {
     <article class="word-page">
       <h1>${esc(wd)}</h1>
       ${pos ? `<p class="pos">${esc(pos)}</p>` : ''}
-      ${etym ? `<p class="etymology">${esc(etym)}</p>` : ''}
+      ${etymHtml}
       ${meaningsHtml || '<p style="color:#78716c;">Bu so‘z uchun izoh hali kiritilmagan.</p>'}
       ${idiomsHtml}${synonyms ? `<div class="synonyms"><b>Sinonimlari:</b> ${esc(synonyms)}</div>` : ''}
       ${antonyms ? `<div class="antonyms"><b>Antonimlari:</b> ${esc(antonyms)}</div>` : ''}

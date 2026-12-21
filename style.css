@@ -831,3 +831,73 @@ header {
   color: var(--gold);
   margin-bottom: 8px;
 }
+
+/* === Etymology Refinement === */
+.etymology {
+  margin: 0.75rem 0 1.1rem;
+  padding: 0.55rem 0.85rem;
+  background: color-mix(in srgb, var(--surface) 75%, transparent);
+  border-left: 2px solid var(--gold);
+  border-radius: 0 4px 4px 0;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.etym-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+}
+
+.etym-lang {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.etym-ar {
+  font-size: 1.12em;
+  color: var(--ink);
+  unicode-bidi: isolate;
+  padding: 0 2px;
+}
+
+.etym-body {
+  margin: 0;
+}
+
+details.etym-long summary.etym-label {
+  cursor: pointer;
+  list-style: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  user-select: none;
+}
+
+details.etym-long summary.etym-label::-webkit-details-marker {
+  display: none;
+}
+
+details.etym-long summary.etym-label::before {
+  content: '▸';
+  font-size: 0.85em;
+  transition: transform 0.15s ease;
+}
+
+details.etym-long[open] summary.etym-label::before {
+  transform: rotate(90deg);
+}
+
+details.etym-long[open] .etym-body {
+  margin-top: 0.45rem;
+}
+
+.etym-more {
+  text-transform: none;
+  letter-spacing: 0;
+  font-weight: 400;
+  opacity: 0.85;
+}
