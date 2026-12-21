@@ -554,3 +554,143 @@ details.idioms[open] > summary.idioms-title::before {
 .idioms-list {
   margin-top: 0.75rem;
 }
+
+/* === Izoh Editorial Theme === */
+:root {
+  --bg: #F7F3EB;
+  --surface: #EFE9DD;
+  --ink: #1F1B16;
+  --muted: #6B5E4E;
+  --rule: #DDD5C7;
+  --accent: #1E4D45;
+  --gold: #B0894F;
+  --serif: Georgia, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", serif;
+}
+
+[data-theme="dark"] {
+  --bg: #161411;
+  --surface: #211D19;
+  --ink: #EDE6D8;
+  --muted: #A69A87;
+  --rule: #322C25;
+  --accent: #8AB9AC;
+  --gold: #C8A165;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+}
+
+a { color: var(--accent); }
+
+header {
+  background: var(--bg);
+  border-bottom: 1px solid var(--rule);
+}
+
+.logo-text {
+  font-family: var(--serif);
+  color: var(--ink);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+#search {
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+}
+
+#search:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 18%, transparent);
+}
+
+#suggestions {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  box-shadow: 0 6px 20px rgba(31, 27, 22, 0.08);
+}
+
+[data-theme="dark"] #suggestions {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+#suggestions li.active,
+#suggestions li:hover {
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  color: var(--ink);
+}
+
+.word-page h1 {
+  font-family: var(--serif);
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.pos {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.etymology {
+  color: var(--muted);
+  border-left: 2px solid var(--gold);
+  padding-left: 0.7rem;
+}
+
+.meaning-num {
+  color: var(--accent);
+  font-family: var(--serif);
+  font-weight: 700;
+}
+
+.marker {
+  color: var(--accent);
+  font-style: italic;
+}
+
+.examples {
+  border-left-color: var(--rule);
+  color: var(--muted);
+}
+
+.ex-source {
+  color: var(--muted);
+  opacity: 0.85;
+}
+
+.idioms {
+  border-top-color: var(--rule);
+}
+
+.idioms-title {
+  color: var(--accent);
+  font-family: var(--serif);
+  letter-spacing: 0.03em;
+}
+
+.settings-panel {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+}
+
+.letter-chip,
+.letter-btn {
+  border-color: var(--rule);
+  color: var(--ink);
+}
+
+.letter-chip:hover,
+.letter-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}

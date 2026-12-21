@@ -1,47 +1,66 @@
-"""Generate PWA icons (PNG) from the izoh.uz-style book logo."""
+"""Generate original Izoh PWA icons (bookbinding teal + serif 'I.' monogram)."""
 from PIL import Image, ImageDraw
 import pathlib
 
-OUT = pathlib.Path(r"C:\izoh\icons")
+OUT = pathlib.Path(__file__).resolve().parent.parent / "icons"
 OUT.mkdir(parents=True, exist_ok=True)
 
-# Colors from izoh.uz logo
-BROWN = (165, 42, 42)
-TAN = (242, 200, 162)
+TEAL = (30, 77, 69)       # #1E4D45 — deep bookbinding teal
+CREAM = (247, 243, 235)   # #F7F3EB — archival paper cream
+GOLD = (200, 161, 101)    # #C8A165 — subtle bookmark gold
 
 
 def draw_icon(size: int, maskable: bool = False) -> Image.Image:
-    """Draw the brown-square book icon at given size."""
-    img = Image.new("RGBA", (size, size), (0, 0, 0, 0))
+    # Draw at 4x resolution for crisp anti-aliased edges
+    S = size * 4
+    img = Image.new("RGBA", (S, S), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
 
     if maskable:
-        # Maskable: brown fills whole square (safe-zone friendly)
-        d.rectangle([(0, 0), (size, size)], fill=BROWN)
-        # Lines are smaller (centered within 80% safe zone)
-        inset = int(size * 0.20)
+        d.rectangle([(0, 0), (S, S)], fill=TEAL)
+        scale = 0.72
     else:
-        # Regular: rounded square
-        radius = int(size * 0.15)
-        d.rounded_rectangle([(0, 0), (size, size)], radius=radius, fill=BROWN)
-        inset = int(size * 0.22)
+        r = int(S * 0.18)
+        d.rounded_rectangle([(0, 0), (S, S)], radius=r, fill=TEAL)
+        scale = 1.0
 
-    # Book lines (4 horizontal bars of varying widths)
-    w = size - 2 * inset
-    y = inset
-    bar_h = max(2, int(size * 0.07))
-    gap = max(2, int(size * 0.05))
+    # Subtle inner binding frame (skip on tiny favicons <= 32px)
+    if size >= 180:
+        pad = int(S * (0.20 if maskable else 0.10))
+        bw = max(2, int(S * 0.012))
+        d.rounded_rectangle(
+            [(pad, pad), (S - pad, S - pad)],
+            radius=int(S * 0.08),
+            outline=GOLD + (140,),
+            width=bw,
+        )
 
-    # 4 lines like izoh.uz logo: full, half, full, 80%
-    widths = [1.0, 0.55, 1.0, 0.85]
-    bar_heights = [int(size * 0.10), bar_h, bar_h, bar_h]
+    cx = S * (0.46 if size >= 32 else 0.50)
+    cy = S * 0.50
 
-    for i, (frac, h) in enumerate(zip(widths, bar_heights)):
-        bw = int(w * frac)
-        d.rectangle([(inset, y), (inset + bw, y + h)], fill=TAN)
-        y += h + gap
+    # Classic serif 'I' geometry
+    h = S * 0.50 * scale
+    stem_w = max(2, S * 0.105 * scale)
+    serif_w = S * 0.28 * scale
+    serif_h = max(2, S * 0.055 * scale)
 
-    return img
+    top = cy - h / 2
+    bot = cy + h / 2
+
+    # Vertical stem
+    d.rectangle([cx - stem_w / 2, top + serif_h * 0.4, cx + stem_w / 2, bot - serif_h * 0.4], fill=CREAM)
+    # Top & bottom serifs
+    d.rectangle([cx - serif_w / 2, top, cx + serif_w / 2, top + serif_h], fill=CREAM)
+    d.rectangle([cx - serif_w / 2, bot - serif_h, cx + serif_w / 2, bot], fill=CREAM)
+
+    # Warm gold period dot ('I.') for dictionary mark
+    if size >= 32:
+        dot_r = S * 0.048 * scale
+        dot_x = cx + serif_w * 0.52 + dot_r * 0.55
+        dot_y = bot - dot_r
+        d.ellipse([dot_x - dot_r, dot_y - dot_r, dot_x + dot_r, dot_y + dot_r], fill=GOLD)
+
+    return img.resize((size, size), Image.Resampling.LANCZOS)
 
 
 def main():
