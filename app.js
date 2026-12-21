@@ -246,15 +246,19 @@ function renderWord(rec) {
 
   const idioms = rec.idioms || [];
   const idiomsHtml = idioms.length ? `
-    <section class="idioms">
-      <h2 class="idioms-title">${esc(toScript('Iboralar'))}</h2>
-      ${idioms.map(id => `
-        <div class="idiom">
-          <p class="idiom-def"><b>${esc(toScript(id.phrase || ''))}</b>${id.definition ? ` — ${esc(toScript(id.definition))}` : ''}</p>
-          ${fmtExamples(id.examples)}
-        </div>
-      `).join('')}
-    </section>
+    <details class="idioms"${idioms.length <= 8 ? ' open' : ''}>
+      <summary class="idioms-title">${esc(toScript('Iboralar'))} <span class="idioms-count">(${idioms.length})</span></summary>
+      <div class="idioms-list">
+        ${idioms.map(id => {
+          const idDef = (id.definition || '').trim();
+          const { marker: idM, rest: idRest } = idDef ? splitDefMarker(idDef) : { marker: '', rest: '' };
+          return `<div class="idiom">
+            <p class="idiom-def"><b>${esc(toScript(id.phrase || ''))}</b>${idDef ? ` — ${idM ? `<span class="marker">${esc(toScript(idM))}</span>` : ''}${esc(toScript(idRest))}` : ''}</p>
+            ${fmtExamples(id.examples)}
+          </div>`;
+        }).join('')}
+      </div>
+    </details>
   ` : '';
 
   const pos = rec.part_of_speech ? toScript(rec.part_of_speech) : '';

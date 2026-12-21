@@ -521,3 +521,36 @@ footer {
 [data-theme="dark"] .idioms-title {
   color: #a8a29e;
 }
+
+/* === Collapsible Idioms === */
+summary.idioms-title {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  user-select: none;
+}
+
+summary.idioms-title::-webkit-details-marker {
+  display: none;
+}
+
+summary.idioms-title::before {
+  content: '▸';
+  font-size: 0.85em;
+  transition: transform 0.15s ease;
+}
+
+details.idioms[open] > summary.idioms-title::before {
+  transform: rotate(90deg);
+}
+
+.idioms-count {
+  font-weight: 500;
+  opacity: 0.75;
+}
+
+.idioms-list {
+  margin-top: 0.75rem;
+}
