@@ -694,3 +694,140 @@ header {
   border-color: var(--accent);
   color: var(--accent);
 }
+
+/* === Header Ergonomics & Home Layout === */
+.header-inner {
+  padding: 12px 16px 14px;
+  gap: 10px 8px;
+}
+
+.logo {
+  gap: 10px;
+}
+
+.logo-text,
+[data-theme="dark"] .logo-text {
+  color: var(--ink);
+  font-size: 14.5px;
+  line-height: 1.2;
+}
+
+.random-btn {
+  margin-left: auto;
+  order: 1;
+}
+
+.settings-wrap {
+  order: 2;
+}
+
+.search-wrap {
+  order: 3;
+}
+
+@media (min-width: 720px) {
+  .search-wrap { order: 1; margin: 0 12px; }
+  .random-btn { margin-left: 0; order: 2; }
+  .settings-wrap { order: 3; }
+}
+
+.random-btn,
+.settings-btn,
+[data-theme="dark"] .random-btn,
+[data-theme="dark"] .settings-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 6px;
+  color: var(--muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.random-btn:hover,
+.settings-btn:hover,
+.settings-btn.active,
+[data-theme="dark"] .random-btn:hover,
+[data-theme="dark"] .settings-btn:hover,
+[data-theme="dark"] .settings-btn.active {
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+  color: var(--accent);
+}
+
+#search {
+  height: 46px;
+  font-size: 15.5px;
+  padding-left: 14px;
+  padding-right: 44px;
+}
+
+#search::placeholder {
+  color: var(--muted);
+  opacity: 0.78;
+}
+
+#search-btn {
+  color: var(--muted);
+  width: 40px;
+  height: 40px;
+}
+
+#search-btn:hover {
+  color: var(--accent);
+}
+
+/* Minimal Editorial Home Screen */
+.home-editorial {
+  max-width: 420px;
+  margin: 18vh auto 0;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.home-title {
+  font-family: var(--serif);
+  font-size: 2.35rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--accent);
+  margin: 0;
+}
+
+.home-rule {
+  width: 34px;
+  height: 2px;
+  background: var(--gold);
+  margin: 14px auto;
+  border-radius: 1px;
+}
+
+.home-sub {
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  color: var(--ink);
+  margin: 0 0 6px;
+}
+
+.home-meta {
+  font-size: 0.85rem;
+  color: var(--muted);
+  letter-spacing: 0.02em;
+  margin: 0 0 20px;
+}
+
+.home-hint {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 0.92rem;
+  color: var(--muted);
+  opacity: 0.85;
+  margin: 0;
+}
+
+.nf-rule {
+  font-family: var(--serif);
+  font-size: 1.8rem;
+  color: var(--gold);
+  margin-bottom: 8px;
+}

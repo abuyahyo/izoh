@@ -202,13 +202,25 @@ function splitDefMarker(def) {
 
 // === Renderers ===
 function renderHome() {
-  return '';
+  const title = toScript('Izoh');
+  const sub = toScript('O‘zbek tilining izohli lug‘ati');
+  const meta = toScript('50 228 so‘z · oflayn ishlaydi');
+  const hint = toScript('Qidirish uchun yuqoridagi maydonga so‘z yozing');
+  return `
+    <section class="home-editorial">
+      <h1 class="home-title">${esc(title)}</h1>
+      <div class="home-rule" aria-hidden="true"></div>
+      <p class="home-sub">${esc(sub)}</p>
+      <p class="home-meta">${esc(meta)}</p>
+      <p class="home-hint">${esc(hint)}</p>
+    </section>
+  `;
 }
 
 function renderNotFound(word) {
   return `
     <div class="not-found">
-      <div class="icon">📭</div>
+      <div class="nf-rule" aria-hidden="true">—</div>
       <h1>Topilmadi</h1>
       <p><strong>${esc(word)}</strong> so‘zi lug‘atda mavjud emas.</p>
       <p style="margin-top:24px;"><a href="#/">Bosh sahifa</a></p>
