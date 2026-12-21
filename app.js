@@ -225,14 +225,37 @@ function renderWord(rec) {
 
   const meanings = rec.meanings || [];
   const multi = meanings.length > 1;
+  const fmtExamples = (list) => {
+    if (!Array.isArray(list) || !list.length) return '';
+    return `<ul class="examples">${list.filter(ex => ex && ex.text).map(ex =>
+      `<li><span class="ex-text">${esc(toScript(ex.text))}</span>${ex.source ? `<span class="ex-source"> — ${esc(toScript(ex.source))}</span>` : ''}</li>`
+    ).join('')}</ul>`;
+  };
+
   const meaningsHtml = meanings.map((m, i) => {
     const def = (m.definition || '').replace(/^\s*\d+\.\s*/, '');
     const { marker, rest } = splitDefMarker(def);
     return `<div class="meaning">
       ${multi ? `<span class="meaning-num">${i + 1}</span>` : ''}
-      <p class="meaning-def">${marker ? `<span class="marker">${esc(toScript(marker))}</span>` : ''}${esc(toScript(rest))}</p>
+      <div class="meaning-body">
+        <p class="meaning-def">${marker ? `<span class="marker">${esc(toScript(marker))}</span>` : ''}${esc(toScript(rest))}</p>
+        ${fmtExamples(m.examples)}
+      </div>
     </div>`;
   }).join('');
+
+  const idioms = rec.idioms || [];
+  const idiomsHtml = idioms.length ? `
+    <section class="idioms">
+      <h2 class="idioms-title">${esc(toScript('Iboralar'))}</h2>
+      ${idioms.map(id => `
+        <div class="idiom">
+          <p class="idiom-def"><b>${esc(toScript(id.phrase ert{}ert{} ''))}</b>${id.definition ? ` — ${esc(toScript(id.definition))}` : ''}</p>
+          ${fmtExamples(id.examples)}
+        </div>
+      `).join('')}
+    </section>
+  ` : '';
 
   const pos = rec.part_of_speech ? toScript(rec.part_of_speech) : '';
   const etym = rec.etymology ? toScript(expandEtym(rec.etymology)) : '';
@@ -246,7 +269,7 @@ function renderWord(rec) {
       ${pos ? `<p class="pos">${esc(pos)}</p>` : ''}
       ${etym ? `<p class="etymology">${esc(etym)}</p>` : ''}
       ${meaningsHtml || '<p style="color:#78716c;">Bu so‘z uchun izoh hali kiritilmagan.</p>'}
-      ${synonyms ? `<div class="synonyms"><b>Sinonimlari:</b> ${esc(synonyms)}</div>` : ''}
+      ${idiomsHtml}${synonyms ? `<div class="synonyms"><b>Sinonimlari:</b> ${esc(synonyms)}</div>` : ''}
       ${antonyms ? `<div class="antonyms"><b>Antonimlari:</b> ${esc(antonyms)}</div>` : ''}
     </article>
   `;
