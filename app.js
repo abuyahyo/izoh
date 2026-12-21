@@ -250,7 +250,7 @@ function renderWord(rec) {
       <h2 class="idioms-title">${esc(toScript('Iboralar'))}</h2>
       ${idioms.map(id => `
         <div class="idiom">
-          <p class="idiom-def"><b>${esc(toScript(id.phrase ert{}ert{} ''))}</b>${id.definition ? ` — ${esc(toScript(id.definition))}` : ''}</p>
+          <p class="idiom-def"><b>${esc(toScript(id.phrase || ''))}</b>${id.definition ? ` — ${esc(toScript(id.definition))}` : ''}</p>
           ${fmtExamples(id.examples)}
         </div>
       `).join('')}
