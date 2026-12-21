@@ -901,3 +901,25 @@ details.etym-long[open] .etym-body {
   font-weight: 400;
   opacity: 0.85;
 }
+
+/* === Homonym Superscript & Bar Color === */
+.homonym {
+  font-size: 0.48em;
+  font-weight: 700;
+  color: var(--accent);
+  margin-left: 0.22em;
+  letter-spacing: 0.04em;
+  vertical-align: super;
+  line-height: 0;
+}
+
+#suggestions .homonym {
+  font-size: 0.72em;
+}
+
+.word-page h1::after,
+[data-theme="dark"] .word-page h1::after,
+.word-page .pos::before,
+.word-page .divider {
+  background: var(--gold) !important;
+}

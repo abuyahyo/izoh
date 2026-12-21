@@ -232,6 +232,13 @@ function toScript(s) {
   return SCRIPT === 'kiril' ? latToCyr(s) : s;
 }
 
+function fmtHeadwordHtml(word) {
+  const txt = toScript(word || '');
+  const m = txt.match(/^(.*?)\s+(i|ii|iii|iv|v|I|II|III|IV|V)$/);
+  if (!m) return esc(txt);
+  return `${esc(m[1])}<sup class="homonym">${m[2].toUpperCase()}</sup>`;
+}
+
 function renderWord(rec) {
   const wd = toScript(rec.word);
 
@@ -296,7 +303,7 @@ function renderWord(rec) {
 
   return `
     <article class="word-page">
-      <h1>${esc(wd)}</h1>
+      <h1>${fmtHeadwordHtml(rec.word)}</h1>
       ${pos ? `<p class="pos">${esc(pos)}</p>` : ''}
       ${etymHtml}
       ${meaningsHtml || `<p style="color:#78716c;">${esc(toScript('Bu so‘z uchun izoh hali kiritilmagan.'))}</p>`}
@@ -358,7 +365,7 @@ function setupSearch() {
     if (!matches.length) { hide(); return; }
     currentSuggestions = matches;
     list.innerHTML = matches.map((w, i) =>
-      `<li data-word="${esc(w)}" data-idx="${i}">${esc(toScript(w))}</li>`
+      `<li data-word="${esc(w)}" data-idx="${i}">${fmtHeadwordHtml(w)}</li>`
     ).join('');
     list.hidden = false;
     activeIdx = -1;
