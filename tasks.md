@@ -185,3 +185,10 @@ C:\Users\abu_y\izoh\
 - [x] **19. Ta'rif va misollarni tozalash (`build/clean_defs.py`)**: **18,134 ta** `
 ` qator uzilishli maydon tozalandi, **47 ta** so'z turkumi `part_of_speech` ga ko'chirildi.
 - [x] **20. Service Worker**: `build/build_sw.py` qayta ishga tushirildi (`CACHE_VERSION = befa88bbcce4`).
+
+## Dizayn, UX va yakuniy tozalash (2026-12-21)
+- [x] **21. Qidiruv va metama'lumotlar** (`20a14ee`, `29ba645`): `index.html` va `manifest.json` 50,228 so'zga yangilandi; `build/` dan 4 ta eski debug/test skript olib tashlandi; apostrof normalizatsiyasi (`'`, `‘`, `’`, `ʻ`) va Kirillcha qidiruv takliflari tuzatildi.
+- [x] **22. Misollar va iboralar** (`eb140bd`, `89bea43`, `f7ba398`): `renderWord()` ga misollar va yig'iladigan «Iboralar (N)» hamda `.marker` qo'llab-quvvatlovi qo'shildi; 7 ta vergulli ibora xatosi tuzatildi; sozlamalar tugmasi tishli g'ildirak ikonasiga almashtirildi.
+- [x] **23. Yangi original dizayn va ikonka** (`b488bf2`, `126e7bd`): `izoh.uz` uslubi o'rniga arxiv qog'oz (`#F7F3EB`) va kitob muqovasi ko'k-yashili (`#1E4D45`) asosidagi bosma lug'at dizayni hamda **`I.`** serif monogramma ikonkasi (`build/make_icons.py`); header ergonomikasi va minimal bosh sahifa.
+- [x] **24. Etimologiya ko'rinishi** (`5470664`): `Kelib chiqishi` yorlig'i, manba til ajratishi, arabcha so'zlar uchun `<bdi dir="rtl" lang="ar">`, 220+ belgili etimologiyalar uchun yig'iladigan blok.
+- [x] **25. Yakuniy tozalash**: `data/` dagi `{{` qoldiqlari tozalandi, bazada fonetik транскрипциялар yo'qligi tasdiqlandi.
