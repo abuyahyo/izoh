@@ -218,6 +218,52 @@ const EXTRA_MARKERS = [
 ];
 const ALL_MARKERS = [...new Set([...DEF_MARKERS, ...EXTRA_MARKERS])].sort((a, b) => b.length - a.length);
 
+let INDEX_MAP = null;
+function lookupExactWord(raw) {
+  if (!INDEX.length) return null;
+  if (!INDEX_MAP) {
+    INDEX_MAP = new Map();
+    for (const w of INDEX) {
+      INDEX_MAP.set(normSearch(w), w);
+    }
+  }
+  const key = normSearch(raw);
+  return INDEX_MAP.get(key) || null;
+}
+
+function formatDefBody(marker, rest) {
+  const escRest = esc(toScript(rest));
+  const isQ = marker && marker.trim().toLowerCase() === 'q.';
+  if (isQ) {
+    const m = rest.match(/^(\s*)([^.,;:()]+(?:\s+[ivxIVX]+)?)/);
+    if (m) {
+      const exact = lookupExactWord(m[2].trim());
+      if (exact) {
+        const pre = esc(toScript(m[1]));
+        const linked = `<a class="xref-link" href="#/word/${encodeURIComponent(exact)}">${esc(toScript(m[2]))}</a>`;
+        const tail = esc(toScript(rest.slice(m[0].length)));
+        return pre + linked + tail;
+      }
+    }
+  }
+  // Inline (q. word)
+  const rawRest = rest;
+  let out = '';
+  let last = 0;
+  const re = /\bq\.\s+([^.,;:()]+(?:\s+[ivxIVX]+)?)/g;
+  let mm;
+  while ((mm = re.exec(rawRest)) !== null) {
+    const exact = lookupExactWord(mm[1].trim());
+    if (!exact) continue;
+    out += esc(toScript(rawRest.slice(last, mm.index)));
+    out += `<span class="marker">${esc(toScript('q. '))}</span>`;
+    out += `<a class="xref-link" href="#/word/${encodeURIComponent(exact)}">${esc(toScript(mm[1]))}</a>`;
+    last = re.lastIndex;
+  }
+  if (!last) return escRest;
+  return out + esc(toScript(rawRest.slice(last)));
+}
+
 function splitDefMarker(def) {
   let rest = def;
   const found = [];
@@ -297,7 +343,7 @@ function renderWord(rec) {
     return `<div class="meaning">
       ${multi ? `<span class="meaning-num">${i + 1}</span>` : ''}
       <div class="meaning-body">
-        <p class="meaning-def">${marker ? `<span class="marker">${esc(toScript(marker))}</span>` : ''}${esc(toScript(rest))}</p>
+        <p class="meaning-def">${marker ? `<span class="marker">${esc(toScript(marker))}</span>` : ''}${formatDefBody(marker, rest)}</p>
         ${fmtExamples(m.examples)}
       </div>
     </div>`;

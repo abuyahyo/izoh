@@ -1248,3 +1248,14 @@ header {
   background: color-mix(in srgb, var(--accent) 10%, var(--surface));
   color: var(--ink);
 }
+
+.xref-link {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px dashed color-mix(in srgb, var(--accent) 55%, transparent);
+  transition: border-color 0.15s;
+}
+.xref-link:hover,
+.xref-link:active {
+  border-bottom-style: solid;
+}
