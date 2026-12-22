@@ -209,7 +209,7 @@ const EXTRA_MARKERS = [
   'mifologiya ', 'grammatika ', 'bog‘lovchi ', 'ko‘makchi ',
   'aviatsiya ', 'botanika ', 'zoologiya ', 'tibbiyot ', 'tibbiy ',
   'eskirgan ', 'kitobiy ', 'qurilish ', 'tarixiy ',
-  'siyosiy ', 'texnika ', 'falsafa ', 'folklor ',
+  'siyosiy ', 'texnika ', 'falsafa ', 'folklor ', 'poligrafiya ', 'salbiy ', 'sport ', 'poetik ',
   'ko‘chma ', "ko'chma ", 'koʻchma ', 'fizika ',
   'musiqa ', 'san’at ', 'harbiy ', 'maxsus ',
   'ravish ', 'olmosh ', 'yuklama ', 'kimyo ',
