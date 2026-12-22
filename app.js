@@ -199,7 +199,7 @@ const EXTRA_MARKERS = [
   'kam qo‘llanadi ', 'kam qo‘llaniladi ', 'so‘zlashuv tilida ', 'bolalar nutqida ', 'qishloq xo‘jaligi ',
   'adabiyotshunoslik ', 'huquqshunoslik ', 'farmatsevtika ',
   'tilshunoslik ', 'astronomiya ', 'arxitektura ', 'etnografiya ',
-  'dengizchilik ', 'taqlid so‘z ', 'iqtisodiyot ', 'psixologiya ',
+  'dengizchilik ', 'taqlid so‘z ', 'iqtisodiyot ', 'fiziologiya ', 'psixologiya ',
   'pedagogika ', 'matematika ', 'geometriya ', 'geografiya ',
   'geologiya ', 'anatomiya ', 'biologiya ', 'agronomiya ',
   'mifologiya ', 'grammatika ', 'bog‘lovchi ', 'ko‘makchi ',
