@@ -380,7 +380,7 @@ function renderWord(rec) {
     if (!expanded) return '';
     let html = esc(toScript(expanded));
     html = html.replace(/[\u0600-\u06FF]+(?:\s+[\u0600-\u06FF]+)*/g, '<bdi dir="rtl" lang="ar" class="etym-ar">$&</bdi>');
-    html = html.replace(/(?<![\p{L}])(fors-tojikcha|форс-тожикча|arabcha|арабча|forscha|форсча|lotincha|лотинча|yunoncha|юнонча|ruscha|русча|turkcha|туркча|inglizcha|инглизча|nemischa|немисча|fransuzcha|французча|italyancha|италянча|ispancha|испанча|tojikcha|тожикча|sanskritcha|санскритча|mongolcha|монголча|xitoycha|хитойча|yaponcha|японча)(?![\p{L}])/giu, '<span class="etym-lang">$1</span>');
+    html = html.replace(/(?<![\p{L}])(fors-tojikcha|форс-тожикча|arabcha|арабча|forscha|форсча|lotincha|лотинча|yunoncha|юнонча|ruscha|русча|turkcha|туркча|inglizcha|инглизча|nemischa|немисча|fransuzcha|франсузча|italyancha|италянча|ispancha|испанча|tojikcha|тожикча|sanskritcha|санскритча|mongolcha|монголча|xitoycha|хитойча|yaponcha|японча)(?![\p{L}])/giu, '<span class="etym-lang">$1</span>');
     return html;
   };
   const etymRaw = rec.etymology ? expandEtym(rec.etymology) : '';
