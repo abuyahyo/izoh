@@ -10,7 +10,7 @@ ABBRS = {
     "badiiy.", "maxs.", "mat.", "geol.", "anat.", "psix.", "fals.", "ped.",
 }
 
-CIT_RE = re.compile(r'([A-Z]\.\s*[A-Z][a-zA-Z’‘\'ʻ]+,\s+[A-Z][^.;]{2,60}?)\.(?=\s|$)')
+CIT_RE = re.compile(r"((?:Sh|Ch|O['‘’ʻ]|G['‘’ʻ]|[A-Z])\.\s*[A-Z][a-zA-Z’‘'ʻ]+,\s+[A-Z][^.;]{2,60}?)\.(?=\s|$)")
 
 def split_def_and_examples(text: str):
     if not text or len(text) < 80:
