@@ -259,14 +259,14 @@ function formatDefBody(marker, rest) {
   const rawRest = rest;
   let out = '';
   let last = 0;
-  const re = /\bq\.\s+([^.,;:()]+(?:\s+[ivxIVX]+)?)/g;
+  const re = /\bq\.\s+([^\s.,;:()0-9]+(?:\s+[ivxIVX]+)?)(\s+\d+(?:-\d+)?)?/g;
   let mm;
   while ((mm = re.exec(rawRest)) !== null) {
     const exact = lookupExactWord(mm[1].trim());
     if (!exact) continue;
     out += esc(toScript(rawRest.slice(last, mm.index)));
-    out += `<span class="marker">${esc(toScript('q. '))}</span>`;
-    out += `<a class="xref-link" href="#/word/${encodeURIComponent(exact)}">${esc(toScript(mm[1]))}</a>`;
+    out += `<span class="marker">${esc(toScript('qarang: '))}</span>`;
+    out += `<a class="xref-link" href="#/word/${encodeURIComponent(exact)}">${esc(toScript(mm[1]))}</a>${mm[2] ? esc(toScript(mm[2])) : ''}`;
     last = re.lastIndex;
   }
   if (!last) return escRest;
@@ -352,7 +352,7 @@ function renderWord(rec) {
     return `<div class="meaning">
       ${multi ? `<span class="meaning-num">${i + 1}</span>` : ''}
       <div class="meaning-body">
-        <p class="meaning-def">${marker ? `<span class="marker">${esc(toScript(marker.trim().toLowerCase() === 'aynan' ? "Ma’nosi shu so‘z bilan bir xil: " : marker))}</span>` : ''}${formatDefBody(marker, rest)}</p>
+        <p class="meaning-def">${marker ? `<span class="marker">${esc(toScript((m => m === 'aynan' ? "Ma’nosi shu so‘z bilan bir xil: " : m === 'q.' ? "Qarang: " : marker)(marker.trim().toLowerCase())))}</span>` : ''}${formatDefBody(marker, rest)}</p>
         ${fmtExamples(m.examples)}
       </div>
     </div>`;
