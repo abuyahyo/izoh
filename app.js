@@ -373,7 +373,7 @@ async function loadTagsIndex() {
 }
 
 function renderTagsPage(data) {
-  const groups = ['grammatik', 'uslubiy', 'soha', 'etym'];
+  const groups = ['etym', 'grammatik', 'uslubiy', 'soha'];
   const blocks = groups.map(g => {
     const list = (data.groups && data.groups[g]) || [];
     const chips = list.map(t => {
