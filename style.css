@@ -1259,3 +1259,21 @@ header {
 .xref-link:active {
   border-bottom-style: solid;
 }
+
+
+/* === Force Link Ink Color === */
+a.home-action-btn,
+a.tag-chip,
+a.tag-chip > span:first-child,
+a.tag-word,
+.tag-pager a {
+  color: var(--ink) !important;
+  text-decoration: none !important;
+}
+a.home-action-btn:hover,
+a.tag-chip:hover,
+a.tag-chip:hover > span:first-child,
+a.tag-word:hover,
+.tag-pager a:hover {
+  color: var(--ink) !important;
+}
