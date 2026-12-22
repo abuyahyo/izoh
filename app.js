@@ -223,8 +223,7 @@ const EXTRA_MARKERS = [
   'musiqa ', 'san’at ', 'harbiy ', 'maxsus ',
   'ravish ', 'olmosh ', 'yuklama ', 'kimyo ',
   'diniy ', 'sheva ', 'aynan ', 'sifat ',
-  'fe’l ', 'undov ', 'ot ',
-];
+  'fe’l ', 'undov ', 'ot ','yuqori uslub ', 'yordamchi fe’l ', 'gumon olmoshi ', 'zidlov bog‘lovchisi ', 'binokorlik ', 'moliya ', 'so‘kish '];
 const ALL_MARKERS = [...new Set([...DEF_MARKERS, ...EXTRA_MARKERS])].sort((a, b) => b.length - a.length);
 
 let INDEX_MAP = null;
