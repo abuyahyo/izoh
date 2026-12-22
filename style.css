@@ -923,3 +923,10 @@ details.etym-long[open] .etym-body {
 .word-page .divider {
   background: var(--gold) !important;
 }
+
+/* === Harmonize Meaning Num Badges === */
+.meaning-num,
+[data-theme="dark"] .meaning-num {
+  background: var(--accent) !important;
+  color: var(--bg) !important;
+}
