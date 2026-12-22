@@ -357,6 +357,7 @@ const TAG_GROUP_LABELS = {
   grammatik: 'Grammatik',
   uslubiy: 'Uslubiy / nutqiy',
   soha: 'Soha belgilari',
+  etym: 'Kelib chiqishi',
 };
 
 function tagTx(s) {
@@ -372,7 +373,7 @@ async function loadTagsIndex() {
 }
 
 function renderTagsPage(data) {
-  const groups = ['grammatik', 'uslubiy', 'soha'];
+  const groups = ['grammatik', 'uslubiy', 'soha', 'etym'];
   const blocks = groups.map(g => {
     const list = (data.groups && data.groups[g]) || [];
     const chips = list.map(t => {

@@ -37,6 +37,12 @@ ALIASES = {
     "adabiyot": "adabiyotshunoslik",
 }
 
+ETYM_LANGS = [
+    "arabcha", "forscha", "lotincha", "yunoncha", "fransuzcha",
+    "ruscha", "inglizcha", "nemischa", "italyancha", "ispancha",
+    "xitoycha", "tojikcha", "yaponcha", "portugalcha", "turkcha",
+]
+
 ALL_TAGS = [t for lst in GROUPS.values() for t in lst]
 SORTED_PREFIXES = sorted(set(ALL_TAGS) | set(ALIASES.keys()), key=len, reverse=True)
 
@@ -61,6 +67,7 @@ def extract_leading_tags(d):
     return out
 
 tag_words = {t: set() for t in ALL_TAGS}
+etym_words = {t: set() for t in ETYM_LANGS}
 
 for p in sorted(pathlib.Path("data").glob("*.json")):
     if p.stem in ("index", "letters", "tags_index"):
@@ -76,15 +83,23 @@ for p in sorted(pathlib.Path("data").glob("*.json")):
             for t in extract_leading_tags(m.get("definition")):
                 if t in tag_words:
                     tag_words[t].add(w)
+        et = (r.get("etymology") or "").strip().lower()
+        if et and not et.startswith("qarang:"):
+            me = re.match(r"^([a-z‘’ʻ'g]+cha)\b", et)
+            if me and me.group(1) in etym_words:
+                etym_words[me.group(1)].add(w)
 
+all_merged = {}
+all_merged.update(tag_words)
+all_merged.update(etym_words)
 out = {
     "groups": {
-        g: [t for t in lst if tag_words[t]]
-        for g, lst in GROUPS.items()
+        **{g: [t for t in lst if tag_words[t]] for g, lst in GROUPS.items()},
+        "etym": [t for t in ETYM_LANGS if etym_words[t]],
     },
     "tags": {
         t: sorted(ws, key=lambda s: s.lower())
-        for t, ws in tag_words.items()
+        for t, ws in all_merged.items()
         if ws
     },
 }
