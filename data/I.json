@@ -14167,11 +14167,20 @@
   },
   {
     "word": "inju i",
-    "part_of_speech": "",
+    "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "ko‘chma Injuga nisbatlangan narsa. Do‘stimdir lojuvard, shaldiroq suvlar — mening yuragimga oqqan injular. J. Kamol. Javohirga, injuga to‘lmish Oltin chanoq — oltin ko‘zalar. Uyg‘un.",
-        "examples": []
+        "definition": "ko‘chma Injuga nisbatlangan narsa.",
+        "examples": [
+          {
+            "text": "Do‘stimdir lojuvard, shaldiroq suvlar — mening yuragimga oqqan injular.",
+            "source": "J. Kamol"
+          },
+          {
+            "text": "Javohirga, injuga to‘lmish Oltin chanoq — oltin ko‘zalar.",
+            "source": "Uyg‘un"
+          }
+        ]
       }
     ],
     "idioms": []
