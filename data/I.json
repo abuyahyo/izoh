@@ -33022,11 +33022,20 @@
   },
   {
     "word": "izolyasion",
-    "part_of_speech": "",
+    "part_of_speech": "sifat",
     "meanings": [
       {
-        "definition": "Izolyasiya qiladigan, o‘tkazmaydigan. Izolyasion ipak radio sanoatida… qo‘llanadigan simlarga o‘rash uchun ishlatiladi. Gazetadan. Shuningdek, qurilish bloklari… izolyasion shisha ashyolar ham hozir qurilishda keng qo‘llanmoqda. «Fan va turmush».",
-        "examples": []
+        "definition": "Izolyasiya qiladigan, o‘tkazmaydigan.",
+        "examples": [
+          {
+            "text": "Izolyasion ipak radio sanoatida... qo‘llanadigan simlarga o‘rash uchun ishlatiladi.",
+            "source": "Gazetadan"
+          },
+          {
+            "text": "Shuningdek, qurilish bloklari... izolyasion shisha ashyolar ham hozir qurilishda keng qo‘llanmoqda.",
+            "source": "Fan va turmush"
+          }
+        ]
       }
     ],
     "idioms": []
