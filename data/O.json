@@ -2720,11 +2720,16 @@
   },
   {
     "word": "obsidian",
-    "part_of_speech": "",
+    "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "Shishasimon tog jinsi. Inson ov qilishda va boshqa xo‘jalik ishlarida asqatadigan qurollar yasashda, qayroqtosh, chaqmoqtosh, obsidian, kvarsit, suyak va yog‘ochdan foydalangan. «Fan va turmush».",
-        "examples": []
+        "definition": "Shishasimon tog‘ jinsi.",
+        "examples": [
+          {
+            "text": "Inson ov qilishda va boshqa xo‘jalik ishlarida asqatadigan qurollar yasashda, qayroqtosh, chaqmoqtosh, obsidian, kvarsit, suyak va yog‘ochdan foydalangan.",
+            "source": "Fan va turmush"
+          }
+        ]
       }
     ],
     "idioms": [],
