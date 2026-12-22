@@ -306,7 +306,7 @@ function renderWord(rec) {
       <h1>${fmtHeadwordHtml(rec.word)}</h1>
       ${pos ? `<p class="pos">${esc(pos)}</p>` : ''}
       ${etymHtml}
-      ${meaningsHtml || `<p style="color:#78716c;">${esc(toScript('Bu so‘z uchun izoh hali kiritilmagan.'))}</p>`}
+      ${meaningsHtml || ((!idiomsHtml && !synonyms && !antonyms && !etymHtml) ? `<p style="color:var(--muted);">${esc(toScript('Bu so‘z uchun izoh hali kiritilmagan.'))}</p>` : '')}
       ${idiomsHtml}${synonyms ? `<div class="synonyms"><b>${esc(toScript('Sinonimlari:'))}</b> ${esc(synonyms)}</div>` : ''}
       ${antonyms ? `<div class="antonyms"><b>${esc(toScript('Antonimlari:'))}</b> ${esc(antonyms)}</div>` : ''}
     </article>
