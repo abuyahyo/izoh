@@ -411,10 +411,9 @@ const TAG_GROUP_LABELS = {
 };
 
 function formatTagWord(w) {
-  const s = tagTx(w);
-  const m = s.match(/^(.+?)\s+(i{1,3}|iv|v)$/i);
-  if (!m) return esc(s);
-  return `${esc(m[1])}<sup class="homonym">${m[2].toUpperCase()}</sup>`;
+  const m = String(w || '').match(/^(.+?)\s+(i{1,3}|iv|v)$/i);
+  if (!m) return esc(tagTx(w));
+  return `${esc(tagTx(m[1]))}<sup class="homonym">${m[2].toUpperCase()}</sup>`;
 }
 
 function tagTx(s) {
