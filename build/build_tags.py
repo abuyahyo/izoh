@@ -39,7 +39,7 @@ ALIASES = {
 
 ETYM_LANGS = [
     "arabcha", "forscha", "lotincha", "yunoncha", "fransuzcha",
-    "ruscha", "inglizcha", "nemischa", "italyancha", "ispancha",
+    "ruscha", "inglizcha", "nemischa", "italyancha", "gollandcha", "polyakcha", "ispancha",
     "xitoycha", "tojikcha", "yaponcha", "portugalcha", "turkcha",
 ]
 
