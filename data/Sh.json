@@ -1941,36 +1941,6 @@
     "etymology": "forscha شهزاده »jl iLi, — shohning farzandi, o‘g‘li"
   },
   {
-    "word": "shai i",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "Tayyor holga keltirilgan; tayyor, taxt. Hamma narsa shay. Doim shay bo‘lib turmoq. Qurolni shay qilib qo‘ymoq.",
-        "examples": [
-          {
-            "text": "Klubda stollar yasatib bo‘lingan. O‘tirishni boshlashga hamma narsa shay. M. Xayrullaev, Ko‘ngil. Asbob-uskuna shay bo‘lsa, materiallar taxt bo‘lsa, kalavachi pand emaydi. M. Jo‘ra, Quyoshdan nur emganlar",
-            "source": ""
-          }
-        ]
-      }
-    ],
-    "idioms": []
-  },
-  {
-    "word": "shai ii",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "kam qo‘llanadi Narsa, predmet.",
-        "examples": [
-          "U [Rahmonali\\ hikoya qiladi: «Muhabbat bir balo shaydir, giriftor bo‘lmagan bilmas» — N. Safarov, Katta karvon yo‘lda"
-        ]
-      }
-    ],
-    "idioms": [],
-    "etymology": "arabcha — narsa, buyum; nimadir"
-  },
-  {
     "word": "shailamoq",
     "part_of_speech": "",
     "meanings": [
@@ -9961,6 +9931,36 @@
       }
     ],
     "idioms": []
+  },
+  {
+    "word": "shay i",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "Tayyor holga keltirilgan; tayyor, taxt. Hamma narsa shay. Doim shay bo‘lib turmoq. Qurolni shay qilib qo‘ymoq.",
+        "examples": [
+          {
+            "text": "Klubda stollar yasatib bo‘lingan. O‘tirishni boshlashga hamma narsa shay. M. Xayrullaev, Ko‘ngil. Asbob-uskuna shay bo‘lsa, materiallar taxt bo‘lsa, kalavachi pand emaydi. M. Jo‘ra, Quyoshdan nur emganlar",
+            "source": ""
+          }
+        ]
+      }
+    ],
+    "idioms": []
+  },
+  {
+    "word": "shay ii",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "kam qo‘llanadi Narsa, predmet.",
+        "examples": [
+          "U [Rahmonali\\ hikoya qiladi: «Muhabbat bir balo shaydir, giriftor bo‘lmagan bilmas» — N. Safarov, Katta karvon yo‘lda"
+        ]
+      }
+    ],
+    "idioms": [],
+    "etymology": "arabcha — narsa, buyum; nimadir"
   },
   {
     "url": "https://izoh.uz/word/shayba",

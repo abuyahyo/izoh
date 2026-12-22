@@ -7997,7 +7997,7 @@
     ]
   },
   {
-    "word": "balodai",
+    "word": "baloday",
     "part_of_speech": "",
     "meanings": [
       {
@@ -13236,6 +13236,23 @@
     "idioms": []
   },
   {
+    "word": "barelef",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "Tekis yuzaga bo‘rttirib ishlangan tasvir; naqsh. Gips barel’ef. Ulug‘bek barel’efi.",
+        "examples": [
+          {
+            "text": "Arxeologiya inshootlari va amaliy san’at buyumlaridagi naqimarni barel’ef yo‘sinida iiiash keng tarqalgan. «O‘zME»",
+            "source": ""
+          }
+        ]
+      }
+    ],
+    "idioms": [],
+    "etymology": "fransuzcha bas-relief — pastrelef"
+  },
+  {
     "url": "https://izoh.uz/word/barelyef",
     "word": "barelyef",
     "part_of_speech": "ot",
@@ -13257,21 +13274,20 @@
     "idioms": []
   },
   {
-    "word": "barelef",
+    "word": "barer",
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "Tekis yuzaga bo‘rttirib ishlangan tasvir; naqsh. Gips barel’ef. Ulug‘bek barel’efi.",
-        "examples": [
-          {
-            "text": "Arxeologiya inshootlari va amaliy san’at buyumlaridagi naqimarni barel’ef yo‘sinida iiiash keng tarqalgan. «O‘zME»",
-            "source": ""
-          }
-        ]
+        "definition": "Yugurish va ot sportida yoki sirk nomerlarida: sakrab o‘tiladigan to‘siq.",
+        "examples": []
+      },
+      {
+        "definition": "Devor, taxta devor. Hovlini barer bilan to‘smoq.",
+        "examples": []
       }
     ],
     "idioms": [],
-    "etymology": "fransuzcha bas-relief — pastrelef"
+    "etymology": "fransuzcha barriere — to‘siq, g‘ov"
   },
   {
     "url": "https://izoh.uz/word/barg",
@@ -15683,22 +15699,6 @@
     ],
     "idioms": [],
     "etymology": "barzangi + sifat"
-  },
-  {
-    "word": "barer",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "Yugurish va ot sportida yoki sirk nomerlarida: sakrab o‘tiladigan to‘siq.",
-        "examples": []
-      },
-      {
-        "definition": "Devor, taxta devor. Hovlini barer bilan to‘smoq.",
-        "examples": []
-      }
-    ],
-    "idioms": [],
-    "etymology": "fransuzcha barriere — to‘siq, g‘ov"
   },
   {
     "word": "bas i",
@@ -42371,7 +42371,7 @@
     "etymology": "forscha — shunga ko‘ra, shunga qarab"
   },
   {
-    "word": "binoiidai",
+    "word": "binoiiday",
     "part_of_speech": "",
     "meanings": [
       {
@@ -47134,7 +47134,7 @@
     "idioms": []
   },
   {
-    "word": "birtalai",
+    "word": "birtalay",
     "part_of_speech": "",
     "meanings": [
       {
@@ -53452,7 +53452,7 @@
     "idioms": []
   },
   {
-    "word": "bodomoi",
+    "word": "bodomoy",
     "part_of_speech": "",
     "meanings": [
       {
@@ -57916,7 +57916,7 @@
     "idioms": []
   },
   {
-    "word": "bolqurai",
+    "word": "bolquray",
     "part_of_speech": "botanika",
     "meanings": [
       {
@@ -81021,6 +81021,18 @@
     "idioms": []
   },
   {
+    "word": "brakonerlik",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "Noqonuniy ov — yovvoyi hayvonlarni man qilingan joyda va davrlarda yoki man qilingan qurollar bilan, muayyan ruxsatsiz ovlash yoki yo‘q qilish.",
+        "examples": []
+      }
+    ],
+    "idioms": [],
+    "etymology": "fransuzcha brakonnier — it bilan ov qiluvchi"
+  },
+  {
     "url": "https://izoh.uz/word/brakonyer",
     "word": "brakonyer",
     "part_of_speech": "ot",
@@ -81036,18 +81048,6 @@
     "word": "brakonyerlik",
     "part_of_speech": "",
     "etymology": "fransuzcha brakonnier - it bilan ov qiluvchi"
-  },
-  {
-    "word": "brakonerlik",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "Noqonuniy ov — yovvoyi hayvonlarni man qilingan joyda va davrlarda yoki man qilingan qurollar bilan, muayyan ruxsatsiz ovlash yoki yo‘q qilish.",
-        "examples": []
-      }
-    ],
-    "idioms": [],
-    "etymology": "fransuzcha brakonnier — it bilan ov qiluvchi"
   },
   {
     "url": "https://izoh.uz/word/brakovka",
@@ -81691,6 +81691,36 @@
     "idioms": []
   },
   {
+    "word": "bron i",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "\\r. < nem.",
+        "examples": [
+          "Brunja — sovut, qoplama] Harbiy mashinalarning o‘q o‘tmaydigan qalin po‘lat niqobi, qoplamasi; zirh. U otgan o‘q tank broniga tegib, no‘xatdek uqalanib ketdi — N. Safarov, Olovli izlar"
+        ]
+      }
+    ],
+    "idioms": []
+  },
+  {
+    "word": "bron ii",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "Maxsus ajratilgan yoki imtiyoz berilgan narsalardan foydalanish huquqini beradigan hujjat. Biletni bron' qilmoq.",
+        "examples": [
+          {
+            "text": "Ie, aytganday, suyunchi bering, xola, bron' topdim, urushga bormaydigan bo‘ldim! Uygun, Asarlar. Poshshaxonning eri zavodga kerakli odam bo‘lgani uchun ikki yilcha bron' bilan yurdi. D. Nuriy, Osmon ustuni",
+            "source": ""
+          }
+        ]
+      }
+    ],
+    "idioms": [],
+    "etymology": "nemischa"
+  },
+  {
     "url": "https://izoh.uz/word/broneavtomobil",
     "word": "broneavtomobil",
     "part_of_speech": "ot",
@@ -82056,36 +82086,6 @@
       }
     ],
     "idioms": []
-  },
-  {
-    "word": "bron i",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "\\r. < nem.",
-        "examples": [
-          "Brunja — sovut, qoplama] Harbiy mashinalarning o‘q o‘tmaydigan qalin po‘lat niqobi, qoplamasi; zirh. U otgan o‘q tank broniga tegib, no‘xatdek uqalanib ketdi — N. Safarov, Olovli izlar"
-        ]
-      }
-    ],
-    "idioms": []
-  },
-  {
-    "word": "bron ii",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "Maxsus ajratilgan yoki imtiyoz berilgan narsalardan foydalanish huquqini beradigan hujjat. Biletni bron' qilmoq.",
-        "examples": [
-          {
-            "text": "Ie, aytganday, suyunchi bering, xola, bron' topdim, urushga bormaydigan bo‘ldim! Uygun, Asarlar. Poshshaxonning eri zavodga kerakli odam bo‘lgani uchun ikki yilcha bron' bilan yurdi. D. Nuriy, Osmon ustuni",
-            "source": ""
-          }
-        ]
-      }
-    ],
-    "idioms": [],
-    "etymology": "nemischa"
   },
   {
     "url": "https://izoh.uz/word/broshyura",
@@ -88135,7 +88135,18 @@
     "idioms": []
   },
   {
-    "word": "burboi",
+    "word": "burbonlar",
+    "part_of_speech": "tarixiy",
+    "meanings": [
+      {
+        "definition": "O‘rta asrlarda ba’zi Evropa davlatlarida hukmronlik qilgan qirollar sulolasi.",
+        "examples": []
+      }
+    ],
+    "idioms": []
+  },
+  {
+    "word": "burboy",
     "part_of_speech": "sheva",
     "meanings": [
       {
@@ -88143,17 +88154,6 @@
         "examples": [
           "Azonda turib etik kiyaman desa, etik ko‘njidan o‘tmaydi bo‘rboyi — M. Ko‘shmoqov, Ali Qambar"
         ]
-      }
-    ],
-    "idioms": []
-  },
-  {
-    "word": "burbonlar",
-    "part_of_speech": "tarixiy",
-    "meanings": [
-      {
-        "definition": "O‘rta asrlarda ba’zi Evropa davlatlarida hukmronlik qilgan qirollar sulolasi.",
-        "examples": []
       }
     ],
     "idioms": []
@@ -90959,7 +90959,7 @@
     "idioms": []
   },
   {
-    "word": "burungidai",
+    "word": "burungiday",
     "part_of_speech": "",
     "meanings": [
       {

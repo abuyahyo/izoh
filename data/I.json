@@ -6291,17 +6291,6 @@
     "idioms": []
   },
   {
-    "word": "ildai",
-    "part_of_speech": "sheva",
-    "meanings": [
-      {
-        "definition": "Oldin. Undan ilgay menga ham o‘lim lozim, Oqilgan qoniga tushmasin ko‘zim. «Erali va Sherali».",
-        "examples": []
-      }
-    ],
-    "idioms": []
-  },
-  {
     "url": "https://izoh.uz/word/ildam",
     "word": "ildam",
     "part_of_speech": "sifat",
@@ -6503,6 +6492,17 @@
             "source": "Hoshimov, Bahor qaytmaydi"
           }
         ]
+      }
+    ],
+    "idioms": []
+  },
+  {
+    "word": "ilday",
+    "part_of_speech": "sheva",
+    "meanings": [
+      {
+        "definition": "Oldin. Undan ilgay menga ham o‘lim lozim, Oqilgan qoniga tushmasin ko‘zim. «Erali va Sherali».",
+        "examples": []
       }
     ],
     "idioms": []
@@ -16483,6 +16483,18 @@
     "etymology": "inglizcha interactive"
   },
   {
+    "word": "interer",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "arxshp. Turarjoylar, jamoat va sanoat binolari va inshootlarining me’moriy va badiiy jihatdan bezatilgan ichkari qismi.",
+        "examples": []
+      }
+    ],
+    "idioms": [],
+    "etymology": "fransuzcha interieur — ichki"
+  },
+  {
     "word": "interfaol",
     "part_of_speech": "",
     "meanings": [
@@ -16961,18 +16973,6 @@
       }
     ],
     "idioms": []
-  },
-  {
-    "word": "interer",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "arxshp. Turarjoylar, jamoat va sanoat binolari va inshootlarining me’moriy va badiiy jihatdan bezatilgan ichkari qismi.",
-        "examples": []
-      }
-    ],
-    "idioms": [],
-    "etymology": "fransuzcha interieur — ichki"
   },
   {
     "word": "intiboh",
@@ -19363,17 +19363,6 @@
     "idioms": []
   },
   {
-    "word": "irg'ai",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "Yog‘ochi qattiq, po‘sti qizg‘ish buta. [Zominda] Archa daraxtlaridan tashqari, uchqat, na’matak, irg‘ay, zirk va boshqa butalar bor. «Fan va turmush».",
-        "examples": []
-      }
-    ],
-    "idioms": []
-  },
-  {
     "word": "irg'aizor",
     "part_of_speech": "",
     "meanings": [
@@ -19407,6 +19396,17 @@
           "Mashinkada allanarsani ko‘chirayotgan ayolga salom berdi. Ayol maishnkadan ko‘zini olmay, bosh irg‘ab qo‘ya qoldi — S. Anorboev, Oqsoy",
           "Abdurazzoq ota qo‘lidagi bo‘shagan piyolani erga qo‘yib, bosh irg‘ab, quduq tomonni ko‘rsatdi — S. Abduqahhor, Oltin vodiylarni kezganda"
         ]
+      }
+    ],
+    "idioms": []
+  },
+  {
+    "word": "irg'ay",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "Yog‘ochi qattiq, po‘sti qizg‘ish buta. [Zominda] Archa daraxtlaridan tashqari, uchqat, na’matak, irg‘ay, zirk va boshqa butalar bor. «Fan va turmush».",
+        "examples": []
       }
     ],
     "idioms": []
@@ -29567,7 +29567,7 @@
     "idioms": []
   },
   {
-    "word": "itvoi",
+    "word": "itvoy",
     "part_of_speech": "",
     "meanings": [
       {

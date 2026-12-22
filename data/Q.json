@@ -2202,7 +2202,7 @@
     "idioms": []
   },
   {
-    "word": "qadoqchoi",
+    "word": "qadoqchoy",
     "part_of_speech": "",
     "meanings": [
       {
@@ -4079,17 +4079,6 @@
     "idioms": []
   },
   {
-    "word": "qaitai",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "(IN) sheva Nima qilay, qanday qilay, qo‘limdan nima kelardi, ilojim qancha. Qaytay, xafa qildim senday qo‘zimni. «Rustamxon». Qaytayin, boshima bo‘ldi qiyomat, Kecha-kunduz ishim ohu nadomat. «Ravshan».",
-        "examples": []
-      }
-    ],
-    "idioms": []
-  },
-  {
     "word": "qaitalab",
     "part_of_speech": "",
     "meanings": [
@@ -4119,6 +4108,17 @@
     "meanings": [
       {
         "definition": "Nima qilasan, qanday qilasan, qo‘lingdan nima keladi, na chora. Tomiringni maqtama, yomon chiqsa qaytasan ? Maqol.",
+        "examples": []
+      }
+    ],
+    "idioms": []
+  },
+  {
+    "word": "qaitay",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "(IN) sheva Nima qilay, qanday qilay, qo‘limdan nima kelardi, ilojim qancha. Qaytay, xafa qildim senday qo‘zimni. «Rustamxon». Qaytayin, boshima bo‘ldi qiyomat, Kecha-kunduz ishim ohu nadomat. «Ravshan».",
         "examples": []
       }
     ],
@@ -4198,17 +4198,6 @@
     "meanings": [
       {
         "definition": "q. qalʼachi.",
-        "examples": []
-      }
-    ],
-    "idioms": []
-  },
-  {
-    "word": "qalai i",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "So‘roq gap oddidan kirish so‘z vazifasida ishlatiladi. Halay, nonvoylikdan bir nima ortadimi ? Oybek, Tanlangan asarlar. Halay, mulla, bizning yoqlar sizga ma’qul bo‘ldimi? P. Tursun O‘qituvchi.",
         "examples": []
       }
     ],
@@ -4935,6 +4924,17 @@
         "examples": []
       }
     ]
+  },
+  {
+    "word": "qalay i",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "So‘roq gap oddidan kirish so‘z vazifasida ishlatiladi. Halay, nonvoylikdan bir nima ortadimi ? Oybek, Tanlangan asarlar. Halay, mulla, bizning yoqlar sizga ma’qul bo‘ldimi? P. Tursun O‘qituvchi.",
+        "examples": []
+      }
+    ],
+    "idioms": []
   },
   {
     "word": "qalay ii",
@@ -8501,7 +8501,7 @@
     ]
   },
   {
-    "word": "qandchoi",
+    "word": "qandchoy",
     "part_of_speech": "",
     "meanings": [
       {
@@ -11919,7 +11919,7 @@
     "idioms": []
   },
   {
-    "word": "qarchig'ai",
+    "word": "qarchig'ay",
     "part_of_speech": "",
     "meanings": [
       {
@@ -61190,7 +61190,7 @@
     "idioms": []
   },
   {
-    "word": "quda-qudag'ai",
+    "word": "quda-qudag'ay",
     "part_of_speech": "",
     "meanings": [
       {
@@ -61256,7 +61256,7 @@
     "idioms": []
   },
   {
-    "word": "qudag'ai",
+    "word": "qudag'ay",
     "part_of_speech": "",
     "meanings": [
       {
@@ -61554,7 +61554,7 @@
     "idioms": []
   },
   {
-    "word": "qug'ai",
+    "word": "qug'ay",
     "part_of_speech": "",
     "meanings": [
       {
@@ -69958,7 +69958,7 @@
     "idioms": []
   },
   {
-    "word": "qushdai",
+    "word": "qushday",
     "part_of_speech": "",
     "meanings": [
       {
@@ -70142,7 +70142,18 @@
     "idioms": []
   },
   {
-    "word": "qushnai",
+    "word": "qushnaichi",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "Qo‘shnay chaluvchi sozanda.",
+        "examples": []
+      }
+    ],
+    "idioms": []
+  },
+  {
+    "word": "qushnay",
     "part_of_speech": "",
     "meanings": [
       {
@@ -70150,17 +70161,6 @@
         "examples": [
           "Bu mayin ohang dam yaqin, dam uzoqdan eshitilar… dam chiroyli qo‘shiqqa, dam qo‘shnay sadosiga o‘xshab ketardi — J. Abdullaxonov, To‘fon"
         ]
-      }
-    ],
-    "idioms": []
-  },
-  {
-    "word": "qushnaichi",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "Qo‘shnay chaluvchi sozanda.",
-        "examples": []
       }
     ],
     "idioms": []
@@ -75008,7 +75008,7 @@
     "idioms": []
   },
   {
-    "word": "quzivoi",
+    "word": "quzivoy",
     "part_of_speech": "",
     "meanings": [
       {

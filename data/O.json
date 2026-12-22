@@ -11519,7 +11519,7 @@
     "idioms": []
   },
   {
-    "word": "oiboi",
+    "word": "oiboy",
     "part_of_speech": "undov",
     "meanings": [
       {
@@ -11780,7 +11780,7 @@
     "idioms": []
   },
   {
-    "word": "oilikbai",
+    "word": "oilikbay",
     "part_of_speech": "",
     "meanings": [
       {
@@ -11806,7 +11806,7 @@
     "idioms": []
   },
   {
-    "word": "oima-oi",
+    "word": "oima-oy",
     "part_of_speech": "",
     "meanings": [
       {
@@ -18467,17 +18467,6 @@
     "idioms": []
   },
   {
-    "word": "oltoi",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "q. oltoylar. Oltoy xalqi. Oltoy tili. Oltoy ayol.",
-        "examples": []
-      }
-    ],
-    "idioms": []
-  },
-  {
     "word": "oltoilar",
     "part_of_speech": "",
     "meanings": [
@@ -18534,6 +18523,17 @@
             "source": "Maqol"
           }
         ]
+      }
+    ],
+    "idioms": []
+  },
+  {
+    "word": "oltoy",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "q. oltoylar. Oltoy xalqi. Oltoy tili. Oltoy ayol.",
+        "examples": []
       }
     ],
     "idioms": []

@@ -14949,19 +14949,6 @@
     "idioms": []
   },
   {
-    "word": "alai-balai",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "so‘zlashuv tilida U-bu gap, bo‘larbo‘lmas gap (odatda, nomaqbul, yoqmaydigan gap haqida).",
-        "examples": [
-          "Alay-balayiga quloq solma. Alay-balay demoq Bo‘lar-bo‘lmas, yoqmaydigan gap qilmoq. Alay-balay desam, tutib oliburish ham ta’bida bor — H. Shams, Xarakteristika"
-        ]
-      }
-    ],
-    "idioms": []
-  },
-  {
     "url": "https://izoh.uz/word/alak",
     "word": "alak",
     "part_of_speech": "ot",
@@ -16350,6 +16337,17 @@
     "meanings": [
       {
         "definition": "Baʼzi radioaktiv moddalarning parchalanishidan hosil boʻladigan, musbat zaryadlangan zarralar oqimi.",
+        "examples": []
+      }
+    ],
+    "idioms": []
+  },
+  {
+    "word": "alfa-zarralar",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "Ba’zi radioaktiv moddalarning parchalanishidan hosil bo‘ladigan, musbat zaryadlangan zarralar oqimi.",
         "examples": []
       }
     ],
@@ -18914,17 +18912,6 @@
     ],
     "idioms": [],
     "etymology": "arabcha — rahm-shafqat, yordam"
-  },
-  {
-    "word": "alfa-zarralar",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "Ba’zi radioaktiv moddalarning parchalanishidan hosil bo‘ladigan, musbat zaryadlangan zarralar oqimi.",
-        "examples": []
-      }
-    ],
-    "idioms": []
   },
   {
     "word": "amaki",
@@ -26897,6 +26884,20 @@
     "etymology": "yunoncha araios — zich bo‘lmagan, bo‘sh; suyuq + metreo — o‘lchayman"
   },
   {
+    "word": "arergard",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "Harbiy yurish, hujum yoki chekinish vaqtida asosiy kuchlarning ketidan boruvchi va ularni dushmanning orqadan kelib hujum qilishidan saqlovchi askariy qo‘shilma, qism.",
+        "examples": [
+          "Uchinchi oktyabr kuni kechasi dushman markaz gruppasining arergard qismlari Chayka daryosi bo‘yiga chiqdi… — I. Rahim, Chin muhabbat"
+        ]
+      }
+    ],
+    "idioms": [],
+    "etymology": "fransuzcha arriere — orqadagi + garde — soqchi, qo‘riqchi"
+  },
+  {
     "url": "https://izoh.uz/word/arest",
     "word": "arest",
     "part_of_speech": "ot",
@@ -30438,20 +30439,6 @@
     "idioms": []
   },
   {
-    "word": "arergard",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "Harbiy yurish, hujum yoki chekinish vaqtida asosiy kuchlarning ketidan boruvchi va ularni dushmanning orqadan kelib hujum qilishidan saqlovchi askariy qo‘shilma, qism.",
-        "examples": [
-          "Uchinchi oktyabr kuni kechasi dushman markaz gruppasining arergard qismlari Chayka daryosi bo‘yiga chiqdi… — I. Rahim, Chin muhabbat"
-        ]
-      }
-    ],
-    "idioms": [],
-    "etymology": "fransuzcha arriere — orqadagi + garde — soqchi, qo‘riqchi"
-  },
-  {
     "url": "https://izoh.uz/word/asab",
     "word": "asab",
     "part_of_speech": "ot",
@@ -31092,6 +31079,17 @@
     "idioms": []
   },
   {
+    "word": "asfaltlamoq",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "Asfalt yotqizmoq, asfalt bilan qoplamoq. Yo‘lni asfal’tlamoq.",
+        "examples": []
+      }
+    ],
+    "idioms": []
+  },
+  {
     "url": "https://izoh.uz/word/asfaltlan",
     "word": "asfaltlan",
     "part_of_speech": "fe’l",
@@ -31156,17 +31154,6 @@
             "source": "H. Saloh"
           }
         ]
-      }
-    ],
-    "idioms": []
-  },
-  {
-    "word": "asfaltlamoq",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "Asfalt yotqizmoq, asfalt bilan qoplamoq. Yo‘lni asfal’tlamoq.",
-        "examples": []
       }
     ],
     "idioms": []
@@ -33985,19 +33972,6 @@
     "idioms": []
   },
   {
-    "word": "atai",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "so‘zlashuv tilida atayin.",
-        "examples": [
-          "Ilgari ustalar nuchoqqa con izlab, atay sayg‘oq oviga chiqisharkan — M. Mansurov, Yombi"
-        ]
-      }
-    ],
-    "idioms": []
-  },
-  {
     "url": "https://izoh.uz/word/atak-chechak",
     "word": "atak-chechak",
     "part_of_speech": "",
@@ -34369,6 +34343,19 @@
     "etymology": "lotincha atavi — ajdod, ota-bobolar"
   },
   {
+    "word": "atay",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "so‘zlashuv tilida atayin.",
+        "examples": [
+          "Ilgari ustalar nuchoqqa con izlab, atay sayg‘oq oviga chiqisharkan — M. Mansurov, Yombi"
+        ]
+      }
+    ],
+    "idioms": []
+  },
+  {
     "url": "https://izoh.uz/word/ataydan",
     "word": "ataydan",
     "part_of_speech": "",
@@ -34486,6 +34473,24 @@
     "etymology": "yunoncha a — inkor + theos — xudo"
   },
   {
+    "word": "atele",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "Rassom, haykaltarosh, fotograf ishxonasi.",
+        "examples": []
+      },
+      {
+        "definition": "Kiyim-kechak, poyabzal va sh.k. ni tikish, radio, televizor va sh.k. ni tuzatish bilan aholiga xizmat ko‘rsatuvchi ustaxona.",
+        "examples": [
+          "Atel’e olingan suratning olti oygacha egasiga o‘xshashini garantiya bilan ta’minlaydi — S. Ahmad, Yulduz"
+        ]
+      }
+    ],
+    "idioms": [],
+    "etymology": "fransuzcha atelier — rassom ustaxonasi"
+  },
+  {
     "url": "https://izoh.uz/word/atelye",
     "word": "atelye",
     "part_of_speech": "ot",
@@ -34505,24 +34510,6 @@
       }
     ],
     "idioms": []
-  },
-  {
-    "word": "atele",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "Rassom, haykaltarosh, fotograf ishxonasi.",
-        "examples": []
-      },
-      {
-        "definition": "Kiyim-kechak, poyabzal va sh.k. ni tikish, radio, televizor va sh.k. ni tuzatish bilan aholiga xizmat ko‘rsatuvchi ustaxona.",
-        "examples": [
-          "Atel’e olingan suratning olti oygacha egasiga o‘xshashini garantiya bilan ta’minlaydi — S. Ahmad, Yulduz"
-        ]
-      }
-    ],
-    "idioms": [],
-    "etymology": "fransuzcha atelier — rassom ustaxonasi"
   },
   {
     "url": "https://izoh.uz/word/ateroskleroz",
@@ -38385,7 +38372,7 @@
     "idioms": []
   },
   {
-    "word": "avvalgidai",
+    "word": "avvalgiday",
     "part_of_speech": "",
     "meanings": [
       {
@@ -39589,7 +39576,7 @@
     "idioms": []
   },
   {
-    "word": "ayhai",
+    "word": "ayhay",
     "part_of_speech": "undov",
     "meanings": [
       {

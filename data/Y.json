@@ -10527,7 +10527,7 @@
     "idioms": []
   },
   {
-    "word": "yaxdai",
+    "word": "yaxday",
     "part_of_speech": "",
     "meanings": [
       {
@@ -21122,7 +21122,7 @@
     "idioms": []
   },
   {
-    "word": "yo'l-yo'lakai",
+    "word": "yo'l-yo'lakay",
     "part_of_speech": "",
     "meanings": [
       {
@@ -22722,41 +22722,6 @@
     ],
     "idioms": [],
     "etymology": "forscha — yo xudo, e xudo — darvishlarning xayrlashishda aytadigan xitobi"
-  },
-  {
-    "word": "yoi i",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "aynan kamalak 1. Hakimbek o‘n to‘rt botmon yoyni qo‘liga ushlab, ko‘tarib tortdi.",
-        "examples": [
-          "«Alpomish». Yoyo‘qi nishon yog‘ochiga “taq”etib urilgani baralla eshitildi — P. Qodirov, Yudduzli tunlar"
-        ]
-      },
-      {
-        "definition": "eskirgan aynan qavs I. Katta yoy. Yoy ichiga olmoq.",
-        "examples": []
-      },
-      {
-        "definition": "matematika Aylananing istalgan ikki nuqtasi orasidagi bo‘lagi.",
-        "examples": [
-          "Parallel vatarlar orasidagi yoylar bir-biriga tengdir. «Geometriya». Qaddini yoy qilmoq Beli egilmoq, bukchaymoq. Akrom mirob, qaddini yoy qilganicha, odamlar oqimiga qo‘shilib borardi — E. Usmonov, Yolqin Elektr yoyi fiz. Ikki elektrod oralig‘ida yonib turgan yoy."
-        ]
-      }
-    ],
-    "idioms": []
-  },
-  {
-    "word": "yoi ii",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "aynan yo I.",
-        "examples": []
-      }
-    ],
-    "idioms": [],
-    "etymology": ""
   },
   {
     "word": "yoi-o'q",
@@ -30036,17 +30001,6 @@
     ]
   },
   {
-    "word": "yoshlai",
-    "part_of_speech": "ravish",
-    "meanings": [
-      {
-        "definition": "Yosh holatda, yoshligida. Bu elda go‘daklar yoshlay o‘lmaydi. G‘. G‘ulom.",
-        "examples": []
-      }
-    ],
-    "idioms": []
-  },
-  {
     "word": "yoshlamoq",
     "part_of_speech": "",
     "meanings": [
@@ -30135,6 +30089,17 @@
     "meanings": [
       {
         "definition": "Yoshlatmoq feʼlining orttirma nisbati.",
+        "examples": []
+      }
+    ],
+    "idioms": []
+  },
+  {
+    "word": "yoshlay",
+    "part_of_speech": "ravish",
+    "meanings": [
+      {
+        "definition": "Yosh holatda, yoshligida. Bu elda go‘daklar yoshlay o‘lmaydi. G‘. G‘ulom.",
         "examples": []
       }
     ],
@@ -32450,6 +32415,41 @@
         "examples": []
       }
     ]
+  },
+  {
+    "word": "yoy i",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "aynan kamalak 1. Hakimbek o‘n to‘rt botmon yoyni qo‘liga ushlab, ko‘tarib tortdi.",
+        "examples": [
+          "«Alpomish». Yoyo‘qi nishon yog‘ochiga “taq”etib urilgani baralla eshitildi — P. Qodirov, Yudduzli tunlar"
+        ]
+      },
+      {
+        "definition": "eskirgan aynan qavs I. Katta yoy. Yoy ichiga olmoq.",
+        "examples": []
+      },
+      {
+        "definition": "matematika Aylananing istalgan ikki nuqtasi orasidagi bo‘lagi.",
+        "examples": [
+          "Parallel vatarlar orasidagi yoylar bir-biriga tengdir. «Geometriya». Qaddini yoy qilmoq Beli egilmoq, bukchaymoq. Akrom mirob, qaddini yoy qilganicha, odamlar oqimiga qo‘shilib borardi — E. Usmonov, Yolqin Elektr yoyi fiz. Ikki elektrod oralig‘ida yonib turgan yoy."
+        ]
+      }
+    ],
+    "idioms": []
+  },
+  {
+    "word": "yoy ii",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "aynan yo I.",
+        "examples": []
+      }
+    ],
+    "idioms": [],
+    "etymology": ""
   },
   {
     "url": "https://izoh.uz/word/yoyandoz",

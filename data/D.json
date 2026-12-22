@@ -1364,7 +1364,7 @@
     "idioms": []
   },
   {
-    "word": "dagalai",
+    "word": "dagalay",
     "part_of_speech": "sheva",
     "meanings": [
       {
@@ -11537,7 +11537,7 @@
     "etymology": "forscha — ahmoq, anqov; qo‘pol"
   },
   {
-    "word": "davangidai",
+    "word": "davangiday",
     "part_of_speech": "",
     "meanings": [
       {
@@ -11768,17 +11768,6 @@
     "etymology": "arabcha دولت — boylik"
   },
   {
-    "word": "davlatboi",
-    "part_of_speech": "botanika",
-    "meanings": [
-      {
-        "definition": "Shakli uzunchoq, tusi sarg‘ish ertapishar, yozgi qovun navi.",
-        "examples": []
-      }
-    ],
-    "idioms": []
-  },
-  {
     "url": "https://izoh.uz/word/davlatboshi",
     "word": "davlatboshi",
     "part_of_speech": "ot",
@@ -11791,6 +11780,17 @@
             "source": "Yusuf va Ahmad"
           }
         ]
+      }
+    ],
+    "idioms": []
+  },
+  {
+    "word": "davlatboy",
+    "part_of_speech": "botanika",
+    "meanings": [
+      {
+        "definition": "Shakli uzunchoq, tusi sarg‘ish ertapishar, yozgi qovun navi.",
+        "examples": []
       }
     ],
     "idioms": []
@@ -16673,6 +16673,17 @@
     "idioms": []
   },
   {
+    "word": "delfinsimonlar",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "Sutemizuvchilar sinfining tishli kitlar kenja turkumiga mansub oilasi.",
+        "examples": []
+      }
+    ],
+    "idioms": []
+  },
+  {
     "word": "delimitasiya",
     "part_of_speech": "",
     "meanings": [
@@ -16741,30 +16752,6 @@
     "idioms": []
   },
   {
-    "word": "delvagai",
-    "part_of_speech": "sheva",
-    "meanings": [
-      {
-        "definition": "Engil va yupqa qilib tikilgan xalat; engil ust kiyim.",
-        "examples": [
-          "Uning sochlari jingila-jingila, yuz va ko‘zlari do‘nduq, ustida yashil baxmaldan burma qilib tikilgan chiroyli delvagay kiyimi bor edi — A. Qodiriy, Jinlar bazmi"
-        ]
-      }
-    ],
-    "idioms": []
-  },
-  {
-    "word": "delfinsimonlar",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "Sutemizuvchilar sinfining tishli kitlar kenja turkumiga mansub oilasi.",
-        "examples": []
-      }
-    ],
-    "idioms": []
-  },
-  {
     "word": "delta i",
     "part_of_speech": "",
     "meanings": [
@@ -16789,6 +16776,19 @@
     ],
     "idioms": [],
     "etymology": "yunoncha delta"
+  },
+  {
+    "word": "delvagay",
+    "part_of_speech": "sheva",
+    "meanings": [
+      {
+        "definition": "Engil va yupqa qilib tikilgan xalat; engil ust kiyim.",
+        "examples": [
+          "Uning sochlari jingila-jingila, yuz va ko‘zlari do‘nduq, ustida yashil baxmaldan burma qilib tikilgan chiroyli delvagay kiyimi bor edi — A. Qodiriy, Jinlar bazmi"
+        ]
+      }
+    ],
+    "idioms": []
   },
   {
     "url": "https://izoh.uz/word/demagog",
@@ -19334,6 +19334,18 @@
     "idioms": []
   },
   {
+    "word": "devalvasiya",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "Muomaladagi qadrsizlangan pullarni bekor qilib, boshqa biletlar bilan almashtirish yoki qadrsizlangan pul bahosini tushirish yo‘li bilan o‘tkaziladigan pul islohoti. …ya’ni bu yerda iqtisodiy nayranglar — pulni deval’vasiya qilishga o‘rin qolmaydi. Gazetadan. Ochiq devalvasiya Eski qog‘oz pul muayyan qismining muomaladan chiqarilishi yoki qadrsizlangan pulning almashtirilishi. Yopiq (yoki yashirin) devalvasiya Muomaladagi qadrsizlangan qog‘oz pullardan bir qismining ular qiymatini pasaytirgan holda muomalada saqlab qolinishi.",
+        "examples": []
+      }
+    ],
+    "idioms": [],
+    "etymology": "de- + fransuzcha evaluation — baho, narx; qiymat"
+  },
+  {
     "url": "https://izoh.uz/word/devalvatsiya",
     "word": "devalvatsiya",
     "part_of_speech": "ot",
@@ -19371,18 +19383,6 @@
     ]
   },
   {
-    "word": "devalvasiya",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "Muomaladagi qadrsizlangan pullarni bekor qilib, boshqa biletlar bilan almashtirish yoki qadrsizlangan pul bahosini tushirish yo‘li bilan o‘tkaziladigan pul islohoti. …ya’ni bu yerda iqtisodiy nayranglar — pulni deval’vasiya qilishga o‘rin qolmaydi. Gazetadan. Ochiq devalvasiya Eski qog‘oz pul muayyan qismining muomaladan chiqarilishi yoki qadrsizlangan pulning almashtirilishi. Yopiq (yoki yashirin) devalvasiya Muomaladagi qadrsizlangan qog‘oz pullardan bir qismining ular qiymatini pasaytirgan holda muomalada saqlab qolinishi.",
-        "examples": []
-      }
-    ],
-    "idioms": [],
-    "etymology": "de- + fransuzcha evaluation — baho, narx; qiymat"
-  },
-  {
     "word": "devband",
     "part_of_speech": "",
     "meanings": [
@@ -19410,7 +19410,7 @@
     "etymology": "dev + charx"
   },
   {
-    "word": "devdai",
+    "word": "devday",
     "part_of_speech": "",
     "meanings": [
       {
@@ -40247,17 +40247,6 @@
     ]
   },
   {
-    "word": "dukai",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "so‘zlashuv tilida Biror joy, tashkilot, hokimiyatning mansabdor kattalaridan, kazolaridan hisoblanadigan kimsa; kuzir. Mahalla do‘kaylari.",
-        "examples": []
-      }
-    ],
-    "idioms": []
-  },
-  {
     "word": "dukart",
     "part_of_speech": "",
     "meanings": [
@@ -40278,6 +40267,17 @@
         "examples": [
           "Ko‘zlari kattakatta Muhammadalibek toza yuvilibtaralgan, dukartlangan soqolini asta silar edi — M. Osim, Karvon yo‘llarida"
         ]
+      }
+    ],
+    "idioms": []
+  },
+  {
+    "word": "dukay",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "so‘zlashuv tilida Biror joy, tashkilot, hokimiyatning mansabdor kattalaridan, kazolaridan hisoblanadigan kimsa; kuzir. Mahalla do‘kaylari.",
+        "examples": []
       }
     ],
     "idioms": []

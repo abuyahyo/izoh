@@ -2837,6 +2837,20 @@
     ]
   },
   {
+    "word": "kalkulyasiya",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "Tovar, mahsulot va sh.",
+        "examples": [
+          "k. ning tannarxini hamda xarid va sotish bahosini hisoblash; shunday hisoblashda to‘ldiriladigan varaq; narsaning tannarxi va sotish narxi aniq ko‘rsatilgan ma’lumot. Har bir kishiga kalkulyasiya bo‘yicha alohida kosa va tarelkada palov suziladi — S. Ahmad, Palovga e’tibor"
+        ]
+      }
+    ],
+    "idioms": [],
+    "etymology": "lotincha calculatio — hisoblab chiqarish, hisob-kitob"
+  },
+  {
     "url": "https://izoh.uz/word/kalkulyator",
     "word": "kalkulyator",
     "part_of_speech": "ot",
@@ -3754,6 +3768,18 @@
     "idioms": []
   },
   {
+    "word": "kalsii",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "Mendeleev davriy sistemasining II guruhiga mansub kimyoviy element; ohaktosh, marmar va sh. k. tarkibida bo‘ladigan kumushsimon yaltiroq metall.",
+        "examples": []
+      }
+    ],
+    "idioms": [],
+    "etymology": "lotincha calx, calcis — ohak"
+  },
+  {
     "url": "https://izoh.uz/word/kalta",
     "word": "kalta",
     "part_of_speech": "sifat",
@@ -4352,32 +4378,6 @@
     ],
     "idioms": [],
     "etymology": "forscha — chekish asbobi"
-  },
-  {
-    "word": "kalkulyasiya",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "Tovar, mahsulot va sh.",
-        "examples": [
-          "k. ning tannarxini hamda xarid va sotish bahosini hisoblash; shunday hisoblashda to‘ldiriladigan varaq; narsaning tannarxi va sotish narxi aniq ko‘rsatilgan ma’lumot. Har bir kishiga kalkulyasiya bo‘yicha alohida kosa va tarelkada palov suziladi — S. Ahmad, Palovga e’tibor"
-        ]
-      }
-    ],
-    "idioms": [],
-    "etymology": "lotincha calculatio — hisoblab chiqarish, hisob-kitob"
-  },
-  {
-    "word": "kalsii",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "Mendeleev davriy sistemasining II guruhiga mansub kimyoviy element; ohaktosh, marmar va sh. k. tarkibida bo‘ladigan kumushsimon yaltiroq metall.",
-        "examples": []
-      }
-    ],
-    "idioms": [],
-    "etymology": "lotincha calx, calcis — ohak"
   },
   {
     "url": "https://izoh.uz/word/kam",
@@ -9515,6 +9515,18 @@
     "idioms": []
   },
   {
+    "word": "karer",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "Uncha chuqurlikda bo‘lmagan foydali qazilmalarni (ko‘mir, qum va sh. k.) ochiq usulda qazib olish korxonasi; shunday qazib olish natijasida hosil bo‘lgan chuqurlik. Ohangaron havzasidagi jami ko‘mirning 80 prosenti karerdan qazib olinmoqda. Gazetadan.",
+        "examples": []
+      }
+    ],
+    "idioms": [],
+    "etymology": "fransuzcha carriere < lotincha quadraria — tosh maydalaydigan joy"
+  },
+  {
     "url": "https://izoh.uz/word/kareta",
     "word": "kareta",
     "part_of_speech": "ot",
@@ -11156,18 +11168,6 @@
       }
     ],
     "idioms": []
-  },
-  {
-    "word": "karer",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "Uncha chuqurlikda bo‘lmagan foydali qazilmalarni (ko‘mir, qum va sh. k.) ochiq usulda qazib olish korxonasi; shunday qazib olish natijasida hosil bo‘lgan chuqurlik. Ohangaron havzasidagi jami ko‘mirning 80 prosenti karerdan qazib olinmoqda. Gazetadan.",
-        "examples": []
-      }
-    ],
-    "idioms": [],
-    "etymology": "fransuzcha carriere < lotincha quadraria — tosh maydalaydigan joy"
   },
   {
     "word": "kas",
@@ -12903,6 +12903,19 @@
     "etymology": "lotincha castoreum — bobr bezlaridan olingan moysimon suyuqlik < yunoncha kastor"
   },
   {
+    "word": "kastryul",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "(KA) [nem.",
+        "examples": [
+          "Kasserolle < fr. casserolle — dastali tova] Odatda, silindr shaklida bo‘ladigan, ikki bandi, qulog‘i va qopqog‘i bor, asosan, ovqat pishiriladigan yoki saqlanadigan metall idish. Shunday deb… kastryulni ikki qulog‘idan ko‘tarib, yotoqxonaga kirib keta boshladi — X. To‘xtaboev, Shirin qovunlar mamlakati"
+        ]
+      }
+    ],
+    "idioms": []
+  },
+  {
     "url": "https://izoh.uz/word/kastryulka",
     "word": "kastryulka",
     "part_of_speech": "ot",
@@ -12914,19 +12927,6 @@
             "text": "Shunday deb kastryulni ikki qulogʻidan koʻtarib, yotoqxonaga kirib keta boshladi.",
             "source": "X. Toʻxtaboyev, Shirin qovunlar mamlakati"
           }
-        ]
-      }
-    ],
-    "idioms": []
-  },
-  {
-    "word": "kastryul",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "(KA) [nem.",
-        "examples": [
-          "Kasserolle < fr. casserolle — dastali tova] Odatda, silindr shaklida bo‘ladigan, ikki bandi, qulog‘i va qopqog‘i bor, asosan, ovqat pishiriladigan yoki saqlanadigan metall idish. Shunday deb… kastryulni ikki qulog‘idan ko‘tarib, yotoqxonaga kirib keta boshladi — X. To‘xtaboev, Shirin qovunlar mamlakati"
         ]
       }
     ],
@@ -34431,6 +34431,20 @@
     "idioms": []
   },
   {
+    "word": "konferanse",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "Estrada tomoshalarida konsertlarni olib boruvchi, nomerlarni e’lon qiluvchi va o‘yinlar orasida o‘zi ham hazil, kulgili nomerlar ijro etuvchi artist.",
+        "examples": [
+          "Konferans’e navbatdagi nomerni e’lon qilgani chiqqanda ham qarsaklar guldurosi tinmagan edi — M. Ismoiliy, Bizning roman"
+        ]
+      }
+    ],
+    "idioms": [],
+    "etymology": "fransuzcha conferencier — xabar, axborot beruvchi; ma’ruzachi"
+  },
+  {
     "url": "https://izoh.uz/word/konferansye",
     "word": "konferansye",
     "part_of_speech": "ot",
@@ -34446,20 +34460,6 @@
       }
     ],
     "idioms": []
-  },
-  {
-    "word": "konferanse",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "Estrada tomoshalarida konsertlarni olib boruvchi, nomerlarni e’lon qiluvchi va o‘yinlar orasida o‘zi ham hazil, kulgili nomerlar ijro etuvchi artist.",
-        "examples": [
-          "Konferans’e navbatdagi nomerni e’lon qilgani chiqqanda ham qarsaklar guldurosi tinmagan edi — M. Ismoiliy, Bizning roman"
-        ]
-      }
-    ],
-    "idioms": [],
-    "etymology": "fransuzcha conferencier — xabar, axborot beruvchi; ma’ruzachi"
   },
   {
     "url": "https://izoh.uz/word/konferens-zal",
@@ -35997,6 +35997,36 @@
     "etymology": "lotincha consultans, consultantis — maslahat beruvchi"
   },
   {
+    "word": "konsultasiya",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "Mutaxassisning yoki bilimdon, omil kishining biror masala bo‘yicha maslahati. Konsultasiya byurosi.",
+        "examples": []
+      },
+      {
+        "definition": "O‘qituvchilarning fanni o‘zlashtirish uchun o‘quvchilarga beradigan yordami; shunday yordam berish mashg‘uloti. Institutda har bir imtihon oldidan konsultasiyalar o‘tkaziladi.",
+        "examples": [
+          {
+            "text": "Nigora imtihon oldidan konsul’tasiyaga kelganda, Sulaymonov degan kimyoo‘qituvchisi imtihonlardan o‘tishiga yordam bermoqchi bo‘lgan. M. Qoriev, Oydin kechalar",
+            "source": ""
+          }
+        ]
+      },
+      {
+        "definition": "Mutaxassislar maslahati orqali aholiga yordam ko‘rsatuvchi muassasa. Yuridik konsultasiya. Bolalar konsultasiyasi.",
+        "examples": [
+          {
+            "text": "Uni [Sidiqjonni] uzil-kesil tinchitish uchun Ziyodaxon yuridik konsul’tasiyaga borib, eng yaxshi yuristga uchrashishni maslahat berdi. A. Qahhor, Qo‘shchinor chiroqlari",
+            "source": ""
+          }
+        ]
+      }
+    ],
+    "idioms": [],
+    "etymology": "lotincha consultatio — maslahat"
+  },
+  {
     "url": "https://izoh.uz/word/konsultativ",
     "word": "konsultativ",
     "part_of_speech": "sifat",
@@ -36058,36 +36088,6 @@
       }
     ],
     "idioms": []
-  },
-  {
-    "word": "konsultasiya",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "Mutaxassisning yoki bilimdon, omil kishining biror masala bo‘yicha maslahati. Konsultasiya byurosi.",
-        "examples": []
-      },
-      {
-        "definition": "O‘qituvchilarning fanni o‘zlashtirish uchun o‘quvchilarga beradigan yordami; shunday yordam berish mashg‘uloti. Institutda har bir imtihon oldidan konsultasiyalar o‘tkaziladi.",
-        "examples": [
-          {
-            "text": "Nigora imtihon oldidan konsul’tasiyaga kelganda, Sulaymonov degan kimyoo‘qituvchisi imtihonlardan o‘tishiga yordam bermoqchi bo‘lgan. M. Qoriev, Oydin kechalar",
-            "source": ""
-          }
-        ]
-      },
-      {
-        "definition": "Mutaxassislar maslahati orqali aholiga yordam ko‘rsatuvchi muassasa. Yuridik konsultasiya. Bolalar konsultasiyasi.",
-        "examples": [
-          {
-            "text": "Uni [Sidiqjonni] uzil-kesil tinchitish uchun Ziyodaxon yuridik konsul’tasiyaga borib, eng yaxshi yuristga uchrashishni maslahat berdi. A. Qahhor, Qo‘shchinor chiroqlari",
-            "source": ""
-          }
-        ]
-      }
-    ],
-    "idioms": [],
-    "etymology": "lotincha consultatio — maslahat"
   },
   {
     "url": "https://izoh.uz/word/konsumerizm",
@@ -36967,6 +36967,17 @@
     ]
   },
   {
+    "word": "konyunktivit",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "Ko‘z shilliq pardasi — kon’yunktivaning yallig‘lanishi.",
+        "examples": []
+      }
+    ],
+    "idioms": []
+  },
+  {
     "url": "https://izoh.uz/word/konyunktura",
     "word": "konyunktura",
     "part_of_speech": "ot",
@@ -36982,17 +36993,6 @@
     ],
     "idioms": [],
     "etymology": "lotincha conjunctura < conjungere — biriktirmoq, qo‘shmoq"
-  },
-  {
-    "word": "konyunktivit",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "Ko‘z shilliq pardasi — kon’yunktivaning yallig‘lanishi.",
-        "examples": []
-      }
-    ],
-    "idioms": []
   },
   {
     "word": "kooperasiya",
@@ -53211,19 +53211,6 @@
     "idioms": []
   },
   {
-    "word": "kukai",
-    "part_of_speech": "sheva",
-    "meanings": [
-      {
-        "definition": "Ko‘ngil, dil.",
-        "examples": [
-          "Bu gaplarni ko‘kayingga keltirma, Xush kelibsan ona manzil, ona joy. «Yusuf va Ahmad». [Qorasochning]… qiyiq ko‘zlari qizday qiliqli yigitlarning ham ko‘kayida tug‘yon qo‘zg‘atar edi — T. Sulaymon, Qorasoch Avazxon buni o‘ldirib, ko‘kayi o‘sib, ko‘tarilib, otidan tushib, yayov bo‘ldi. «Malikai ayyor». Ko‘kayini kesmoq (yoki kuydirmoq) Dilini og‘ritmoq, ranjitmoq. Bolam, deb bag‘ringga bosding. Mening ko‘kayimdi kesding. «Malikai ayyor». Qaboq uyib, dimog‘ini kuydirma, Xafa qilib, ko‘kayini kuydirma. «Gulnorpari». …keyingi ko‘rguliklar ko‘kayini kesgan ko‘klam… g‘am-alamda qovurilib yotgan xonadon uchun pichan g‘aramlab berishdi. «Sharq yulduzi»."
-        ]
-      }
-    ],
-    "idioms": []
-  },
-  {
     "word": "kukalam",
     "part_of_speech": "",
     "meanings": [
@@ -53284,6 +53271,19 @@
       {
         "definition": "Ovqatga qo‘shib eyiladigan (kashnich, ukrop kabi rezavor) o‘simliklar; oshko‘k. Xushbo‘y mevalar, ayniqsa ko‘katlar, turli nav sabzavotlar juda mo‘l yog‘ildi. Oybek, Nur qidirib. Ko‘kat rastasi, qovun bozor, ho‘l meva, quruq meva rastalarini ko‘rib, yon ko‘chadan pastladik. «Mushtum».",
         "examples": []
+      }
+    ],
+    "idioms": []
+  },
+  {
+    "word": "kukay",
+    "part_of_speech": "sheva",
+    "meanings": [
+      {
+        "definition": "Ko‘ngil, dil.",
+        "examples": [
+          "Bu gaplarni ko‘kayingga keltirma, Xush kelibsan ona manzil, ona joy. «Yusuf va Ahmad». [Qorasochning]… qiyiq ko‘zlari qizday qiliqli yigitlarning ham ko‘kayida tug‘yon qo‘zg‘atar edi — T. Sulaymon, Qorasoch Avazxon buni o‘ldirib, ko‘kayi o‘sib, ko‘tarilib, otidan tushib, yayov bo‘ldi. «Malikai ayyor». Ko‘kayini kesmoq (yoki kuydirmoq) Dilini og‘ritmoq, ranjitmoq. Bolam, deb bag‘ringga bosding. Mening ko‘kayimdi kesding. «Malikai ayyor». Qaboq uyib, dimog‘ini kuydirma, Xafa qilib, ko‘kayini kuydirma. «Gulnorpari». …keyingi ko‘rguliklar ko‘kayini kesgan ko‘klam… g‘am-alamda qovurilib yotgan xonadon uchun pichan g‘aramlab berishdi. «Sharq yulduzi»."
+        ]
       }
     ],
     "idioms": []
@@ -54172,6 +54172,42 @@
     "idioms": []
   },
   {
+    "word": "kulminasion",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "Eng yuqori nuqtasiga etgan; avjiga chiqqan. Kul’minasion nuqta.",
+        "examples": []
+      }
+    ],
+    "idioms": []
+  },
+  {
+    "word": "kulminasiya",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "astronomiya Yoritqichlarning osmon meridianidan o‘tish payti, er sathiga nisbatan eng tik, eng yuqori nuqtaga kelishi.",
+        "examples": []
+      },
+      {
+        "definition": "Adabiyot va san’atda: voqea-hodisalar, konfliktlar rivojining eng muhim, eng keskinlashgan payti, qahramonlarning to‘qnashuvi hal qilinadigan, tugunning echimi boshlanadigan lahza. Hikoyaning kul’minasiyasi.",
+        "examples": [
+          {
+            "text": "Boisi, har bir asarda tugun, kul’minasiya, echim, tadrijiylik degan unsurlar bo‘lishi kerak.",
+            "source": "Gazetadan"
+          }
+        ]
+      },
+      {
+        "definition": "Biror narsaning rivojida eng yuqori nuqta, eng yuqori nuqtaga ko‘tarilish; avj. Ishning kul’minasiyasi.",
+        "examples": []
+      }
+    ],
+    "idioms": [],
+    "etymology": "lotincha culmen, culminis — tepa, cho‘qqi"
+  },
+  {
     "url": "https://izoh.uz/word/kulminatsion",
     "word": "kulminatsion",
     "part_of_speech": "sifat",
@@ -54411,6 +54447,23 @@
     "idioms": []
   },
   {
+    "word": "kultivasiya",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "Erni, ekin qator oralarini kultivator bilan ishlash. Kultivasiya qilmoq. G‘o‘zalarga kul’tivasiya bilan bir vaqtda o‘g‘it solinadi.",
+        "examples": [
+          {
+            "text": "Yozgi parvarish davrida chopiq, kultivasiya oldidan solinadigan o‘g‘it solinmadi. I. Rahim, Chin muhabbat",
+            "source": ""
+          }
+        ]
+      }
+    ],
+    "idioms": [],
+    "etymology": "lotincha cultus — (erga) ishlov berish; o‘simliklarni parvarishlash"
+  },
+  {
     "url": "https://izoh.uz/word/kultivator",
     "word": "kultivator",
     "part_of_speech": "ot",
@@ -54530,59 +54583,6 @@
       }
     ],
     "idioms": []
-  },
-  {
-    "word": "kulminasion",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "Eng yuqori nuqtasiga etgan; avjiga chiqqan. Kul’minasion nuqta.",
-        "examples": []
-      }
-    ],
-    "idioms": []
-  },
-  {
-    "word": "kulminasiya",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "astronomiya Yoritqichlarning osmon meridianidan o‘tish payti, er sathiga nisbatan eng tik, eng yuqori nuqtaga kelishi.",
-        "examples": []
-      },
-      {
-        "definition": "Adabiyot va san’atda: voqea-hodisalar, konfliktlar rivojining eng muhim, eng keskinlashgan payti, qahramonlarning to‘qnashuvi hal qilinadigan, tugunning echimi boshlanadigan lahza. Hikoyaning kul’minasiyasi.",
-        "examples": [
-          {
-            "text": "Boisi, har bir asarda tugun, kul’minasiya, echim, tadrijiylik degan unsurlar bo‘lishi kerak.",
-            "source": "Gazetadan"
-          }
-        ]
-      },
-      {
-        "definition": "Biror narsaning rivojida eng yuqori nuqta, eng yuqori nuqtaga ko‘tarilish; avj. Ishning kul’minasiyasi.",
-        "examples": []
-      }
-    ],
-    "idioms": [],
-    "etymology": "lotincha culmen, culminis — tepa, cho‘qqi"
-  },
-  {
-    "word": "kultivasiya",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "Erni, ekin qator oralarini kultivator bilan ishlash. Kultivasiya qilmoq. G‘o‘zalarga kul’tivasiya bilan bir vaqtda o‘g‘it solinadi.",
-        "examples": [
-          {
-            "text": "Yozgi parvarish davrida chopiq, kultivasiya oldidan solinadigan o‘g‘it solinmadi. I. Rahim, Chin muhabbat",
-            "source": ""
-          }
-        ]
-      }
-    ],
-    "idioms": [],
-    "etymology": "lotincha cultus — (erga) ishlov berish; o‘simliklarni parvarishlash"
   },
   {
     "word": "kuma",
@@ -56944,6 +56944,22 @@
     "idioms": []
   },
   {
+    "word": "kurer",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "Shoshilinch topshiriqlarni tarqatuvchi, diplomatik xat-xabar va jo‘natmalarni etkazib beruvchi mansabdor shaxs.",
+        "examples": []
+      },
+      {
+        "definition": "Muassasaning rasmiy ish qog‘ozlarini tegishli joyga tarqatuvchi, olib borib beruvchi xodim.",
+        "examples": []
+      }
+    ],
+    "idioms": [],
+    "etymology": "fransuzcha courrier < lotincha currere — yugurmoq; shoshilmoq"
+  },
+  {
     "word": "kurichak",
     "part_of_speech": "tibbiyot",
     "meanings": [
@@ -57696,22 +57712,6 @@
       }
     ],
     "idioms": []
-  },
-  {
-    "word": "kurer",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "Shoshilinch topshiriqlarni tarqatuvchi, diplomatik xat-xabar va jo‘natmalarni etkazib beruvchi mansabdor shaxs.",
-        "examples": []
-      },
-      {
-        "definition": "Muassasaning rasmiy ish qog‘ozlarini tegishli joyga tarqatuvchi, olib borib beruvchi xodim.",
-        "examples": []
-      }
-    ],
-    "idioms": [],
-    "etymology": "fransuzcha courrier < lotincha currere — yugurmoq; shoshilmoq"
   },
   {
     "url": "https://izoh.uz/word/kusa",
@@ -61038,6 +61038,17 @@
     "idioms": []
   },
   {
+    "word": "kyat",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "Myanma (Birma)ning asosiy pul birligi.",
+        "examples": []
+      }
+    ],
+    "idioms": []
+  },
+  {
     "word": "kynoartist",
     "part_of_speech": "",
     "meanings": [
@@ -61061,16 +61072,5 @@
     ],
     "idioms": [],
     "etymology": "lotincha curium < fransuzcha Curie — er-xotin Per Kyuri va Mariya Sklodovskaya-Kyuri familiyasidan"
-  },
-  {
-    "word": "kyat",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "Myanma (Birma)ning asosiy pul birligi.",
-        "examples": []
-      }
-    ],
-    "idioms": []
   }
 ]

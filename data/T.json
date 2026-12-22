@@ -19040,7 +19040,7 @@
     ]
   },
   {
-    "word": "tariqsai",
+    "word": "tariqsay",
     "part_of_speech": "",
     "meanings": [
       {
@@ -21455,7 +21455,7 @@
     "idioms": []
   },
   {
-    "word": "tarvaqai",
+    "word": "tarvaqay",
     "part_of_speech": "",
     "meanings": [
       {
@@ -50754,28 +50754,6 @@
     "idioms": []
   },
   {
-    "word": "tinmai",
-    "part_of_speech": "ravish",
-    "meanings": [
-      {
-        "definition": "To‘xtamasdan, tinimsiz.",
-        "examples": [
-          "Yigitlar, go‘yo karamzor boshidagi daraxtlarda tinmay sayrayotgan bulbulga quloq solayotgandek, jim qolishdi — P. Tursun, O‘qituvchi"
-        ]
-      },
-      {
-        "definition": "Davomli tarzda, surunkasiga, uzluksiz. Ikki kun tinmay qor yog‘di. Mehnatkashlarning ongini tinmay oshirib bormoq.",
-        "examples": [
-          {
-            "text": "Endilikda shaharda har turli mish-mishlar tarqalib, siz hurmatli zotning podshohga qarshi gaplaringizni ayg‘oqchilar tinmay etkazib turibdi. Mirmuhsin, Me’mor",
-            "source": ""
-          }
-        ]
-      }
-    ],
-    "idioms": []
-  },
-  {
     "word": "tinmaiin",
     "part_of_speech": "",
     "meanings": [
@@ -50793,6 +50771,28 @@
       {
         "definition": "aynan tinmay. Bu kecha Shoqosim juda xursand edi. Tinmasdan qiziq narsalarni so‘zlaydi. Oybek, Tanlangan asarlar. Tinmasdan aylanardi O‘rtada kosa. Olardilar damba-dam Kosadan bo‘sa. G‘ayratiy.",
         "examples": []
+      }
+    ],
+    "idioms": []
+  },
+  {
+    "word": "tinmay",
+    "part_of_speech": "ravish",
+    "meanings": [
+      {
+        "definition": "To‘xtamasdan, tinimsiz.",
+        "examples": [
+          "Yigitlar, go‘yo karamzor boshidagi daraxtlarda tinmay sayrayotgan bulbulga quloq solayotgandek, jim qolishdi — P. Tursun, O‘qituvchi"
+        ]
+      },
+      {
+        "definition": "Davomli tarzda, surunkasiga, uzluksiz. Ikki kun tinmay qor yog‘di. Mehnatkashlarning ongini tinmay oshirib bormoq.",
+        "examples": [
+          {
+            "text": "Endilikda shaharda har turli mish-mishlar tarqalib, siz hurmatli zotning podshohga qarshi gaplaringizni ayg‘oqchilar tinmay etkazib turibdi. Mirmuhsin, Me’mor",
+            "source": ""
+          }
+        ]
       }
     ],
     "idioms": []
@@ -54733,7 +54733,7 @@
     "etymology": "Tirnokdarini boti-rib, chiziq hosil qilmoq; yulmoq, timda-lamoq, tirnamoq. Mehmon [mehmonxonadagi"
   },
   {
-    "word": "tirnoqsai",
+    "word": "tirnoqsay",
     "part_of_speech": "",
     "meanings": [
       {
@@ -58821,7 +58821,7 @@
     "idioms": []
   },
   {
-    "word": "to'pondai",
+    "word": "to'ponday",
     "part_of_speech": "",
     "meanings": [
       {
@@ -58883,7 +58883,7 @@
     "idioms": []
   },
   {
-    "word": "to'qai",
+    "word": "to'qay",
     "part_of_speech": "",
     "meanings": [
       {
@@ -60237,7 +60237,7 @@
     "idioms": []
   },
   {
-    "word": "tog'dai",
+    "word": "tog'day",
     "part_of_speech": "",
     "meanings": [
       {
@@ -60727,40 +60727,6 @@
       }
     ],
     "idioms": []
-  },
-  {
-    "word": "toi i",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "Bolalarga nisbatan erkalash ma’nosini bildiradi. Uning uzoq yurtida, quyosh va gullar diyori O‘zbekistonda qolgan duogo‘y kampir onasi uni — yolg‘iz o‘g‘lini erkalar ekan, har vaqt: «Rustam toyim! Arslon toyim!» deb atamasmidi. Oybek, Quyosh qoraymas.",
-        "examples": []
-      },
-      {
-        "definition": "Ba’zi atoqli otlarning tarkibiy qismiga kiradi yoki erkalatish uchun ularga qo‘shib aytiladi.",
-        "examples": [
-          "Xoltoy, O‘rintoy, Halimtoy. Toy-toy turmoq shv. ayn. g‘oz-g‘oz turmoq q. g‘oz-g‘oz. Omontoyning qizi Bo‘stonxon toytoy turadigan bo‘lib qolibdi — S. Ahmad, Cho‘l shamollari"
-        ]
-      }
-    ],
-    "idioms": []
-  },
-  {
-    "word": "toi ii",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "Katta to‘p qilib taxlab yoki bosib bog‘langan mol va shu tarzdagi mol o‘lchovi. Paxta toylari. Besh toy gazlama. Toy qilmoq.",
-        "examples": [
-          {
-            "text": "Bo‘riev kecha u [Samandarov] bilan kuni bo‘yi bazada qop, toy, yashik, bochkalar orasida ivirsidi. A. Muxtor, Tug‘ilish. Pudratchi uni ishga olib, toy naxma tashishga qo‘ydi. H. G‘ulom, Mash’al",
-            "source": ""
-          }
-        ]
-      }
-    ],
-    "idioms": [],
-    "etymology": "forscha — tax, qat; burma; bukik joy; bog‘lam; to‘p"
   },
   {
     "url": "https://izoh.uz/word/toifa",
@@ -70331,6 +70297,40 @@
     ]
   },
   {
+    "word": "toy i",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "Bolalarga nisbatan erkalash ma’nosini bildiradi. Uning uzoq yurtida, quyosh va gullar diyori O‘zbekistonda qolgan duogo‘y kampir onasi uni — yolg‘iz o‘g‘lini erkalar ekan, har vaqt: «Rustam toyim! Arslon toyim!» deb atamasmidi. Oybek, Quyosh qoraymas.",
+        "examples": []
+      },
+      {
+        "definition": "Ba’zi atoqli otlarning tarkibiy qismiga kiradi yoki erkalatish uchun ularga qo‘shib aytiladi.",
+        "examples": [
+          "Xoltoy, O‘rintoy, Halimtoy. Toy-toy turmoq shv. ayn. g‘oz-g‘oz turmoq q. g‘oz-g‘oz. Omontoyning qizi Bo‘stonxon toytoy turadigan bo‘lib qolibdi — S. Ahmad, Cho‘l shamollari"
+        ]
+      }
+    ],
+    "idioms": []
+  },
+  {
+    "word": "toy ii",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "Katta to‘p qilib taxlab yoki bosib bog‘langan mol va shu tarzdagi mol o‘lchovi. Paxta toylari. Besh toy gazlama. Toy qilmoq.",
+        "examples": [
+          {
+            "text": "Bo‘riev kecha u [Samandarov] bilan kuni bo‘yi bazada qop, toy, yashik, bochkalar orasida ivirsidi. A. Muxtor, Tug‘ilish. Pudratchi uni ishga olib, toy naxma tashishga qo‘ydi. H. G‘ulom, Mash’al",
+            "source": ""
+          }
+        ]
+      }
+    ],
+    "idioms": [],
+    "etymology": "forscha — tax, qat; burma; bukik joy; bog‘lam; to‘p"
+  },
+  {
     "url": "https://izoh.uz/word/toycha",
     "word": "toycha",
     "part_of_speech": "ot",
@@ -71428,7 +71428,7 @@
     ]
   },
   {
-    "word": "toʻtidai",
+    "word": "toʻtiday",
     "part_of_speech": "",
     "meanings": [
       {
@@ -89775,7 +89775,7 @@
     "etymology": "arabcha — yangilik, kamyoblik; sovg‘a; qochirim, piching"
   },
   {
-    "word": "turg'ai",
+    "word": "turg'ay",
     "part_of_speech": "",
     "meanings": [
       {

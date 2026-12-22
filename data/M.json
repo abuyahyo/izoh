@@ -3512,18 +3512,6 @@
     "etymology": "arabcha — o‘lik, o‘lgan"
   },
   {
-    "word": "mai i",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "Yangicha yil hisobida beshinchi oy nomi.",
-        "examples": []
-      }
-    ],
-    "idioms": [],
-    "etymology": "lotincha maius < yunon va rim mifologiyasidagi er ma’budasi Mayya (Mayesta) nomidan"
-  },
-  {
     "word": "mailiga",
     "part_of_speech": "",
     "meanings": [
@@ -10605,6 +10593,18 @@
     "etymology": "italyancha marsala"
   },
   {
+    "word": "marseleza",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "(M — katta) Fransuz burjua inqilobi davrida — 1792 yilda yozilgan, keyinchalik Fransiyaning milliy gimniga aylangan inqilobiy ko‘shiq. Marselliklarning qurolli otryadlari yangi revolyusion qo‘shiqni — «Marsel’eza»ni aytib borardilar. «Yangi tarix».",
+        "examples": []
+      }
+    ],
+    "idioms": [],
+    "etymology": "fransuzcha Marseillaise < Fransiyadagi Marseill (Marsel) shahri nomidan"
+  },
+  {
     "url": "https://izoh.uz/word/marselyeza",
     "word": "marselyeza",
     "part_of_speech": "ot",
@@ -10620,18 +10620,6 @@
       }
     ],
     "idioms": []
-  },
-  {
-    "word": "marseleza",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "(M — katta) Fransuz burjua inqilobi davrida — 1792 yilda yozilgan, keyinchalik Fransiyaning milliy gimniga aylangan inqilobiy ko‘shiq. Marselliklarning qurolli otryadlari yangi revolyusion qo‘shiqni — «Marsel’eza»ni aytib borardilar. «Yangi tarix».",
-        "examples": []
-      }
-    ],
-    "idioms": [],
-    "etymology": "fransuzcha Marseillaise < Fransiyadagi Marseill (Marsel) shahri nomidan"
   },
   {
     "url": "https://izoh.uz/word/marsh",
@@ -15903,6 +15891,18 @@
     ],
     "idioms": [],
     "etymology": "arabcha — ombor; ulkan do‘kon; xazina"
+  },
+  {
+    "word": "may i",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "Yangicha yil hisobida beshinchi oy nomi.",
+        "examples": []
+      }
+    ],
+    "idioms": [],
+    "etymology": "lotincha maius < yunon va rim mifologiyasidagi er ma’budasi Mayya (Mayesta) nomidan"
   },
   {
     "url": "https://izoh.uz/word/mayak",
@@ -31339,6 +31339,18 @@
     "idioms": []
   },
   {
+    "word": "modeler",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "aynan modelchi. Korxonaning model’erlari mahsulotlarning yangi zamonaviy xillarini yaratish borasida samarali ish olib bormoqdalar. Gazetadan.",
+        "examples": []
+      }
+    ],
+    "idioms": [],
+    "etymology": "fransuzcha modeleur — model tayyorlovchi"
+  },
+  {
     "url": "https://izoh.uz/word/modellashtir",
     "word": "modellashtir",
     "part_of_speech": "fe’l",
@@ -31388,18 +31400,6 @@
         "examples": []
       }
     ]
-  },
-  {
-    "word": "modeler",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "aynan modelchi. Korxonaning model’erlari mahsulotlarning yangi zamonaviy xillarini yaratish borasida samarali ish olib bormoqdalar. Gazetadan.",
-        "examples": []
-      }
-    ],
-    "idioms": [],
-    "etymology": "fransuzcha modeleur — model tayyorlovchi"
   },
   {
     "url": "https://izoh.uz/word/moderator",
@@ -31912,7 +31912,7 @@
     "etymology": "forscha — oy nuri, oydin"
   },
   {
-    "word": "moidai",
+    "word": "moiday",
     "part_of_speech": "",
     "meanings": [
       {
@@ -42346,6 +42346,17 @@
     "idioms": []
   },
   {
+    "word": "multi",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "\\.iom. multum — ancha, ko‘p] Baynalmilal o‘zlashma qo‘shma so‘zlarning tarkibiy qismi bo‘lib, biror narsaning ko‘pligini, ko‘p qaytarilishi (karraliligi)ni bildiradi.",
+        "examples": []
+      }
+    ],
+    "idioms": []
+  },
+  {
     "url": "https://izoh.uz/word/multimedia",
     "word": "multimedia",
     "part_of_speech": "ot",
@@ -42370,6 +42381,29 @@
     ],
     "idioms": [],
     "etymology": "multi- + millioner"
+  },
+  {
+    "word": "multiplikasion",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "kino Multiplikasiyaga oid; multiplikasiya yo‘li bilan ishlangan. Mul’tiplikasion fil’m.",
+        "examples": []
+      }
+    ],
+    "idioms": []
+  },
+  {
+    "word": "multiplikasiya",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "kino Harakatdagi narsalarning ketma-ket keladigan turli holatlarini aks ettiruvchi surat yoki qo‘g‘irchoqlarni rasmga olish yo‘li bilan film tayyorlash va shu yo‘l bilan olingan kinofilm.",
+        "examples": []
+      }
+    ],
+    "idioms": [],
+    "etymology": "lotincha multiplicatio — ko‘paytirish"
   },
   {
     "word": "multiplikator",
@@ -42490,40 +42524,6 @@
       }
     ],
     "idioms": []
-  },
-  {
-    "word": "multi",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "\\.iom. multum — ancha, ko‘p] Baynalmilal o‘zlashma qo‘shma so‘zlarning tarkibiy qismi bo‘lib, biror narsaning ko‘pligini, ko‘p qaytarilishi (karraliligi)ni bildiradi.",
-        "examples": []
-      }
-    ],
-    "idioms": []
-  },
-  {
-    "word": "multiplikasion",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "kino Multiplikasiyaga oid; multiplikasiya yo‘li bilan ishlangan. Mul’tiplikasion fil’m.",
-        "examples": []
-      }
-    ],
-    "idioms": []
-  },
-  {
-    "word": "multiplikasiya",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "kino Harakatdagi narsalarning ketma-ket keladigan turli holatlarini aks ettiruvchi surat yoki qo‘g‘irchoqlarni rasmga olish yo‘li bilan film tayyorlash va shu yo‘l bilan olingan kinofilm.",
-        "examples": []
-      }
-    ],
-    "idioms": [],
-    "etymology": "lotincha multiplicatio — ko‘paytirish"
   },
   {
     "url": "https://izoh.uz/word/mum",

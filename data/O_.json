@@ -474,22 +474,6 @@
     "idioms": []
   },
   {
-    "word": "o'lai",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": ": voy o‘lay und. s. Biror noto‘g‘ri ish yoki xatti-harakat tufayli hayajonga tushganlikni ifodalash uchun qo‘llanadi (odatda xotin-qizlar nutqida). Voy o‘lay, nima ish qilib qo‘yding!",
-        "examples": [
-          {
-            "text": "Voy o‘lay, men qanday qilib aytaman?P. Tursun, O‘qituvchi",
-            "source": ""
-          }
-        ]
-      }
-    ],
-    "idioms": []
-  },
-  {
     "word": "o'lan ii",
     "part_of_speech": "",
     "meanings": [
@@ -514,6 +498,22 @@
         "examples": [
           {
             "text": "Mardon ularning [jalloblarning\\ gapiga unamaganda, tovoniga behi tayoq bilan urib o‘lasi qildilar. M. Osim, Elchilar",
+            "source": ""
+          }
+        ]
+      }
+    ],
+    "idioms": []
+  },
+  {
+    "word": "o'lay",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": ": voy o‘lay und. s. Biror noto‘g‘ri ish yoki xatti-harakat tufayli hayajonga tushganlikni ifodalash uchun qo‘llanadi (odatda xotin-qizlar nutqida). Voy o‘lay, nima ish qilib qo‘yding!",
+        "examples": [
+          {
+            "text": "Voy o‘lay, men qanday qilib aytaman?P. Tursun, O‘qituvchi",
             "source": ""
           }
         ]
@@ -2946,7 +2946,7 @@
     ]
   },
   {
-    "word": "oʻqdai",
+    "word": "oʻqday",
     "part_of_speech": "",
     "meanings": [
       {

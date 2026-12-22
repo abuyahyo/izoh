@@ -2038,7 +2038,7 @@
     "etymology": "y. jjjl — daraxt, poya, novda; torli, chertma musiqa asbobi nomi"
   },
   {
-    "word": "udag'ai",
+    "word": "udag'ay",
     "part_of_speech": "",
     "meanings": [
       {
@@ -2897,7 +2897,7 @@
     "idioms": []
   },
   {
-    "word": "ui-joi",
+    "word": "ui-joy",
     "part_of_speech": "",
     "meanings": [
       {
@@ -4011,7 +4011,7 @@
     "idioms": []
   },
   {
-    "word": "ulardai",
+    "word": "ularday",
     "part_of_speech": "",
     "meanings": [
       {
@@ -5407,6 +5407,18 @@
     "idioms": []
   },
   {
+    "word": "ultra",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "Baynalmilal o‘zlashma qo‘shma so‘zlarning birinchi qismi: miqsor va sifat belgilariga ko‘ra me’yordan, haddan tashqari; eng chetki, oxirgi, o‘ta kabi ma’nolarni bildiradi, mas., ul’tramikroskop, ul’tratovush kabi.",
+        "examples": []
+      }
+    ],
+    "idioms": [],
+    "etymology": "lotincha ultra — ustida, yuqori; chegaradan tashqari"
+  },
+  {
     "url": "https://izoh.uz/word/ultrabinafsha",
     "word": "ultrabinafsha",
     "part_of_speech": "sifat",
@@ -5893,18 +5905,6 @@
       }
     ],
     "idioms": []
-  },
-  {
-    "word": "ultra",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "Baynalmilal o‘zlashma qo‘shma so‘zlarning birinchi qismi: miqsor va sifat belgilariga ko‘ra me’yordan, haddan tashqari; eng chetki, oxirgi, o‘ta kabi ma’nolarni bildiradi, mas., ul’tramikroskop, ul’tratovush kabi.",
-        "examples": []
-      }
-    ],
-    "idioms": [],
-    "etymology": "lotincha ultra — ustida, yuqori; chegaradan tashqari"
   },
   {
     "word": "umarmoq",
@@ -7521,7 +7521,19 @@
     "etymology": "Yo‘lchi:"
   },
   {
-    "word": "unaqai",
+    "url": "https://izoh.uz/word/unaqangi",
+    "word": "unaqangi",
+    "part_of_speech": "olmosh",
+    "meanings": [
+      {
+        "definition": "aynan Unaqa.",
+        "examples": []
+      }
+    ],
+    "idioms": []
+  },
+  {
+    "word": "unaqay",
     "part_of_speech": "",
     "meanings": [
       {
@@ -7533,18 +7545,6 @@
       },
       {
         "definition": "Kimsa yoki narsaning o‘ng tomonida bo‘ladigan, o‘ng tomonga oid. O‘naqay etik. O‘naqay qo‘lqop. O‘naqay oshiq (hayvonning o‘ng oyog‘idan olingan oshiq).",
-        "examples": []
-      }
-    ],
-    "idioms": []
-  },
-  {
-    "url": "https://izoh.uz/word/unaqangi",
-    "word": "unaqangi",
-    "part_of_speech": "olmosh",
-    "meanings": [
-      {
-        "definition": "aynan Unaqa.",
         "examples": []
       }
     ],
@@ -7881,21 +7881,6 @@
     "idioms": []
   },
   {
-    "word": "undai",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "ko‘rs. olm.",
-        "examples": [
-          "U kabi, o‘shanga o‘xshash; unaqa. [Elmurod:] Ishtahasini bo‘g‘ib qo‘yish kerak unday odamlarning — P. Tursun, O‘qituvchi",
-          "[Tavhidiy:] Ya’ni senham um, deganingizmi bu!? Mirza Bahrom unday ma’no chiqishini sira ko‘zda tutmagan ekan, o‘sal bo‘ldi — A. Qahhor, Millatchilar",
-          "Biroq Sharofat unday qilmadi. Uo‘zini erga otib urdi-yu, xuddi ilon chaqqanday to‘lg‘anib, yig‘i boshladi — A. Qahhor, Qo‘shchinor chiroqlari"
-        ]
-      }
-    ],
-    "idioms": []
-  },
-  {
     "url": "https://izoh.uz/word/undal",
     "word": "undal",
     "part_of_speech": "fe’l",
@@ -7977,6 +7962,21 @@
       {
         "definition": "Undamoq feʼlining birgalik nisbati.",
         "examples": []
+      }
+    ],
+    "idioms": []
+  },
+  {
+    "word": "unday",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "ko‘rs. olm.",
+        "examples": [
+          "U kabi, o‘shanga o‘xshash; unaqa. [Elmurod:] Ishtahasini bo‘g‘ib qo‘yish kerak unday odamlarning — P. Tursun, O‘qituvchi",
+          "[Tavhidiy:] Ya’ni senham um, deganingizmi bu!? Mirza Bahrom unday ma’no chiqishini sira ko‘zda tutmagan ekan, o‘sal bo‘ldi — A. Qahhor, Millatchilar",
+          "Biroq Sharofat unday qilmadi. Uo‘zini erga otib urdi-yu, xuddi ilon chaqqanday to‘lg‘anib, yig‘i boshladi — A. Qahhor, Qo‘shchinor chiroqlari"
+        ]
       }
     ],
     "idioms": []
@@ -8119,7 +8119,7 @@
     "idioms": []
   },
   {
-    "word": "ung'ai",
+    "word": "ung'ay",
     "part_of_speech": "",
     "meanings": [
       {
@@ -9404,7 +9404,7 @@
     "idioms": []
   },
   {
-    "word": "uq-yoi",
+    "word": "uq-yoy",
     "part_of_speech": "",
     "meanings": [
       {
@@ -9595,7 +9595,7 @@
     "idioms": []
   },
   {
-    "word": "uqdai",
+    "word": "uqday",
     "part_of_speech": "",
     "meanings": [
       {
@@ -12488,7 +12488,18 @@
     "idioms": []
   },
   {
-    "word": "ushandai",
+    "word": "ushandaiicha",
+    "part_of_speech": "so‘zlashuv tili",
+    "meanings": [
+      {
+        "definition": "O‘shandayligicha.",
+        "examples": []
+      }
+    ],
+    "idioms": []
+  },
+  {
+    "word": "ushanday",
     "part_of_speech": "",
     "meanings": [
       {
@@ -12499,17 +12510,6 @@
             "source": ""
           }
         ]
-      }
-    ],
-    "idioms": []
-  },
-  {
-    "word": "ushandaiicha",
-    "part_of_speech": "so‘zlashuv tili",
-    "meanings": [
-      {
-        "definition": "O‘shandayligicha.",
-        "examples": []
       }
     ],
     "idioms": []

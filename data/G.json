@@ -1431,6 +1431,18 @@
     "etymology": "italyan olimi lotincha Galvani nomidan"
   },
   {
+    "word": "galvanizasiya",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "Tibbiyotda kuchi va kuchlanishi past bo‘lgan o‘zgarmas elektr toki bilan davolash.",
+        "examples": []
+      }
+    ],
+    "idioms": [],
+    "etymology": "italyan olimi lotincha Galvani (Galvani) nomidan"
+  },
+  {
     "url": "https://izoh.uz/word/galvanizatsiya",
     "word": "galvanizatsiya",
     "part_of_speech": "ot",
@@ -1488,18 +1500,6 @@
       }
     ],
     "idioms": []
-  },
-  {
-    "word": "galvanizasiya",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "Tibbiyotda kuchi va kuchlanishi past bo‘lgan o‘zgarmas elektr toki bilan davolash.",
-        "examples": []
-      }
-    ],
-    "idioms": [],
-    "etymology": "italyan olimi lotincha Galvani (Galvani) nomidan"
   },
   {
     "word": "gamadril",
@@ -6709,7 +6709,7 @@
     "idioms": []
   },
   {
-    "word": "gelagai",
+    "word": "gelagay",
     "part_of_speech": "sheva",
     "meanings": [
       {
@@ -13694,6 +13694,18 @@
     "idioms": []
   },
   {
+    "word": "gorelef",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "Tasvirning yarmidan ko‘prog‘i tekislik sathidan bo‘rttirib ishlanadigan haykaltaroshlik turi. Binolarga bitiladigan yodgorliklar, barel’ef va gorel’ef kishilarda tasviriy san’atga, haykaltaroshlikka ham qiziqish, muhabbat uyg‘otib boradi. «San’at».",
+        "examples": []
+      }
+    ],
+    "idioms": [],
+    "etymology": "fransuzcha haut-relief — baland relef"
+  },
+  {
     "url": "https://izoh.uz/word/gorelka",
     "word": "gorelka",
     "part_of_speech": "ot",
@@ -13721,18 +13733,6 @@
         "examples": []
       }
     ]
-  },
-  {
-    "word": "gorelef",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "Tasvirning yarmidan ko‘prog‘i tekislik sathidan bo‘rttirib ishlanadigan haykaltaroshlik turi. Binolarga bitiladigan yodgorliklar, barel’ef va gorel’ef kishilarda tasviriy san’atga, haykaltaroshlikka ham qiziqish, muhabbat uyg‘otib boradi. «San’at».",
-        "examples": []
-      }
-    ],
-    "idioms": [],
-    "etymology": "fransuzcha haut-relief — baland relef"
   },
   {
     "url": "https://izoh.uz/word/gorilla",
@@ -17794,7 +17794,7 @@
     "etymology": "gul + etim"
   },
   {
-    "word": "gulgai",
+    "word": "gulgay",
     "part_of_speech": "sheva",
     "meanings": [
       {
@@ -19136,7 +19136,7 @@
     "etymology": "forscha — qubba, ravoq"
   },
   {
-    "word": "gumbazdai",
+    "word": "gumbazday",
     "part_of_speech": "",
     "meanings": [
       {
@@ -20168,7 +20168,7 @@
     "idioms": []
   },
   {
-    "word": "gupchakdai",
+    "word": "gupchakday",
     "part_of_speech": "",
     "meanings": [
       {

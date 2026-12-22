@@ -4443,17 +4443,6 @@
     "etymology": "nemischa Rand — chet, chekka; qirra, zih"
   },
   {
-    "word": "rantye",
-    "part_of_speech": "",
-    "etymology": "fransuzcha rentier",
-    "meanings": [
-      {
-        "definition": "Renta.",
-        "examples": []
-      }
-    ]
-  },
-  {
     "word": "rante",
     "part_of_speech": "iqtisod",
     "meanings": [
@@ -4464,6 +4453,17 @@
     ],
     "idioms": [],
     "etymology": "fransuzcha rentier — renta"
+  },
+  {
+    "word": "rantye",
+    "part_of_speech": "",
+    "etymology": "fransuzcha rentier",
+    "meanings": [
+      {
+        "definition": "Renta.",
+        "examples": []
+      }
+    ]
   },
   {
     "word": "rap",
@@ -11822,6 +11822,34 @@
     "etymology": "fransuzcha relais < relayer — almashtirmoq"
   },
   {
+    "word": "relef i",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "geografiya Er sirtidagi tabiiy yoki sun’iy ravishda hosil bo‘lgan har xil notekisliklar — past-balandlik, tog‘liknishabliklar majmui. Tog‘li rel’ef. O‘zbekiston rel’efining tuzilishi xilma-xil.",
+        "examples": [
+          {
+            "text": "Toshkent zaminining ustki qiyofasi, ya’ni relefi xuddi shu bosqichda shakllandi. «Fan va turmush»",
+            "source": ""
+          }
+        ]
+      }
+    ],
+    "idioms": [],
+    "etymology": "fransuzcha relief < lotincha relevo — (bir oz) ko‘taraman"
+  },
+  {
+    "word": "relef ii",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "Haykaltaroshlikning bir turi: muayyan sathga nisbatan bo‘rtma yoki o‘yma tasvir; bo‘rtma naqsh.",
+        "examples": []
+      }
+    ],
+    "idioms": []
+  },
+  {
     "url": "https://izoh.uz/word/releli",
     "word": "releli",
     "part_of_speech": "sifat",
@@ -11989,34 +12017,6 @@
             "source": "Fan va turmush"
           }
         ]
-      }
-    ],
-    "idioms": []
-  },
-  {
-    "word": "relef i",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "geografiya Er sirtidagi tabiiy yoki sun’iy ravishda hosil bo‘lgan har xil notekisliklar — past-balandlik, tog‘liknishabliklar majmui. Tog‘li rel’ef. O‘zbekiston rel’efining tuzilishi xilma-xil.",
-        "examples": [
-          {
-            "text": "Toshkent zaminining ustki qiyofasi, ya’ni relefi xuddi shu bosqichda shakllandi. «Fan va turmush»",
-            "source": ""
-          }
-        ]
-      }
-    ],
-    "idioms": [],
-    "etymology": "fransuzcha relief < lotincha relevo — (bir oz) ko‘taraman"
-  },
-  {
-    "word": "relef ii",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "Haykaltaroshlikning bir turi: muayyan sathga nisbatan bo‘rtma yoki o‘yma tasvir; bo‘rtma naqsh.",
-        "examples": []
       }
     ],
     "idioms": []
@@ -13645,18 +13645,6 @@
     "idioms": []
   },
   {
-    "url": "https://izoh.uz/word/revalvatsiya",
-    "word": "revalvatsiya",
-    "part_of_speech": "ot",
-    "meanings": [
-      {
-        "definition": "iqtisodiyot Milliy valyuta-pul birligi kursini boshqa mamlakatlar yoki xalqaro valyuta-pul birliklari kursiga nisbatan rasmiy ravishda oshirish.",
-        "examples": []
-      }
-    ],
-    "idioms": []
-  },
-  {
     "word": "revalvasiya",
     "part_of_speech": "iqtisod",
     "meanings": [
@@ -13667,6 +13655,18 @@
     ],
     "idioms": [],
     "etymology": "re- + lotincha valeo — ahamiyatga, qiymatga egaman"
+  },
+  {
+    "url": "https://izoh.uz/word/revalvatsiya",
+    "word": "revalvatsiya",
+    "part_of_speech": "ot",
+    "meanings": [
+      {
+        "definition": "iqtisodiyot Milliy valyuta-pul birligi kursini boshqa mamlakatlar yoki xalqaro valyuta-pul birliklari kursiga nisbatan rasmiy ravishda oshirish.",
+        "examples": []
+      }
+    ],
+    "idioms": []
   },
   {
     "url": "https://izoh.uz/word/revansh",
@@ -14529,6 +14529,17 @@
     "idioms": []
   },
   {
+    "word": "rezbapi",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "Rezbasi bor, rezba solingan. O‘n rez’bali bolt.",
+        "examples": []
+      }
+    ],
+    "idioms": []
+  },
+  {
     "url": "https://izoh.uz/word/rezeksiya",
     "word": "rezeksiya",
     "part_of_speech": "ot",
@@ -14983,17 +14994,6 @@
     "etymology": "fransuzcha resume < resumer — qisqacha bayon qilmoq"
   },
   {
-    "word": "rezbapi",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "Rezbasi bor, rezba solingan. O‘n rez’bali bolt.",
-        "examples": []
-      }
-    ],
-    "idioms": []
-  },
-  {
     "url": "https://izoh.uz/word/RFB",
     "word": "RFB",
     "part_of_speech": "qisqartma so‘z",
@@ -15138,23 +15138,23 @@
     "etymology": "arabcha — xalat, kiyim"
   },
   {
-    "url": "https://izoh.uz/word/rieltor",
-    "word": "rieltor",
-    "part_of_speech": "ot",
+    "word": "riel",
+    "part_of_speech": "",
     "meanings": [
       {
-        "definition": "Koʻchmas mulkni oldi-sotdi qilish yoki ijaraga olishda vositachilik qiladigan dallol.",
+        "definition": "Kambodja Qirolligida pul birligi.",
         "examples": []
       }
     ],
     "idioms": []
   },
   {
-    "word": "riel",
-    "part_of_speech": "",
+    "url": "https://izoh.uz/word/rieltor",
+    "word": "rieltor",
+    "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "Kambodja Qirolligida pul birligi.",
+        "definition": "Koʻchmas mulkni oldi-sotdi qilish yoki ijaraga olishda vositachilik qiladigan dallol.",
         "examples": []
       }
     ],
@@ -15534,21 +15534,6 @@
     "etymology": "arabcha — noziklik, muloyimlik, ko‘ngilchanlik"
   },
   {
-    "word": "risarlik",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "O‘rta asrlarda G‘arbiy va Markaziy Evropada asosan harbiy feodallardan iborat imtiyozli ijtimoiy tabaqa. Al’amon! Al’amon! Bu ne haqorat! Qayda oliyjanob risarlik ruhi? A. Sher, Qadimgi kuy.",
-        "examples": []
-      },
-      {
-        "definition": "ko‘chma Fidokorlik, oliyhimmatlik, oliyjanoblik.",
-        "examples": []
-      }
-    ],
-    "idioms": []
-  },
-  {
     "word": "risar",
     "part_of_speech": "",
     "meanings": [
@@ -15563,6 +15548,21 @@
     ],
     "idioms": [],
     "etymology": "nemischa Ritter — otliq, chavandoz"
+  },
+  {
+    "word": "risarlik",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "O‘rta asrlarda G‘arbiy va Markaziy Evropada asosan harbiy feodallardan iborat imtiyozli ijtimoiy tabaqa. Al’amon! Al’amon! Bu ne haqorat! Qayda oliyjanob risarlik ruhi? A. Sher, Qadimgi kuy.",
+        "examples": []
+      },
+      {
+        "definition": "ko‘chma Fidokorlik, oliyhimmatlik, oliyjanoblik.",
+        "examples": []
+      }
+    ],
+    "idioms": []
   },
   {
     "url": "https://izoh.uz/word/rishta",
@@ -21749,7 +21749,7 @@
     "idioms": []
   },
   {
-    "word": "rustamdai",
+    "word": "rustamday",
     "part_of_speech": "",
     "meanings": [
       {

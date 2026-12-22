@@ -36432,6 +36432,17 @@
     "idioms": []
   },
   {
+    "word": "sinkalamoq",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "Sinkaga solib ko‘kish tus bermoq. Ko‘ylakni sinkalamoq.",
+        "examples": []
+      }
+    ],
+    "idioms": []
+  },
+  {
     "url": "https://izoh.uz/word/sinkalan",
     "word": "sinkalan",
     "part_of_speech": "fe’l",
@@ -37334,17 +37345,6 @@
     "meanings": [
       {
         "definition": "O‘zaro mos ravishda, ayni bir vaqtda sodir bo‘lishlik. Harakatlarning sinxronligi.",
-        "examples": []
-      }
-    ],
-    "idioms": []
-  },
-  {
-    "word": "sinkalamoq",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "Sinkaga solib ko‘kish tus bermoq. Ko‘ylakni sinkalamoq.",
         "examples": []
       }
     ],
@@ -44844,7 +44844,7 @@
     "etymology": "arabcha + forscha - so‘figa o‘xshash"
   },
   {
-    "word": "so'fito'rg'ai",
+    "word": "so'fito'rg'ay",
     "part_of_speech": "",
     "meanings": [
       {
@@ -61874,6 +61874,26 @@
     "idioms": []
   },
   {
+    "word": "stil i",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "Muayyan davr yoki oqim adabiyoti va san’atidagi, shuningdek, alohida bir muallif yoki alohida asardagi tasviriy vositalarning g‘oyaviy va badiiy jihatdan o‘zaro bog‘liqpigi; shunday vositalar majmui; uslub. Adabiyotda romantik stil. Arxitekturada sharq stili.",
+        "examples": []
+      },
+      {
+        "definition": "aynan uslub 2. Yozuvchining stili. Kitobiy stil'. Publisistik stil'.",
+        "examples": []
+      },
+      {
+        "definition": "aynan uslub 3. Badiiy stil'. Ilmiy stil'.",
+        "examples": []
+      }
+    ],
+    "idioms": [],
+    "etymology": "yunoncha stylos — yozuv, xat tayoqchasi"
+  },
+  {
     "url": "https://izoh.uz/word/stilist",
     "word": "stilist",
     "part_of_speech": "ot",
@@ -61954,26 +61974,6 @@
     ],
     "idioms": [],
     "etymology": "«stil» s. dan"
-  },
-  {
-    "word": "stil i",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "Muayyan davr yoki oqim adabiyoti va san’atidagi, shuningdek, alohida bir muallif yoki alohida asardagi tasviriy vositalarning g‘oyaviy va badiiy jihatdan o‘zaro bog‘liqpigi; shunday vositalar majmui; uslub. Adabiyotda romantik stil. Arxitekturada sharq stili.",
-        "examples": []
-      },
-      {
-        "definition": "aynan uslub 2. Yozuvchining stili. Kitobiy stil'. Publisistik stil'.",
-        "examples": []
-      },
-      {
-        "definition": "aynan uslub 3. Badiiy stil'. Ilmiy stil'.",
-        "examples": []
-      }
-    ],
-    "idioms": [],
-    "etymology": "yunoncha stylos — yozuv, xat tayoqchasi"
   },
   {
     "url": "https://izoh.uz/word/stimul",
@@ -65568,7 +65568,7 @@
     "idioms": []
   },
   {
-    "word": "sulakai",
+    "word": "sulakay",
     "part_of_speech": "",
     "meanings": [
       {
@@ -65684,6 +65684,22 @@
     ],
     "idioms": [],
     "etymology": "lotincha sulphur — oltingugurt"
+  },
+  {
+    "word": "sulfatlar",
+    "part_of_speech": "kimyo",
+    "meanings": [
+      {
+        "definition": "Oltingugurt (sulfat) kislotasining tuzlari.",
+        "examples": [
+          {
+            "text": "Sul’fatlar tabiatda keng tarqalgan va turli sanoat sohalarida xomashyo sifatida qo‘llanadi. «O‘zME»",
+            "source": ""
+          }
+        ]
+      }
+    ],
+    "idioms": []
   },
   {
     "url": "https://izoh.uz/word/sulfid",
@@ -66264,22 +66280,6 @@
       {
         "definition": "Suluv boʻlish, goʻzallik, chiroy.",
         "examples": []
-      }
-    ],
-    "idioms": []
-  },
-  {
-    "word": "sulfatlar",
-    "part_of_speech": "kimyo",
-    "meanings": [
-      {
-        "definition": "Oltingugurt (sulfat) kislotasining tuzlari.",
-        "examples": [
-          {
-            "text": "Sul’fatlar tabiatda keng tarqalgan va turli sanoat sohalarida xomashyo sifatida qo‘llanadi. «O‘zME»",
-            "source": ""
-          }
-        ]
       }
     ],
     "idioms": []

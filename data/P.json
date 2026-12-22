@@ -821,73 +821,6 @@
     "idioms": []
   },
   {
-    "word": "pai i",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "anatomiya Tana mushaklarini suyakka biriktirib turuvchi mustahkam, elastik to‘qima. So‘yilgan qo‘yni payidan osmoq.",
-        "examples": [
-          {
-            "text": "Otaqo‘zining ko‘zlari qisilib, jag‘ paylari turtib chiqdi. O. Yoqubov, Diyonat. Yanahar qanday go‘shtda pay, chocho‘sar, tog‘ay kabi biriktiruvchi to‘qimalar bo‘ladi. K. Mahmudov, O‘zbek tansiq taomlari",
-            "source": ""
-          }
-        ]
-      },
-      {
-        "definition": "sifat ko‘chma Mehnatda pishgan, chayir.",
-        "examples": [
-          "U qop-qora, qotma, vujudi pay bir yigit bo‘lib, aftidan yoshini chamalash qiyin edi — A. Qahhor, Qo‘shchinor chiroqlari",
-          "Zabardast, pahlavon, ko‘rkam, kelishgan, Vujudi pay, chayir, mehnatda pishgan. Habibiy. Payini qirqmoq Mavqeidan mahrum etadigan zarba etkazmoq. Hozir esa onasining qornidan kecha tushgan tirranchalar ham nuqul kattalarning payini qirqish, ko‘pchilik oldida obro‘sizlantirishni o‘ylaydi — D. Nuriy, Osmon ustuni",
-          "-Hiziq odamlar, — dedi u yana, — bir-birini ko‘rolmaydi: o‘zidan chiqqan yoqmaydi, yuqoridan kelganni sig‘dirmaydi… Davronovning ham payini qirqishdi — I. Rahim, Ixlos"
-        ]
-      }
-    ],
-    "idioms": [],
-    "etymology": "forscha — oyoq, qadam"
-  },
-  {
-    "word": "pai ii",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "(asosan o‘.p. ea j.k. shaklida) Biror maqsadni amalga oshirish yo‘lidagi astoydil harakat, urinish, qasd. Xoldor ishga kirish payida uch-to‘rt joyga uchradi. I. Rahim, Zangori kema kapitani. U [Qo‘ziboy] cho‘qqiga chiqib «Toshbuloq»ni topishda ham birinchi bo‘lish payida edi. H. Nazir, So‘nmas chaqmoqlar. Payiga tushmoq 1) ayn. payida(n) bo‘lmoq. Bilim olish payiga tushmoq. Pul topish payiga tushmoq.",
-        "examples": [
-          {
-            "text": "Hori o‘ylab-o‘ylab, she’r yozib, pul topiiting payiga tushadi. S. Ahmad, Saylanma. Oqsoqol G‘iyosiddinni kuyov qilish payiga tushib, tez-tez uyiga chaqiradigan bo‘ldi. S. Ahmad, Hukm; 2) iziga tushmoq, iz quvmoq. -Milisiya payimizga tushganga o‘xshaydi, — dedi shofyor orqaga alanglab. Yo. Shukurov, Uch savol. Payida(n) bo‘lmoq Biror maqsadni ko‘zlamoq, biror maqsad yo‘lida astoydil harakat qilmoq, urinmoq. O‘qishning payida bo‘ling, bolalar",
-            "source": ""
-          },
-          {
-            "text": "Hunarni o‘rganish payidan bo‘lgin, bolam [dedi kampir Saidaga]. E. Raimov, Ajab qishloq. Sen ham axir qarab turmasdan, boshqacharoq yo‘l bilan bo‘lsa ham, tirikchilikning payida bo‘lsang, o‘g‘lim. G‘. G‘ulom, Tanlangan asarlar. Payida yurmoq Biror maqsad bilan ketiga tushib, payt poylab yurmoq. U bir narsaning payida yuribdi",
-            "source": ""
-          },
-          {
-            "text": "Abdujabborxo‘ja… pulni ko‘rganda, rahm-shafqatni unutib qo‘yadigan, g‘ayratli, bo‘sh-bayov odamlarni ishlatib, boylik orttirish payida yurgan kishilardan edi. M. Osim, Tilsiz guvoh",
-            "source": ""
-          }
-        ]
-      }
-    ],
-    "idioms": [],
-    "etymology": "forscha — tovon, oyoq; iz"
-  },
-  {
-    "word": "pai v",
-    "part_of_speech": "iqtisod",
-    "meanings": [
-      {
-        "definition": "Biror shirkat, aksiyadorlar jamiyati ishida qatnashish uchun ko‘shiladigan hissa, ulush. Pay puli. Pay qo‘shmoq.",
-        "examples": [
-          {
-            "text": "…ko‘plab aksiyadorlar o‘zlarining sotib olgan aksiya va paylari evaziga dividend, ya’ni daromad olishlari kerak. Gazetadan. Pay bo‘yicha ham uning egasi, qo‘lidagi pay miqdoriga qarab, umumiy daromaddan o‘z ulushini oladi.",
-            "source": "Gazetadan"
-          }
-        ]
-      }
-    ],
-    "idioms": [],
-    "etymology": "tojikcha ijr i — hissa, ulush"
-  },
-  {
     "word": "paichilik",
     "part_of_speech": "",
     "meanings": [
@@ -2247,6 +2180,17 @@
     "etymology": "fransuzcha palme — xurmo shoxi, novdasi < lotincha palma — panja, kaft; palma, xurmo"
   },
   {
+    "word": "palmazor",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "Palma bilan band, palma o‘stirilgan er, maydon.",
+        "examples": []
+      }
+    ],
+    "idioms": []
+  },
+  {
     "url": "https://izoh.uz/word/paloch",
     "word": "paloch",
     "part_of_speech": "ot",
@@ -2487,6 +2431,18 @@
     "idioms": []
   },
   {
+    "word": "palpasiya",
+    "part_of_speech": "tibbiyot",
+    "meanings": [
+      {
+        "definition": "Bemorni tekshirish usullaridan biri: yuza to‘qimalar va chuqur a’zolarni muntazam paypaslash va shu yo‘l bilan kasallikni, kasallik belgilarini aniqlash.",
+        "examples": []
+      }
+    ],
+    "idioms": [],
+    "etymology": "lotincha palpatio — paypaslab, silab ko‘rish"
+  },
+  {
     "url": "https://izoh.uz/word/palpatsiya",
     "word": "palpatsiya",
     "part_of_speech": "ot",
@@ -2640,29 +2596,6 @@
       }
     ],
     "idioms": []
-  },
-  {
-    "word": "palmazor",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "Palma bilan band, palma o‘stirilgan er, maydon.",
-        "examples": []
-      }
-    ],
-    "idioms": []
-  },
-  {
-    "word": "palpasiya",
-    "part_of_speech": "tibbiyot",
-    "meanings": [
-      {
-        "definition": "Bemorni tekshirish usullaridan biri: yuza to‘qimalar va chuqur a’zolarni muntazam paypaslash va shu yo‘l bilan kasallikni, kasallik belgilarini aniqlash.",
-        "examples": []
-      }
-    ],
-    "idioms": [],
-    "etymology": "lotincha palpatio — paypaslab, silab ko‘rish"
   },
   {
     "url": "https://izoh.uz/word/pamflet",
@@ -12418,6 +12351,56 @@
     ]
   },
   {
+    "word": "pay i",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "anatomiya Tana mushaklarini suyakka biriktirib turuvchi mustahkam, elastik to‘qima. So‘yilgan qo‘yni payidan osmoq.",
+        "examples": [
+          {
+            "text": "Otaqo‘zining ko‘zlari qisilib, jag‘ paylari turtib chiqdi. O. Yoqubov, Diyonat. Yanahar qanday go‘shtda pay, chocho‘sar, tog‘ay kabi biriktiruvchi to‘qimalar bo‘ladi. K. Mahmudov, O‘zbek tansiq taomlari",
+            "source": ""
+          }
+        ]
+      },
+      {
+        "definition": "sifat ko‘chma Mehnatda pishgan, chayir.",
+        "examples": [
+          "U qop-qora, qotma, vujudi pay bir yigit bo‘lib, aftidan yoshini chamalash qiyin edi — A. Qahhor, Qo‘shchinor chiroqlari",
+          "Zabardast, pahlavon, ko‘rkam, kelishgan, Vujudi pay, chayir, mehnatda pishgan. Habibiy. Payini qirqmoq Mavqeidan mahrum etadigan zarba etkazmoq. Hozir esa onasining qornidan kecha tushgan tirranchalar ham nuqul kattalarning payini qirqish, ko‘pchilik oldida obro‘sizlantirishni o‘ylaydi — D. Nuriy, Osmon ustuni",
+          "-Hiziq odamlar, — dedi u yana, — bir-birini ko‘rolmaydi: o‘zidan chiqqan yoqmaydi, yuqoridan kelganni sig‘dirmaydi… Davronovning ham payini qirqishdi — I. Rahim, Ixlos"
+        ]
+      }
+    ],
+    "idioms": [],
+    "etymology": "forscha — oyoq, qadam"
+  },
+  {
+    "word": "pay ii",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "(asosan o‘.p. ea j.k. shaklida) Biror maqsadni amalga oshirish yo‘lidagi astoydil harakat, urinish, qasd. Xoldor ishga kirish payida uch-to‘rt joyga uchradi. I. Rahim, Zangori kema kapitani. U [Qo‘ziboy] cho‘qqiga chiqib «Toshbuloq»ni topishda ham birinchi bo‘lish payida edi. H. Nazir, So‘nmas chaqmoqlar. Payiga tushmoq 1) ayn. payida(n) bo‘lmoq. Bilim olish payiga tushmoq. Pul topish payiga tushmoq.",
+        "examples": [
+          {
+            "text": "Hori o‘ylab-o‘ylab, she’r yozib, pul topiiting payiga tushadi. S. Ahmad, Saylanma. Oqsoqol G‘iyosiddinni kuyov qilish payiga tushib, tez-tez uyiga chaqiradigan bo‘ldi. S. Ahmad, Hukm; 2) iziga tushmoq, iz quvmoq. -Milisiya payimizga tushganga o‘xshaydi, — dedi shofyor orqaga alanglab. Yo. Shukurov, Uch savol. Payida(n) bo‘lmoq Biror maqsadni ko‘zlamoq, biror maqsad yo‘lida astoydil harakat qilmoq, urinmoq. O‘qishning payida bo‘ling, bolalar",
+            "source": ""
+          },
+          {
+            "text": "Hunarni o‘rganish payidan bo‘lgin, bolam [dedi kampir Saidaga]. E. Raimov, Ajab qishloq. Sen ham axir qarab turmasdan, boshqacharoq yo‘l bilan bo‘lsa ham, tirikchilikning payida bo‘lsang, o‘g‘lim. G‘. G‘ulom, Tanlangan asarlar. Payida yurmoq Biror maqsad bilan ketiga tushib, payt poylab yurmoq. U bir narsaning payida yuribdi",
+            "source": ""
+          },
+          {
+            "text": "Abdujabborxo‘ja… pulni ko‘rganda, rahm-shafqatni unutib qo‘yadigan, g‘ayratli, bo‘sh-bayov odamlarni ishlatib, boylik orttirish payida yurgan kishilardan edi. M. Osim, Tilsiz guvoh",
+            "source": ""
+          }
+        ]
+      }
+    ],
+    "idioms": [],
+    "etymology": "forscha — tovon, oyoq; iz"
+  },
+  {
     "word": "pay iv",
     "part_of_speech": "",
     "meanings": [
@@ -12427,6 +12410,23 @@
       }
     ],
     "idioms": []
+  },
+  {
+    "word": "pay v",
+    "part_of_speech": "iqtisod",
+    "meanings": [
+      {
+        "definition": "Biror shirkat, aksiyadorlar jamiyati ishida qatnashish uchun ko‘shiladigan hissa, ulush. Pay puli. Pay qo‘shmoq.",
+        "examples": [
+          {
+            "text": "…ko‘plab aksiyadorlar o‘zlarining sotib olgan aksiya va paylari evaziga dividend, ya’ni daromad olishlari kerak. Gazetadan. Pay bo‘yicha ham uning egasi, qo‘lidagi pay miqdoriga qarab, umumiy daromaddan o‘z ulushini oladi.",
+            "source": "Gazetadan"
+          }
+        ]
+      }
+    ],
+    "idioms": [],
+    "etymology": "tojikcha ijr i — hissa, ulush"
   },
   {
     "url": "https://izoh.uz/word/payariqlik",
@@ -14215,6 +14215,23 @@
     "idioms": []
   },
   {
+    "word": "pechene",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "Ko‘pincha shirin xamirdan kichik to‘garak, to‘rtburchak va b. shakllarda o‘tda, o‘t taftida pishirilgan egulik. Shirin pechen’e. Pechen’e bilan choy ichmoq.",
+        "examples": [
+          {
+            "text": "Uy bekasi o‘zining asl ruhiga kirdi, jangchilarni qiyom va pechen’e bilan mehmon qildi. Oybek, Quyosh qoraymas",
+            "source": ""
+          }
+        ]
+      }
+    ],
+    "idioms": [],
+    "etymology": "ruscha pech — «olovda pishirmoq, yopmoq» flotincha dan hosil qilingan ot"
+  },
+  {
     "url": "https://izoh.uz/word/pechenye",
     "word": "pechenye",
     "part_of_speech": "ot",
@@ -14234,23 +14251,6 @@
       }
     ],
     "idioms": []
-  },
-  {
-    "word": "pechene",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "Ko‘pincha shirin xamirdan kichik to‘garak, to‘rtburchak va b. shakllarda o‘tda, o‘t taftida pishirilgan egulik. Shirin pechen’e. Pechen’e bilan choy ichmoq.",
-        "examples": [
-          {
-            "text": "Uy bekasi o‘zining asl ruhiga kirdi, jangchilarni qiyom va pechen’e bilan mehmon qildi. Oybek, Quyosh qoraymas",
-            "source": ""
-          }
-        ]
-      }
-    ],
-    "idioms": [],
-    "etymology": "ruscha pech — «olovda pishirmoq, yopmoq» flotincha dan hosil qilingan ot"
   },
   {
     "url": "https://izoh.uz/word/pechka",
@@ -15250,6 +15250,22 @@
     ],
     "idioms": [],
     "etymology": "forscha — iflos, irkit; teridagi oq dog‘; moxov"
+  },
+  {
+    "word": "pesa",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "adabiyotshunoslik Sahnaga qo‘yish uchun mo‘ljallangan dramatik asar. To‘rt pardali pesa. Komil Yashinning «Nomus va muhabbat» p’esasi.",
+        "examples": []
+      },
+      {
+        "definition": "musiqa Kichik hajmli musiqa asari.",
+        "examples": []
+      }
+    ],
+    "idioms": [],
+    "etymology": "fransuzcha piece"
   },
   {
     "word": "peseta",
@@ -28832,7 +28848,7 @@
     ]
   },
   {
-    "word": "popukdai",
+    "word": "popukday",
     "part_of_speech": "",
     "meanings": [
       {
@@ -34165,6 +34181,33 @@
     "etymology": "lotincha — praefixum < prae — olddan, oldindan + fixus — biriktirilgan"
   },
   {
+    "word": "premer-ministr",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "Hukumat boshlig‘i, Vazirlar Mahkamasi kengashi raisi.",
+        "examples": []
+      }
+    ],
+    "idioms": [],
+    "etymology": "fransuzcha premier ministre — birinchi, bosh vazir"
+  },
+  {
+    "word": "premera",
+    "part_of_speech": "",
+    "meanings": [
+      {
+        "definition": "Yangi spektakl, estrada, sirk tomoshalari, yangi film kabilarning birinchi bor ommaviy namoyish qilinishi.",
+        "examples": [
+          "… O‘sha kuni prem’era ekan, bilim yurtining kichkina zaliga odam sig‘maydi — O. Yoqubov, Izlayman",
+          "Prem’era. Bugun hamma: rejissyordan tortib raqqosagacha, grimchidan tortib montyorgacha hayajonda. «Yoshlik». Muallif nomiga juda ko‘p teatrlardan ustma-ust telegrammalar kelar, ular Abdulla Hahhorni premeraga taklif qilishar edi — K. Qahhorova, Chorak asr hamnafas"
+        ]
+      }
+    ],
+    "idioms": [],
+    "etymology": "fransuzcha premier — birinchi"
+  },
+  {
     "word": "premyer-liga",
     "part_of_speech": "",
     "etymology": "inglizcha premier league",
@@ -34211,33 +34254,6 @@
       }
     ],
     "idioms": []
-  },
-  {
-    "word": "premer-ministr",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "Hukumat boshlig‘i, Vazirlar Mahkamasi kengashi raisi.",
-        "examples": []
-      }
-    ],
-    "idioms": [],
-    "etymology": "fransuzcha premier ministre — birinchi, bosh vazir"
-  },
-  {
-    "word": "premera",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "Yangi spektakl, estrada, sirk tomoshalari, yangi film kabilarning birinchi bor ommaviy namoyish qilinishi.",
-        "examples": [
-          "… O‘sha kuni prem’era ekan, bilim yurtining kichkina zaliga odam sig‘maydi — O. Yoqubov, Izlayman",
-          "Prem’era. Bugun hamma: rejissyordan tortib raqqosagacha, grimchidan tortib montyorgacha hayajonda. «Yoshlik». Muallif nomiga juda ko‘p teatrlardan ustma-ust telegrammalar kelar, ular Abdulla Hahhorni premeraga taklif qilishar edi — K. Qahhorova, Chorak asr hamnafas"
-        ]
-      }
-    ],
-    "idioms": [],
-    "etymology": "fransuzcha premier — birinchi"
   },
   {
     "url": "https://izoh.uz/word/preparat",
@@ -34348,18 +34364,6 @@
     "etymology": "inglizcha pressconference < fransuzcha"
   },
   {
-    "url": "https://izoh.uz/word/press-papye",
-    "word": "press-papye",
-    "part_of_speech": "ot",
-    "meanings": [
-      {
-        "definition": "Bosma qogʻoz mahkamlab qistirilgan kanselyariya asbobi; bosma.",
-        "examples": []
-      }
-    ],
-    "idioms": []
-  },
-  {
     "word": "press-pape",
     "part_of_speech": "",
     "meanings": [
@@ -34370,6 +34374,18 @@
     ],
     "idioms": [],
     "etymology": "fransuzcha press-papirs < presser — bosmoq, qismoq + papier — qog‘oz"
+  },
+  {
+    "url": "https://izoh.uz/word/press-papye",
+    "word": "press-papye",
+    "part_of_speech": "ot",
+    "meanings": [
+      {
+        "definition": "Bosma qogʻoz mahkamlab qistirilgan kanselyariya asbobi; bosma.",
+        "examples": []
+      }
+    ],
+    "idioms": []
   },
   {
     "url": "https://izoh.uz/word/press-sekretar",
@@ -40276,21 +40292,5 @@
     ],
     "idioms": [],
     "etymology": "fransuzcha puree < purer — tozalamoq < lotincha purus — toza"
-  },
-  {
-    "word": "pesa",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "adabiyotshunoslik Sahnaga qo‘yish uchun mo‘ljallangan dramatik asar. To‘rt pardali pesa. Komil Yashinning «Nomus va muhabbat» p’esasi.",
-        "examples": []
-      },
-      {
-        "definition": "musiqa Kichik hajmli musiqa asari.",
-        "examples": []
-      }
-    ],
-    "idioms": [],
-    "etymology": "fransuzcha piece"
   }
 ]
