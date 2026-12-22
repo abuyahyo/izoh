@@ -33650,12 +33650,15 @@
     "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "zid. Faqat bitta xudoga sigʻinuvchi, bir-gina xudoni eʼtirof etuvchi diniy eʼtiqod; yakka xudolik (masalan, islom dini); politeizm.",
+        "definition": "Faqat bitta xudoga sig‘inuvchi, birgina xudoni e’tirof etuvchi diniy e’tiqod; yakka xudolik (masalan, islom dini).",
         "examples": []
       }
     ],
     "idioms": [],
-    "etymology": "mono- + yunoncha theos — xudo"
+    "etymology": "mono- + yunoncha theos — xudo",
+    "antonyms": [
+      "politeizm"
+    ]
   },
   {
     "url": "https://izoh.uz/word/monotip",
