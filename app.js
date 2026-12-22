@@ -410,6 +410,13 @@ const TAG_GROUP_LABELS = {
   etym: 'Kelib chiqishi',
 };
 
+function formatTagWord(w) {
+  const s = tagTx(w);
+  const m = s.match(/^(.+?)\s+(i{1,3}|iv|v)$/i);
+  if (!m) return esc(s);
+  return `${esc(m[1])}<sup class="homonym">${m[2].toUpperCase()}</sup>`;
+}
+
 function tagTx(s) {
   return SCRIPT === 'kiril' ? latToCyr(s) : s;
 }
@@ -452,7 +459,7 @@ function renderTagWordsHtml(tag, words, page, query) {
   const slice = filtered.slice(start, start + TAG_PAGE_SIZE);
   const fmtCnt = filtered.length.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
   const listHtml = slice.length
-    ? slice.map(w => `<a class="tag-word" href="#/word/${encodeURIComponent(w)}">${esc(tagTx(w))}</a>`).join('')
+    ? slice.map(w => `<a class="tag-word" href="#/word/${encodeURIComponent(w)}"><span>${formatTagWord(w)}</span></a>`).join('')
     : `<p class="tags-sub">${esc(tagTx("Hech narsa topilmadi."))}</p>`;
   const baseHref = '#/tag/' + encodeURIComponent(tag);
   const prevHtml = cur > 1
