@@ -44362,7 +44362,24 @@
   {
     "word": "slovakcha",
     "part_of_speech": "",
-    "synonyms": "slovak slovatscha"
+    "synonyms": [
+      "s",
+      "l",
+      "o",
+      "v",
+      "a",
+      "k",
+      "s",
+      "l",
+      "o",
+      "v",
+      "a",
+      "t",
+      "s",
+      "c",
+      "h",
+      "a"
+    ]
   },
   {
     "url": "https://izoh.uz/word/slovakiyalik",
@@ -44390,7 +44407,23 @@
   {
     "word": "slovatscha",
     "part_of_speech": "",
-    "synonyms": "slovak slovakcha"
+    "synonyms": [
+      "s",
+      "l",
+      "o",
+      "v",
+      "a",
+      "k",
+      "s",
+      "l",
+      "o",
+      "v",
+      "a",
+      "k",
+      "c",
+      "h",
+      "a"
+    ]
   },
   {
     "url": "https://izoh.uz/word/sloven",
@@ -55259,7 +55292,18 @@
     "word": "soʻkongʻich",
     "part_of_speech": "",
     "etymology": "SO‘KONG‘ICH ko‘p so‘kinadigan', bo‘lar-bo‘lmasga so‘kinaveradigan'. Sen juda so‘kong‘ich bola ekansan-ku! Bu sifat o‘zbek tilida 'yomon so‘zlar aytib urish-’ ma’nosini anglatuvchi sok— fe’lining 'o‘zlik' ma’nosini ifodalovchi —(â)n qo‘shimchasini olgan shak — lidan —g‘ich qo‘shimchasi bilan yasalgan: (sok— + ân = sokân-) + g‘ich = sokâng‘ich. Bu so‘z tarkibini boshqacha talqin qilish qam mumkin: sok— fe’lining 'o‘zlik' ma’nosini ifoda — lovchi —(â)n qo‘shimchasini olgan shaklidan —g‘u qo‘shimcha-si bilan sifatdosh shakli hosil qilingan va unga —chi qo‘shimchasini qo‘shib sifat yasalgan; keyinchalik so‘z oxiridagi i unlisi talaffuz qilinmay qo‘ygan, uchinchi bo‘g‘indagi u unlisi i unlisiga almashgan: [(sok— + ân = sokân-) + g‘u = sokâng‘u] + chi = sokâng‘uchi > sokâng‘uch > sokâng‘ich",
-    "synonyms": "Og'zi shaloq",
+    "synonyms": [
+      "O",
+      "g",
+      "z",
+      "i",
+      "s",
+      "h",
+      "a",
+      "l",
+      "o",
+      "q"
+    ],
     "meanings": [
       {
         "definition": "Lidan —g‘ich qo‘shimchasi bilan yasalgan: (sok— + ân = sokân-) + g‘ich = sokâng‘ich. Bu so‘z tarkibini boshqacha talqin qilish qam mumkin: sok— fe’lining 'o‘zlik' ma’nosini ifoda — lovchi —(â)n qo‘shimchasini olgan shaklidan —g‘u qo‘shimcha-si bilan sifatdosh shakli hosil qilingan va unga —chi qo‘shimchasini qo‘shib sifat yasalgan; keyinchalik so‘z oxiridagi i unlisi talaffuz qilinmay qo‘ygan, uchinchi bo‘g‘indagi u unlisi i unlisiga almashgan: [(sok— + ân = sokân-) + g‘u = sokâng‘u] + chi = sokâng‘uchi > sokâng‘uch > sokâng‘ich.",
@@ -75431,7 +75475,6 @@
       "o",
       "n",
       "g",
-      "‘",
       "i",
       "c",
       "h"

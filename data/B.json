@@ -75373,7 +75373,6 @@
     "synonyms": [
       "b",
       "o",
-      "‘",
       "l",
       "a",
       "i"
@@ -78599,7 +78598,6 @@
       "s",
       "i",
       "n",
-      "-",
       "m",
       "b",
       "a",
@@ -94732,7 +94730,12 @@
     "word": "buzilgan",
     "part_of_speech": "",
     "etymology": "=== Antonimlari === *: sapık",
-    "antonyms": ": sapık"
+    "antonyms": [
+      "s",
+      "a",
+      "p",
+      "k"
+    ]
   },
   {
     "word": "buzilish",

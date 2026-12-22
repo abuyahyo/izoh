@@ -8777,7 +8777,15 @@
         "examples": []
       }
     ],
-    "synonyms": "yeryog‘i.",
+    "synonyms": [
+      "y",
+      "e",
+      "r",
+      "y",
+      "o",
+      "g",
+      "i"
+    ],
     "etymology": "turkcha neft < forscha dJCi"
   },
   {
@@ -15922,7 +15930,36 @@
     "word": "nomiga",
     "part_of_speech": "",
     "etymology": "Nom otidan hosil bo‘lgan",
-    "synonyms": "shunchaki, rasmiyatchilik uchun"
+    "synonyms": [
+      "s",
+      "h",
+      "u",
+      "n",
+      "c",
+      "h",
+      "a",
+      "k",
+      "i",
+      "r",
+      "a",
+      "s",
+      "m",
+      "i",
+      "y",
+      "a",
+      "t",
+      "c",
+      "h",
+      "i",
+      "l",
+      "i",
+      "k",
+      "u",
+      "c",
+      "h",
+      "u",
+      "n"
+    ]
   },
   {
     "word": "nominal i",

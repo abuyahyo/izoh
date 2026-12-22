@@ -6516,7 +6516,14 @@
   {
     "word": "sharhlamoq",
     "part_of_speech": "",
-    "synonyms": "yo‘ymoq."
+    "synonyms": [
+      "y",
+      "o",
+      "y",
+      "m",
+      "o",
+      "q"
+    ]
   },
   {
     "url": "https://izoh.uz/word/sharhlan",
@@ -23819,7 +23826,25 @@
   {
     "word": "shoʻba",
     "part_of_speech": "",
-    "synonyms": "tobe, qaram, tegishli."
+    "synonyms": [
+      "t",
+      "o",
+      "b",
+      "e",
+      "q",
+      "a",
+      "r",
+      "a",
+      "m",
+      "t",
+      "e",
+      "g",
+      "i",
+      "s",
+      "h",
+      "l",
+      "i"
+    ]
   },
   {
     "url": "https://izoh.uz/word/sho‘lp",
@@ -24801,7 +24826,6 @@
       "r",
       "l",
       "k",
-      ",",
       "a",
       "y",
       "o"

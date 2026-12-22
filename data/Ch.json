@@ -23631,14 +23631,27 @@
   {
     "word": "chogʻish",
     "part_of_speech": "",
-    "synonyms": "chog'",
-    "antonyms": "."
+    "synonyms": [
+      "c",
+      "h",
+      "o",
+      "g"
+    ],
+    "antonyms": []
   },
   {
     "word": "chogʻishtirish",
     "part_of_speech": "",
-    "synonyms": "chog'ish",
-    "antonyms": "."
+    "synonyms": [
+      "c",
+      "h",
+      "o",
+      "g",
+      "i",
+      "s",
+      "h"
+    ],
+    "antonyms": []
   },
   {
     "url": "https://izoh.uz/word/chog‘",
@@ -27177,7 +27190,21 @@
   {
     "word": "choʻchqayongʻoqdan",
     "part_of_speech": "",
-    "synonyms": "cho'chqayong'oq"
+    "synonyms": [
+      "c",
+      "h",
+      "o",
+      "c",
+      "h",
+      "q",
+      "a",
+      "y",
+      "o",
+      "n",
+      "g",
+      "o",
+      "q"
+    ]
   },
   {
     "word": "choʻntak",

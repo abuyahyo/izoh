@@ -13093,7 +13093,18 @@
   {
     "word": "katalan",
     "part_of_speech": "",
-    "synonyms": "katalancha."
+    "synonyms": [
+      "k",
+      "a",
+      "t",
+      "a",
+      "l",
+      "a",
+      "n",
+      "c",
+      "h",
+      "a"
+    ]
   },
   {
     "word": "katalancha",
@@ -16042,7 +16053,19 @@
     "word": "kechiring",
     "part_of_speech": "fe’l",
     "etymology": "Qarang: kechir",
-    "synonyms": "uzr afv eting",
+    "synonyms": [
+      "u",
+      "z",
+      "r",
+      "a",
+      "f",
+      "v",
+      "e",
+      "t",
+      "i",
+      "n",
+      "g"
+    ],
     "meanings": [
       {
         "definition": "1. Kechmoq feʼlining orttirma nisbati.",
@@ -22416,7 +22439,48 @@
     "word": "kiberbulling",
     "part_of_speech": "",
     "etymology": "ingliz. cyberbullying – zo‘ravonlik",
-    "synonyms": "cyber-mobbing, internet-mobbing, trolling, flame;"
+    "synonyms": [
+      "c",
+      "y",
+      "b",
+      "e",
+      "r",
+      "m",
+      "o",
+      "b",
+      "b",
+      "i",
+      "n",
+      "g",
+      "i",
+      "n",
+      "t",
+      "e",
+      "r",
+      "n",
+      "e",
+      "t",
+      "m",
+      "o",
+      "b",
+      "b",
+      "i",
+      "n",
+      "g",
+      "t",
+      "r",
+      "o",
+      "l",
+      "l",
+      "i",
+      "n",
+      "g",
+      "f",
+      "l",
+      "a",
+      "m",
+      "e"
+    ]
   },
   {
     "url": "https://izoh.uz/word/kiberhujum",
@@ -52673,7 +52737,15 @@
   {
     "word": "kuchsizlanishi",
     "part_of_speech": "",
-    "synonyms": ":kuchsiz"
+    "synonyms": [
+      "k",
+      "u",
+      "c",
+      "h",
+      "s",
+      "i",
+      "z"
+    ]
   },
   {
     "word": "kuchsizlanmoq",

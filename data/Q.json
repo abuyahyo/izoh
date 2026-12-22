@@ -20574,7 +20574,14 @@
     "word": "qayinsingil",
     "part_of_speech": "",
     "etymology": "QAYINSIŊIL 'erning singlisi xotiniga nis — batan, xotinning singlisi eriga nisbatan'. Qaynim-haymog‘im, hayinsinglim — yurak dog‘im (Maqol). Bu so‘z qadimgi turkiy tildagi 'xotinning tug‘ishganlari (eriga nisbatan)' ma’nosini anglatgan qayïn so‘zi bilan (Bu so‘zga doir ayrim izoqlar qaynana so‘ziga bag‘ishlangan maqolada berildi)' keyin tug‘ilgan qiz farzand' ma’nosini anglatuvchi siŋil so‘zidan (DS, 500) tarkib topgan; keyinchalik a unlisi ä unlisiga almashgan, ï unlisining qattiqlik belgisi yo‘qolgan: qayïn siŋil = qayïnsiŋil > qäyinsiŋil. Bu so‘z UTILda va imlo lug‘atida qaynsingil tarzida xato yozilgan: o‘zbek so‘zlari ichida uch undosh qator kel— maydi",
-    "synonyms": "boldiz.",
+    "synonyms": [
+      "b",
+      "o",
+      "l",
+      "d",
+      "i",
+      "z"
+    ],
     "meanings": [
       {
         "definition": "Batan, xotinning singlisi eriga nisbatan'. Qaynim-haymog‘im, hayinsinglim — yurak dog‘im (Maqol). Bu so‘z qadimgi turkiy tildagi 'xotinning tug‘ishganlari (eriga nisbatan)' ma’nosini anglatgan qayïn so‘zi bilan (Bu so‘zga doir ayrim izoqlar qaynana so‘ziga bag‘ishlangan maqolada berildi)' keyin tug‘ilgan qiz farzand' ma’nosini anglatuvchi siŋil so‘zidan (DS, 500) tarkib topgan; keyinchalik a unlisi ä unlisiga almashgan, ï unlisining qattiqlik belgisi yo‘qolgan: qayïn siŋil = qayïnsiŋil > qäyinsiŋil. Bu so‘z UTILda va imlo lug‘atida qaynsingil tarzida xato yozilgan: o‘zbek so‘zlari ichida uch undosh qator kel— maydi.",
@@ -23872,7 +23879,20 @@
         ]
       }
     ],
-    "synonyms": "yonmoq, do‘nmoq"
+    "synonyms": [
+      "y",
+      "o",
+      "n",
+      "m",
+      "o",
+      "q",
+      "d",
+      "o",
+      "n",
+      "m",
+      "o",
+      "q"
+    ]
   },
   {
     "url": "https://izoh.uz/word/qazdir",
@@ -25799,7 +25819,16 @@
   {
     "word": "qilingandi",
     "part_of_speech": "",
-    "synonyms": ":qilingan"
+    "synonyms": [
+      "q",
+      "i",
+      "l",
+      "i",
+      "n",
+      "g",
+      "a",
+      "n"
+    ]
   },
   {
     "url": "https://izoh.uz/word/qiliq",
@@ -53480,7 +53509,22 @@
   {
     "word": "qoʻzgʻatuvchilarini",
     "part_of_speech": "",
-    "synonyms": "qo'zg'atuvchilar",
+    "synonyms": [
+      "q",
+      "o",
+      "z",
+      "g",
+      "a",
+      "t",
+      "u",
+      "v",
+      "c",
+      "h",
+      "i",
+      "l",
+      "a",
+      "r"
+    ],
     "meanings": [
       {
         "definition": "qoʻzgʻatuvchilar.",
@@ -58511,13 +58555,11 @@
       "s",
       "o",
       "y",
-      ",",
       "c",
       "e",
       "g",
       "r",
-      "d",
-      "."
+      "d"
     ]
   },
   {
