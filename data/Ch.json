@@ -12229,7 +12229,7 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\r. cherep — bosh chanog‘i < sansk. korpara — po‘st, qobiq] bnk. Sopol va sement-qum qorishmasi, shuningdek, metall, plastmassa kabi materiallardan tayyorlanadigan, tom yopish uchun ishlatiladigan novli plastinka shaklidagi qurilish materiali. Sopol cherepisa. Tunuka cherepisa.",
+        "definition": "bnk. Sopol va sement-qum qorishmasi, shuningdek, metall, plastmassa kabi materiallardan tayyorlanadigan, tom yopish uchun ishlatiladigan novli plastinka shaklidagi qurilish materiali. Sopol cherepisa. Tunuka cherepisa.",
         "examples": [
           {
             "text": "Nazarov jangchilarni cherepisa tomli pastakkina xata oldida qoldirib, ichkariga kirib ketdi. H. G‘ulom, Toshkentliklar",
@@ -12238,7 +12238,8 @@
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "ruscha cherep — bosh chanog‘i < sansk. korpara — po‘st, qobiq"
   },
   {
     "url": "https://izoh.uz/word/cherepitsa",
@@ -14371,11 +14372,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\f. J^. < J^ - qirq, qirqta] ayn. qirq 1. Chillada sug‘orilgan bog‘ chil botmon uzum berar. Maqol.",
+        "definition": "aynan qirq 1. Chillada sug‘orilgan bog‘ chil botmon uzum berar. Maqol.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "forscha — qirq, qirqta"
   },
   {
     "url": "https://izoh.uz/word/chil-chil",
@@ -25140,7 +25142,7 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\r. sar — podshoh, hukmdor] tar. Rossiya podshosi. Chor hukumati. Chor Rossiyasi.",
+        "definition": "tarixiy Rossiya podshosi. Chor hukumati. Chor Rossiyasi.",
         "examples": [
           {
             "text": "Tabiiy, otam Russiya chor hukumatini siraham tilamaydir. A. Qodiriy, Kichik asarlar",
@@ -25149,7 +25151,8 @@
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "ruscha sar — podshoh, hukmdor"
   },
   {
     "url": "https://izoh.uz/word/chor-nochor",
@@ -31746,11 +31749,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\r. chulki, birl. — chulok < t. «chulg‘ov, chulg‘amoq» s. dan] Xotin-qizlarning tizzadan yuqorigacha kiyiladigan uzun paypog‘i. Kapron chulki.",
+        "definition": "Xotin-qizlarning tizzadan yuqorigacha kiyiladigan uzun paypog‘i. Kapron chulki.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "ruscha chulki, birl. — chulok < t. «chulg‘ov, chulg‘amoq» s. dan"
   },
   {
     "word": "chullanish",

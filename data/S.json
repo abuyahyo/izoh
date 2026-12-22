@@ -152,11 +152,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\a. — sababli, sabab bilan bo‘ladigan] fls. Sababiyatga asoslangan; sababli. Sababiy bog‘lanish.",
+        "definition": "falsafa Sababiyatga asoslangan; sababli. Sababiy bog‘lanish.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "arabcha — sababli, sabab bilan bo‘ladigan"
   },
   {
     "url": "https://izoh.uz/word/sababiyat",
@@ -7659,14 +7660,15 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\r. sam — o‘zi + gonyat — (spirtni) haydamoq, tortmoq] G‘alla, kartoshka va b. narsalardan qo‘lda tayyorlangan xonaki (qo‘lbola) aroq.",
+        "definition": "G‘alla, kartoshka va b. narsalardan qo‘lda tayyorlangan xonaki (qo‘lbola) aroq.",
         "examples": [
           "Yaqinda bir guruh milisiya xodimlari yashirin samogon tayyorlovchilarni tutishdi. Gazetadan. Bir kuni Stepan, bochka va yashiklar orasiga samogon yashirayotgan yigitni uchratib, ko‘ngliga qo‘l solib ko‘rmoqchi bo‘ldi — A. Muxtor, Qoraqalpoq qissasi",
           "Aftidan, ular qishloq samogonidan xiyla otib olishganga o‘xshaydi — I. Rahim, Chin muhabbat"
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "ruscha sam — o‘zi + gonyat — (spirtni) haydamoq, tortmoq"
   },
   {
     "url": "https://izoh.uz/word/samogonchi",
@@ -12079,11 +12081,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\f. jjjjjjjlj — barcha, butun, to‘lig‘icha] poet. Boshdan-oyoq, birma-bir, ketma-ket. Ona g‘ozning to‘shi kabi yumshoq qor Sukut bilan quyiladi sarbasar. G‘. G‘ulom.",
+        "definition": "poetik Boshdan-oyoq, birma-bir, ketma-ket. Ona g‘ozning to‘shi kabi yumshoq qor Sukut bilan quyiladi sarbasar. G‘. G‘ulom.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "forscha — barcha, butun, to‘lig‘icha"
   },
   {
     "url": "https://izoh.uz/word/sarbast",
@@ -14365,11 +14368,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\r. sarpinka — Sarpa daryosi va Sarepta qishlog‘i nomidan] Gullari yo‘l-yo‘l yoki katak-katak ip gazlama.",
+        "definition": "Gullari yo‘l-yo‘l yoki katak-katak ip gazlama.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "ruscha sarpinka — Sarpa daryosi va Sarepta qishlog‘i nomidan"
   },
   {
     "url": "https://izoh.uz/word/sarpo",
@@ -27946,11 +27950,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\r. sesarka < caesar — sezar: Qadimgi Rimda boy, taniqli urug‘ nomi]: sesarka tovuq Tovuqlar turkumiga mansub, kurkasimon xonaki parranda.",
+        "definition": ": sesarka tovuq Tovuqlar turkumiga mansub, kurkasimon xonaki parranda.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "ruscha sesarka < caesar — sezar: Qadimgi Rimda boy, taniqli urug‘ nomi"
   },
   {
     "url": "https://izoh.uz/word/seshanba",
@@ -33664,11 +33669,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\f. ^... — kumush ipda tikilgan] Zardo‘zlikda badiiy buyumlar kashta gullarini oq yoki zarhallangan kumush ipda qoplab tikish usuli.",
+        "definition": "Zardo‘zlikda badiiy buyumlar kashta gullarini oq yoki zarhallangan kumush ipda qoplab tikish usuli.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "forscha — kumush ipda tikilgan"
   },
   {
     "url": "https://izoh.uz/word/simfonik",
@@ -49493,11 +49499,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\a. — yo‘lchi, yo‘ldan yuruvchi; ochiq, bo‘sh yo‘l; sufiylikda uchinchi bosqichga etishgan zohid] Tasavvufda: suluk (tariqat)ni ixtiyor qilgan, lekin hali biror maqom yoki martabaga erishmagan murid.",
+        "definition": "Tasavvufda: suluk (tariqat)ni ixtiyor qilgan, lekin hali biror maqom yoki martabaga erishmagan murid.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "arabcha — yo‘lchi, yo‘ldan yuruvchi; ochiq, bo‘sh yo‘l; sufiylikda uchinchi bosqichga etishgan zohid"
   },
   {
     "word": "solim",
@@ -76009,7 +76016,7 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\r. svesti — «to‘plab xulosa chiqarmoq, biror shaklga keltirmoq» fl. dan yasalgan ot] esk. Biror ishning borishi, rejaning bajarilishi va sh. k. haqidagi ko‘rsatkichlar ma’lum tartibda joylashtirilgan yozma ma’lumot. Paxta terimining borishi haqidagi svodka.",
+        "definition": "eskirgan Biror ishning borishi, rejaning bajarilishi va sh. k. haqidagi ko‘rsatkichlar ma’lum tartibda joylashtirilgan yozma ma’lumot. Paxta terimining borishi haqidagi svodka.",
         "examples": [
           {
             "text": "G‘alla frontidan olingan svodkaga bir nazar tashlang-a, respublikamiz olgan majburiyatini bajaray deb qoldi.",
@@ -76018,7 +76025,8 @@
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "ruscha svesti — «to‘plab xulosa chiqarmoq, biror shaklga keltirmoq» fl. dan yasalgan ot"
   },
   {
     "url": "https://izoh.uz/word/svyazist",
@@ -76302,11 +76310,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\r. s’exatsya — «turli joylardan bir joyga kelib to‘planmoq» fl. dan yasalgan ot] Ayrim tashkilotlar, aholi guruhlari vakillarining yig‘ilishi; katta yig‘in; qurultoy. O‘qituvchilar s’ezdi. S’ezd qarorlari. S’ezdda qatnashmoq.",
+        "definition": "Ayrim tashkilotlar, aholi guruhlari vakillarining yig‘ilishi; katta yig‘in; qurultoy. O‘qituvchilar s’ezdi. S’ezd qarorlari. S’ezdda qatnashmoq.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "ruscha s’exatsya — «turli joylardan bir joyga kelib to‘planmoq» fl. dan yasalgan ot"
   },
   {
     "word": "s’yomka",

@@ -5076,11 +5076,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\a. — tirishish, g‘ayrat qilish, jahd qilish] esk. kt. Zo‘r g‘ayrat, jon-jahs bilan urinish. O‘qish, o‘rganish, hormay zo‘r ijtihod bilan ishlash, shubhasiz, g‘alabalarga etkazar. Oybek, Nur qidirib. Qur’oni sharifni ko‘p ijtihod bilan o‘rganding, barakalla, o‘g‘lim. Oybek, Bolalik. ijtihodli esk. kt. Serg‘ayrat, harakatchan, tirishqoq. Ijtihodli talaba.",
+        "definition": "eskirgan kt. Zo‘r g‘ayrat, jon-jahs bilan urinish. O‘qish, o‘rganish, hormay zo‘r ijtihod bilan ishlash, shubhasiz, g‘alabalarga etkazar. Oybek, Nur qidirib. Qur’oni sharifni ko‘p ijtihod bilan o‘rganding, barakalla, o‘g‘lim. Oybek, Bolalik. ijtihodli esk. kt. Serg‘ayrat, harakatchan, tirishqoq. Ijtihodli talaba.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "arabcha — tirishish, g‘ayrat qilish, jahd qilish"
   },
   {
     "url": "https://izoh.uz/word/ijtimoiy",
@@ -5208,11 +5209,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\a. ■ — uzoqlanish, saqlanish] esk. kt. O‘zini tortish, tiyilish. Ijtinob qilmoq (yoki etmoq) O‘zini tiymoq, tortinmoq. Bilur jahon elikim, mehmon ziyofatidin Mening tariqim emas ijtinob qilmog‘liq. Alisher Navoiy. …uzun va quruq… maqolalarni bosmoqdan ijtinob etamiz. Gazetadan.",
+        "definition": "eskirgan kt. O‘zini tortish, tiyilish. Ijtinob qilmoq (yoki etmoq) O‘zini tiymoq, tortinmoq. Bilur jahon elikim, mehmon ziyofatidin Mening tariqim emas ijtinob qilmog‘liq. Alisher Navoiy. …uzun va quruq… maqolalarni bosmoqdan ijtinob etamiz. Gazetadan.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "arabcha — uzoqlanish, saqlanish"
   },
   {
     "word": "ik",
@@ -28109,7 +28111,7 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\a. J — mustaqillik, mustaqil, erkin bo‘lish] Inson, millat, davlatning boshqalarga tobe bo‘lmay, o‘z erki bilan yashashi, o‘zini-o‘zi idora etishi; mustaqillik, erkinlik. Milliy istiqlol.",
+        "definition": "Inson, millat, davlatning boshqalarga tobe bo‘lmay, o‘z erki bilan yashashi, o‘zini-o‘zi idora etishi; mustaqillik, erkinlik. Milliy istiqlol.",
         "examples": [
           {
             "text": "Istiqlolga erishganimizdan keyin mustaqillik davriga munosib yangi qonunchilikni yaratish vazifasi vujudga keldi. Gazetadan. Istiqlol yillarida qishloq xo‘jalik mahsulotlari etishtirish borasida ham mamlakatimiz mavqei ancha ko‘tarildi. «Fan va turmush»",
@@ -28118,7 +28120,8 @@
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "arabcha — mustaqillik, mustaqil, erkin bo‘lish"
   },
   {
     "url": "https://izoh.uz/word/istirohat",
@@ -32988,14 +32991,15 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\a. — «izoh» s. ning ko‘pl.] esk. kt. Izoh; izohlar, tushuntirishlar, sharhlar.",
+        "definition": "eskirgan kt. Izoh; izohlar, tushuntirishlar, sharhlar.",
         "examples": [
           "Izohotlarim yana bir band bilan tugaydi — A. Qodiriy, Kichik asarlar",
           "izohotchi esk. kt. Tushuntiruvchi, sharhlovchi. …bu yalanglikda sayisxona bo‘lgan, — dedi izohotchi malla yigit… — N. Qilichev, Chig‘iriq"
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "arabcha — «izoh» s. ning ko‘pl."
   },
   {
     "url": "https://izoh.uz/word/izohtalab",

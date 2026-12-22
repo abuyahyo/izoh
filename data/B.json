@@ -23859,13 +23859,14 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\f. — yaxshiroq] esk. kt. Afzal, yaxshi; yaxshiroq.",
+        "definition": "eskirgan kt. Afzal, yaxshi; yaxshiroq.",
         "examples": [
           "U. bu kunni behtar bilar… edi — A. Qahhor, Sarob"
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "forscha — yaxshiroq"
   },
   {
     "word": "behtar ii",
@@ -26935,11 +26936,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\r. bilet] s. t. Bilet.",
+        "definition": "s. t. Bilet.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "ruscha bilet"
   },
   {
     "word": "belatchi",
@@ -38551,11 +38553,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\lot. bifidus - ikkiga bo‘lingan, ayri + yun. bakteria — tayoqcha] Emizikli bolalar va hayvon bolalari ichagida uchraydigan foydali mikroblar.",
+        "definition": "Emizikli bolalar va hayvon bolalari ichagida uchraydigan foydali mikroblar.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "lotincha bifidus - ikkiga bo‘lingan, ayri + yunoncha bakteria — tayoqcha"
   },
   {
     "url": "https://izoh.uz/word/bifshteks",
@@ -38817,7 +38820,7 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\f. $ > — jannatga mansub, jannatiy] Uzumning o‘rtapishar vinobop turi va shu uzumdan tayyorlangan may. Bir bosh bihiiipi.",
+        "definition": "Uzumning o‘rtapishar vinobop turi va shu uzumdan tayyorlangan may. Bir bosh bihiiipi.",
         "examples": [
           {
             "text": "O‘ktam bir shisha «bihiiipi» ochib, kichkina piyolalarga quydi. Oybek, O.v.shabadalar",
@@ -38826,7 +38829,8 @@
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "forscha — jannatga mansub, jannatiy"
   },
   {
     "word": "bii i",
@@ -68187,14 +68191,15 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\a. — yolg‘on, soxta; befoyda] esk. kt. Soxta, yolg‘on, asossiz; foydasiz.",
+        "definition": "eskirgan kt. Soxta, yolg‘on, asossiz; foydasiz.",
         "examples": [
           "-Aytib kel u fikri botilni ?! — dedi u shiddat bilan Asad qoriga — M. Ismoiliy, Farg‘ona t",
           "o. Botil… so‘zlarga quloq solma. Mirmuhsin, Temur Malik. Hil yaxshiligu demakni doxil qilma, Minnat bila yaxshilikni botil qilma — A. Navoiy, Hikmatli so‘zlar"
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "arabcha — yolg‘on, soxta; befoyda"
   },
   {
     "word": "botil ii",
@@ -83790,11 +83795,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\a. — tanglik, og‘ir holat; alahlash] esk. ayn. krizis, tanglik.",
+        "definition": "eskirgan ayn. krizis, tanglik.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "arabcha — tanglik, og‘ir holat; alahlash"
   },
   {
     "word": "buhtonchi",

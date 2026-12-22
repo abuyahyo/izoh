@@ -55,7 +55,7 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\f. «z — yo‘q, emas] ayr. bog‘l. Uyushiq bo‘laklar yoki uyushiq gaplar boshida takrorlanib, ularni bog‘laydi va bo‘lishli fe’l bilan inkor ma’nosini bildiradi. Undan na xat bor, na xabar.",
+        "definition": "ayr. bog‘l. Uyushiq bo‘laklar yoki uyushiq gaplar boshida takrorlanib, ularni bog‘laydi va bo‘lishli fe’l bilan inkor ma’nosini bildiradi. Undan na xat bor, na xabar.",
         "examples": [
           {
             "text": "Yo‘q, na qamoqxonasidan, na surgunidan qo‘rqadi Akmal! Gulchehrasiz hayot kerak emas unga! Gulchehradan ayriladigan bo‘lsa… otib yuborsalar ham pinagini buzmaydi. O. Yoqubov, Er boshiga ish tushsa",
@@ -64,7 +64,8 @@
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "forscha — yo‘q, emas"
   },
   {
     "url": "https://izoh.uz/word/nabi",

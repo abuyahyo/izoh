@@ -2532,11 +2532,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\r. valenki < valyat — dumalatib bosish (namatni)] q. piyma. Qirq ikki gradus… beshyashar Oleg, Oyoqda valenka, egnida tulup, Chana sudramoqda qah-qaha urib. G‘. G‘ulom.",
+        "definition": "q. piyma. Qirq ikki gradus… beshyashar Oleg, Oyoqda valenka, egnida tulup, Chana sudramoqda qah-qaha urib. G‘. G‘ulom.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "ruscha valenki < valyat — dumalatib bosish (namatni)"
   },
   {
     "url": "https://izoh.uz/word/valenki",
@@ -4833,24 +4834,26 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\f. — mashq, ko‘nikma].",
+        "definition": ".",
         "examples": [
           "esk. Usta, uddasidan chiqadigan. Ko‘llarim jazm etsa, saranjom har ish, Har qanday jumboqni echishga varzish. Mirtemir. Varzish etkazgan Tajribali, mohir. -Har qancha varzish etkazgan g‘assol bo‘lsa ham, bir o‘likni shunchalik yuvar-da, — dedi Shum bola — G‘. G‘ulom, Shum bola"
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "forscha — mashq, ko‘nikma"
   },
   {
     "word": "varete",
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\fr. variete — xilma-xil, har xil] Tomoshalarida raqs, musiqa, estrada va sirk san’atining turli janrlari qo‘shilib ketadigan, asosan komediya xususiyatiga ega bo‘lgan teatr turi.",
+        "definition": "Tomoshalarida raqs, musiqa, estrada va sirk san’atining turli janrlari qo‘shilib ketadigan, asosan komediya xususiyatiga ega bo‘lgan teatr turi.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "fransuzcha variete — xilma-xil, har xil"
   },
   {
     "url": "https://izoh.uz/word/vasf",
@@ -11184,11 +11187,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\r. «vnstavit» so‘zidan — ko‘rsatish; ko‘rgazma] q. ko‘rgazma. Ilg‘or tajribalarni ommalashtirish maqsadida tashkil etilgan vistavka juda katta ahamiyatga ega bo‘ldi. Gazetadan.",
+        "definition": "q. ko‘rgazma. Ilg‘or tajribalarni ommalashtirish maqsadida tashkil etilgan vistavka juda katta ahamiyatga ega bo‘ldi. Gazetadan.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "ruscha «vnstavit» so‘zidan — ko‘rsatish; ko‘rgazma"
   },
   {
     "url": "https://izoh.uz/word/visvislash",
@@ -11868,22 +11872,24 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\r. voda — suv + lot. canalis — quvur, nov] Suv o‘tkazish tizimi, tarmog‘i. Vodokanal xodimlari kelib, mashinalar bilan kavlashadi, to‘g‘rilashadi, ko‘mishadi. Gazetadan.",
+        "definition": "Suv o‘tkazish tizimi, tarmog‘i. Vodokanal xodimlari kelib, mashinalar bilan kavlashadi, to‘g‘rilashadi, ko‘mishadi. Gazetadan.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "ruscha voda — suv + lotincha canalis — quvur, nov"
   },
   {
     "word": "vodolaz",
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\r. voda — suv + laz(it), lezt — kirmoq, tushmoq] s.t. q. g‘avvos. …cye osti texnika boshqarmasining vodolazlari ea elektrpayvandchilari… gaz quvurlarini daryo tubiga o‘rnatadilar. Gazetadan.",
+        "definition": "so‘zlashuv tilida q. g‘avvos. …cye osti texnika boshqarmasining vodolazlari ea elektrpayvandchilari… gaz quvurlarini daryo tubiga o‘rnatadilar. Gazetadan.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "ruscha voda — suv + laz(it), lezt — kirmoq, tushmoq"
   },
   {
     "url": "https://izoh.uz/word/vodoprovod",
@@ -11948,38 +11954,41 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\r. voda — suv + voz(it) — tashimoq] s.t. Suv tashiydigan mashina.",
+        "definition": "so‘zlashuv tilida Suv tashiydigan mashina.",
         "examples": [
           "Shaharcha tomondan ham vodovozlar kela boshladi — P. Qodirov, Erk",
           "Bodovoz keliish bilan vagonlardan kishilar, xotinlar, bolalar sakrab tushishdi — H. Nazir, Yonar daryo"
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "ruscha voda — suv + voz(it) — tashimoq"
   },
   {
     "word": "voenkom",
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\r. “ voennsh komissar” birikmasining qisqartmasi] s.t. esk. Harbiy komissar. Ana endi voenkomning mardikorga qarab aytayotgan so‘zi… “O‘zbek folklori”.",
+        "definition": "so‘zlashuv tilida esk. Harbiy komissar. Ana endi voenkomning mardikorga qarab aytayotgan so‘zi… “O‘zbek folklori”.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "ruscha “ voennsh komissar” birikmasining qisqartmasi"
   },
   {
     "word": "voenkomat",
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\r. “voennsh komissariat” birikmasining qisqartmasi] Harbiy komissarlik.",
+        "definition": "Harbiy komissarlik.",
         "examples": [
           "Normat uzr aytguncha, shofer javob qildi: Soat to‘qqizda voenkomatda bo‘lishimiz kerak — I. Rahim, Chin muhabbat"
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "ruscha “voennsh komissariat” birikmasining qisqartmasi"
   },
   {
     "word": "voey",
@@ -12211,13 +12220,14 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\r. “ vojati” < “vodit”so‘zidan — boshlab, bosh bo‘lib boruvchi] s.t. esk. Boshqarib, rahbarlik qilib boruvchi shaxs; boshliq.",
+        "definition": "so‘zlashuv tilida esk. Boshqarib, rahbarlik qilib boruvchi shaxs; boshliq.",
         "examples": [
           "-Komsomolmisiz? Men sizning vojakingizman. Ayting, axir, xotiningizni nega tashlab ketdingiz? — Vojak bo‘lish u yoqda tursin, payg‘ambar bo‘lsang ham, aytmayman — O‘. Hoshimov, Qalbingga quloq sol"
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "ruscha “ vojati” < “vodit”so‘zidan — boshlab, bosh bo‘lib boruvchi"
   },
   {
     "url": "https://izoh.uz/word/vojatiy",

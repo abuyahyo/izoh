@@ -4691,11 +4691,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\f. — ayni o‘sha, ayni shu; faqat, yolg‘iz]: hamin qadar 1) juda ko‘p, hisobsiz. Chorva ham, o‘zingiz bilasiz, hamin qadar. Kassada bo‘lsa hemiri yo‘q. S. Ahmad, Cho‘l shamollari; 2) shunga yarasha, shunga loyiq; shuncha. -Buxoroyi azimga kelib, mullavachcha ham bo‘livoldik. To‘n to‘piqqacha, salla hamin qadar, — dedi Mamarajab. S. Siyoev. Qiz bolaning pandi; 3) unchalik, u qadar emas. Ammo hozir qishloq joylarida ham qo‘ni-qo‘shnichilik, hamsoyachilik hamin qadar. Gazetadan.",
+        "definition": ": hamin qadar 1) juda ko‘p, hisobsiz. Chorva ham, o‘zingiz bilasiz, hamin qadar. Kassada bo‘lsa hemiri yo‘q. S. Ahmad, Cho‘l shamollari; 2) shunga yarasha, shunga loyiq; shuncha. -Buxoroyi azimga kelib, mullavachcha ham bo‘livoldik. To‘n to‘piqqacha, salla hamin qadar, — dedi Mamarajab. S. Siyoev. Qiz bolaning pandi; 3) unchalik, u qadar emas. Ammo hozir qishloq joylarida ham qo‘ni-qo‘shnichilik, hamsoyachilik hamin qadar. Gazetadan.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "forscha — ayni o‘sha, ayni shu; faqat, yolg‘iz"
   },
   {
     "url": "https://izoh.uz/word/hamisha",
@@ -7384,11 +7385,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\a. + f. s^^ — haqiqatni yoqlovchi, haqiqatgo‘y] kt. Haqiqatga amal qiluvchi, adolat bilan ish tutuvchi.",
+        "definition": "kitobiy Haqiqatga amal qiluvchi, adolat bilan ish tutuvchi.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "arabcha — haqiqatni yoqlovchi, haqiqatgo‘y"
   },
   {
     "url": "https://izoh.uz/word/haqiqatparvar",
@@ -17444,13 +17446,14 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\a. + f. — hikmat ifodali, hikmatli] Hikmatli, hikmatga boy, hikmat, pand-nasihat tarzidagi.",
+        "definition": "Hikmatli, hikmatga boy, hikmat, pand-nasihat tarzidagi.",
         "examples": [
           "Hikoyatlarning har birida qissadan hissa tarzida hikmatomuz xulosalar, tanbehlar mavjud — H. Homidiy, Tasavvuf allomalari"
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "arabcha — hikmat ifodali, hikmatli"
   },
   {
     "url": "https://izoh.uz/word/hikmatsiz",
@@ -27584,13 +27587,14 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\a. — hur ko‘rinishli, hurchehra, hur yuzli] Hur kabi go‘zal; hur (go‘zal) yuzli.",
+        "definition": "Hur kabi go‘zal; hur (go‘zal) yuzli.",
         "examples": [
           "Maynaginamning qaysi hurliqodan kamligi bor. Bolaginamni kiyim g‘arib qilib turibdi, xolos. Sh. Toshmatov, Erk qushi. …uning bor umidi, fikri-yodi shu hurliqo sevgilisi bilan chambarchas bog‘langan — U. Ismoilov, Saylanma"
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "arabcha — hur ko‘rinishli, hurchehra, hur yuzli"
   },
   {
     "url": "https://izoh.uz/word/hurmat",

@@ -2193,11 +2193,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\lot. Palladium < yun. Palladion — Pallada kichik sayyorasi nomidan < Pallas — yunon ma’budasi Afinaning nomlaridan biri] Mendeleev davriy sistemasining VIII guruhiga mansub kimyoviy element; platina (oq oltin) metallar guruhiga kiruvchi yumshoq va engil, kumushsimon oq metall.",
+        "definition": "Mendeleev davriy sistemasining VIII guruhiga mansub kimyoviy element; platina (oq oltin) metallar guruhiga kiruvchi yumshoq va engil, kumushsimon oq metall.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "lotincha Palladium < yunoncha Palladion — Pallada kichik sayyorasi nomidan < Pallas — yunon ma’budasi Afinaning nomlaridan biri"
   },
   {
     "url": "https://izoh.uz/word/pallalan",
@@ -8350,7 +8351,7 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\fr. parti < lot. pars, partis — bo‘lak, qism; guruh] 1 G‘oyaviy jihatdan maslakdosh, manfaatlari mushtarak bo‘lgan kishilar guruhidan iborat, muayyan ijtimoiy guruh yoki qatlamlarning manfaatlarini ifodalovchi va himoya qiluvchi siyosiy tashkilot. Xalq demokratik naptiyasi.",
+        "definition": "1 G‘oyaviy jihatdan maslakdosh, manfaatlari mushtarak bo‘lgan kishilar guruhidan iborat, muayyan ijtimoiy guruh yoki qatlamlarning manfaatlarini ifodalovchi va himoya qiluvchi siyosiy tashkilot. Xalq demokratik naptiyasi.",
         "examples": [
           {
             "text": "Hozir kuchga kirayotgan partiyalarga, yangi paydo bo‘layotgan partiyalarga ishonchimiz katta. Gazetadan. Sir emas, partiyamiz tashkil topgan dastlabki yillar viloyatda uning moliyaviy asosi ham pishiq-puxta bo‘lishi lozimligini ko‘rsatdi.",
@@ -8359,7 +8360,8 @@
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "fransuzcha parti < lotincha pars, partis — bo‘lak, qism; guruh"
   },
   {
     "word": "partiya ii",
@@ -8798,11 +8800,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\f. j jj — Savr yulduzlar turkumi] (P — katta) astr. Savr yulduzlar turkumidagi etti yulduz.",
+        "definition": "(P — katta) astr. Savr yulduzlar turkumidagi etti yulduz.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "forscha — Savr yulduzlar turkumi"
   },
   {
     "url": "https://izoh.uz/word/parvo",
@@ -14771,11 +14774,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\r. perevodit — «yubormoq, jo‘natmoq, o‘tkazmoq» fl. dan suffikssiz hosil qilingan ot] esk. Pochta yoki telegraf orqali pul yuborish hamda shu yo‘l bilan yuborilgan yoki olingan pul. Perevod qilmoq.",
+        "definition": "eskirgan Pochta yoki telegraf orqali pul yuborish hamda shu yo‘l bilan yuborilgan yoki olingan pul. Perevod qilmoq.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "ruscha perevodit — «yubormoq, jo‘natmoq, o‘tkazmoq» fl. dan suffikssiz hosil qilingan ot"
   },
   {
     "url": "https://izoh.uz/word/pergament",
@@ -22719,7 +22723,7 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\r. pyansh — mast, kayfi bor] s.t. Ichkilikdan kayfi oshgan, mast. Piyon bo‘lmoq. Piyon ulfat — bepoyon kulfat. Maqol.",
+        "definition": "so‘zlashuv tilida Ichkilikdan kayfi oshgan, mast. Piyon bo‘lmoq. Piyon ulfat — bepoyon kulfat. Maqol.",
         "examples": [
           {
             "text": "Hammadan oldin o‘smircha gavdali Sulton piyon dikillab turdi. N. Aminov, Qahqaha",
@@ -22728,7 +22732,8 @@
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "ruscha pyansh — mast, kayfi bor"
   },
   {
     "url": "https://izoh.uz/word/piyonista",
@@ -25743,33 +25748,36 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\r. podobrat — «terib, yig‘ib, yig‘ishtirib olmoq» fl. dan yasalgan ot] esk. Paxta terimida erga to‘kilgan, odatda xasxashak aralashgan paxtalarni yig‘ib-terib olish va shu yo‘l bilan terilgan paxta. Etak bog‘lab ortda jim, Podbor terar yoshligim. «Sharq yulduzi».",
+        "definition": "eskirgan Paxta terimida erga to‘kilgan, odatda xasxashak aralashgan paxtalarni yig‘ib-terib olish va shu yo‘l bilan terilgan paxta. Etak bog‘lab ortda jim, Podbor terar yoshligim. «Sharq yulduzi».",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "ruscha podobrat — «terib, yig‘ib, yig‘ishtirib olmoq» fl. dan yasalgan ot"
   },
   {
     "word": "podborka",
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\r. podobrat — «yig‘ib-terib olmoq; xillamoq, saralamoq» fl. dan yasalgan ot] esk. plgrf. Bir sarlavha ostida birlashtirilgan, bir mavzuga oid bir necha maqola. Konferensiya materiallariga bag‘ishlangan podborka.",
+        "definition": "eskirgan plgrf. Bir sarlavha ostida birlashtirilgan, bir mavzuga oid bir necha maqola. Konferensiya materiallariga bag‘ishlangan podborka.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "ruscha podobrat — «yig‘ib-terib olmoq; xillamoq, saralamoq» fl. dan yasalgan ot"
   },
   {
     "word": "podborshchik",
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\r. podborgsik — yig‘ibterib oluvchi] tex. To‘kilgan paxta, o‘rilgan poya, o‘t va pichanni yig‘ib oladigan moslama yoki mashina. Paxta terish maishnasining podborshchigi.",
+        "definition": "texnika To‘kilgan paxta, o‘rilgan poya, o‘t va pichanni yig‘ib oladigan moslama yoki mashina. Paxta terish maishnasining podborshchigi.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "ruscha podborgsik — yig‘ibterib oluvchi"
   },
   {
     "word": "podd",
@@ -34015,11 +34023,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\r. pravoslavie — to‘g‘rilikka e’tiqod] Xristian dinining asosiy oqim (mazhab)laridan biri; XI asrda Vizantiyada shakllangan sharqiy xristianlik (e’tiqoddagi ma’lum qarashlar bo‘yicha G‘arbdagi katolisizmdan farq qiladi). Pravoslavie ruhoniylari. Pravoslavie cherkovi.",
+        "definition": "Xristian dinining asosiy oqim (mazhab)laridan biri; XI asrda Vizantiyada shakllangan sharqiy xristianlik (e’tiqoddagi ma’lum qarashlar bo‘yicha G‘arbdagi katolisizmdan farq qiladi). Pravoslavie ruhoniylari. Pravoslavie cherkovi.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "ruscha pravoslavie — to‘g‘rilikka e’tiqod"
   },
   {
     "url": "https://izoh.uz/word/pravoslaviye",
@@ -34771,13 +34780,14 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\r. prilavok — peshtaxta] s.t. esk. ayn. peshtaxta.",
+        "definition": "so‘zlashuv tilida esk. ayn. peshtaxta.",
         "examples": [
           "Salimjon prilavka ustiga mollarni yoidi — H. G‘ulom, Zamin yulduzlari"
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "ruscha prilavok — peshtaxta"
   },
   {
     "word": "primitiv",

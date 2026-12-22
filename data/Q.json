@@ -29335,13 +29335,14 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\a. D D — birikish, biriktirish; birikma; nikoh, to‘y] s.t. Davlat, mamlakat.",
+        "definition": "so‘zlashuv tilida Davlat, mamlakat.",
         "examples": [
           "[Mirzakarimboy:] Haysi qiron qaysi qiron bilan urushdi? Oybek, Tanlangan asarlar. Etti qironda Butun olamda. -Shuni ayting, — dedi Vali aka, — Horabuloqning cyeu bilan eri etti qironda ham yo‘q — M. Ismoiliy, Farg‘ona t o."
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "arabcha — birikish, biriktirish; birikma; nikoh, to‘y"
   },
   {
     "url": "https://izoh.uz/word/qirongarchilik",
@@ -63655,14 +63656,15 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\r. kulak — musht, mushtum] tar.",
+        "definition": "tar.",
         "examples": [
           "Qarollar, kambag‘allar, umuman dehqonlarning yollanma mehnatidan foydalanuvchi katta er egasi, qishloq boyi; boy yoki o‘rtahol dehqon (mustabid sho‘ro tuzumi 1929—33 yillarda bunday kishilarni «quloq — mushtumzo‘r» nomi ostida sinf sifatida tugatish siyosatini olib borgan). Ish tekshirildi, Bozor ota… allaqaerdan qochib kelgan quloq bo‘lib chiqdi — A. Rahmat, Varrakchi chol",
           "Bulturgi yil quloqqa chiqarilib, Ukrainaga jo‘natilgan Abdujalil tegirmonchining kichkina mehmonxonasi «Chetan» kolxozining idorasi ekanligini biz yuqorida o‘qib bilganmiz — A. Qodiriy, Obid ketmon"
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "ruscha kulak — musht, mushtum"
   },
   {
     "url": "https://izoh.uz/word/quloq-miya",

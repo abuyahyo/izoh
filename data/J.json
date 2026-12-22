@@ -11684,7 +11684,7 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\r. jir — moy; yog‘li, moyli narsa, ovqat] s. t. Moy, yog‘.",
+        "definition": "s. t. Moy, yog‘.",
         "examples": [
           {
             "text": "-Etmish ikki hunaring bor, lekin xumchangda besh paysa jiring yo‘q! — deb Mirvali bangi bir kun Berdiboyni koyigan edi. A. Qodiriy, Obid ketmon. Jir bitmoq 1) semirmoq, et, yog‘ bitmoq. Ko‘yga hech jir bitmayotir",
@@ -11697,7 +11697,8 @@
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "ruscha jir — moy; yog‘li, moyli narsa, ovqat"
   },
   {
     "word": "jir ii",
@@ -16414,13 +16415,14 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\f. I jjlsW- — o‘rniga maqbul keluvchi; joiz] shv.",
+        "definition": "shv.",
         "examples": [
           "Ko‘chalik kiyim. Hasan ovchi yagona joyravosi — oq gulli avra-astar qizil chit choponini echib, xotiniga uzatarkan, opasi Sanam otinga ko‘zi tushib, u bilan salomlashdi — Sh. Toshmatov, Erk qushi"
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "forscha — — o‘rniga maqbul keluvchi; joiz"
   },
   {
     "word": "joysiz i",
@@ -19914,7 +19916,7 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\a. — qism, bo‘lakka oid; oz, kam] Unchalik muhim va jiddiy bo‘lmagan; arzimagan, ahamiyatsiz; mayda-chuyda. Juz’iy xato. Juz’iy kamchiliklar.",
+        "definition": "Unchalik muhim va jiddiy bo‘lmagan; arzimagan, ahamiyatsiz; mayda-chuyda. Juz’iy xato. Juz’iy kamchiliklar.",
         "examples": [
           {
             "text": "Ko‘rsatilgan ba’zi juz’iy kamchiliklar monografiyaning ilmiy qimmatiga salbiy ta’sir qilmaydi. «O‘TA». Juz’iy masalalar ustida to‘xtalib o‘tmoqchi emasman.",
@@ -19923,7 +19925,8 @@
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "arabcha — qism, bo‘lakka oid; oz, kam"
   },
   {
     "word": "jymjimadorlik",

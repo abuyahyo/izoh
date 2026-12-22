@@ -21612,13 +21612,14 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\f. jliI — g‘am, qayg‘u] esk. kt. Ruhiy azob, g‘am, g‘ussa, xafagarchilik, qayg‘u.",
+        "definition": "eskirgan kt. Ruhiy azob, g‘am, g‘ussa, xafagarchilik, qayg‘u.",
         "examples": [
           "Kumush onasiga:] Men siyohbaxt dunyoga kelmagan bo‘lsam edi, sizga munchalik kulfatlar, munchalik anduhlar yo‘q edi — A. Qodiriy, O‘tgan kunlar"
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "forscha — g‘am, qayg‘u"
   },
   {
     "url": "https://izoh.uz/word/anemiya",
@@ -36746,11 +36747,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\a. ilLJjl] Xudoga yaqin kishilar.",
+        "definition": "Xudoga yaqin kishilar.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "arabcha"
   },
   {
     "word": "avlo",

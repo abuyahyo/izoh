@@ -6057,11 +6057,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\r. odeyalo < odet — «yopmoq, qoplamoq, o‘ramoq» fl. dan] Uxlaganda odam ustiga yopinadigan, jun yoki boshqa materialdan to‘qilgan ko‘rpachasimon buyum; adyol. Nafisa uyg‘onib ketib, allavaqtgacha xomush o‘tirdi. Pishillab uxlayotgan o‘g‘lini to‘g‘rilab, ustiga odeyal yopib qo‘ydi. Mirmuhsin, Umid.",
+        "definition": "Uxlaganda odam ustiga yopinadigan, jun yoki boshqa materialdan to‘qilgan ko‘rpachasimon buyum; adyol. Nafisa uyg‘onib ketib, allavaqtgacha xomush o‘tirdi. Pishillab uxlayotgan o‘g‘lini to‘g‘rilab, ustiga odeyal yopib qo‘ydi. Mirmuhsin, Umid.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "ruscha odeyalo < odet — «yopmoq, qoplamoq, o‘ramoq» fl. dan"
   },
   {
     "url": "https://izoh.uz/word/odil",
@@ -19869,11 +19870,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\fr. omonyme < yun. homos — teng, bir xil + onyma — nom, ism] tlsh. Shakl va talaffuzi, ya’ni yozilishi va aytilishi bir, ammo ma’nosi boshqa-boshqa so‘zlar, shakldosh so‘zlar.",
+        "definition": "tlsh. Shakl va talaffuzi, ya’ni yozilishi va aytilishi bir, ammo ma’nosi boshqa-boshqa so‘zlar, shakldosh so‘zlar.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "fransuzcha omonyme < yunoncha homos — teng, bir xil + onyma — nom, ism"
   },
   {
     "url": "https://izoh.uz/word/omonlash",
@@ -23158,14 +23160,15 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\a. Lt — natija, yakun, samara; iz, asar; ergashish, ta’qib qilish] Qadrdonlik, do‘stlik tuyg‘usi, mehr, muhabbat va shundan kelib chiqadigan yaxshi munosabat; muruvvat.",
+        "definition": "Qadrdonlik, do‘stlik tuyg‘usi, mehr, muhabbat va shundan kelib chiqadigan yaxshi munosabat; muruvvat.",
         "examples": [
           "Insonning insonga oqibatiuzoq safarlarda bilinadi. Gazetadan. Ha, shumi hali, Bo‘taboy aka, oramizda puldan ham kattaroq narsa — mehru oqibat bor ediku — A. Qahhor, Qo‘shchinor chiroqlari",
           "-Munavvarxon, qoqindiq, sizdan kelgan oqibat shumi? Boqqa bir bordingiz-u, badar ketdingiz, — deb ginaxonlik qilib ko‘rishdi amma — S. Anorboev, Mehr"
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "arabcha — natija, yakun, samara; iz, asar; ergashish, ta’qib qilish"
   },
   {
     "word": "oqibat ii",
@@ -35586,7 +35589,7 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\r. otrez < otrezat «kesmoq, kesib olmoq» fl. dan qo‘shimchasiz hosil qilingan ot: ma’lum o‘lchamda qirqib olingan mato] s.t. Kiyim tiktirish uchun mo‘ljallangan bir bo‘lak mato, bir kiyimlik gazmol. Bir kostyumlik otrez.",
+        "definition": "so‘zlashuv tilida Kiyim tiktirish uchun mo‘ljallangan bir bo‘lak mato, bir kiyimlik gazmol. Bir kostyumlik otrez.",
         "examples": [
           {
             "text": "Buxoro zardo‘zlari tayyorlagan tilla kavushlar, brilliant ko‘zli uzuklar, otrezlar bo‘lardi. S. Ahmad, Jimjitlik",
@@ -35595,7 +35598,8 @@
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "ruscha otrez < otrezat «kesmoq, kesib olmoq» fl. dan qo‘shimchasiz hosil qilingan ot: ma’lum o‘lchamda qirqib olingan mato"
   },
   {
     "url": "https://izoh.uz/word/otryad",

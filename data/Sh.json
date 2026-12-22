@@ -11099,11 +11099,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\r. < pol. szereg — saf, qator < t. cherik — qo‘shin] Kishilarning bir qatorda yonma-yon turishi, saf. Hatorlar-la, Brigadalar-la, Sherengalar-la, ilgari! G‘. G‘ulom.",
+        "definition": "Kishilarning bir qatorda yonma-yon turishi, saf. Hatorlar-la, Brigadalar-la, Sherengalar-la, ilgari! G‘. G‘ulom.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "ruscha < pol. szereg — saf, qator < t. cherik — qo‘shin"
   },
   {
     "url": "https://izoh.uz/word/sherik",
@@ -11391,7 +11392,7 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\r. sherst, sherest — o‘rdak, g‘oz pati; hayvon juni] s.t. Jundan to‘qilgan mato. Bir kostyumlik sherst'. Sherst paypoq.",
+        "definition": "so‘zlashuv tilida Jundan to‘qilgan mato. Bir kostyumlik sherst'. Sherst paypoq.",
         "examples": [
           {
             "text": "Mahkam eshikdan qarab, uni [Gavharni] doskaning oldida ko‘rdi: qizil sherst' kofta va klyosh etakli qora yubka kiygan… P. Qodirov, Uch ildiz",
@@ -11400,7 +11401,8 @@
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "ruscha sherst, sherest — o‘rdak, g‘oz pati; hayvon juni"
   },
   {
     "url": "https://izoh.uz/word/shervachcha",
@@ -19200,11 +19202,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\r. < nem. schliefen — yo‘nib yasamoq, silliqlamoq, sayqal bermoq] Pardozlash yoki ma’lum shaklga keltirish uchun metall, yog‘och, oyna va sh.k. ni abraziv materiallar yordamida ishlash; ishqab silliqlash, jilolash, sayqal berish. Yog‘ochni shlifovka qilmoq.",
+        "definition": "Pardozlash yoki ma’lum shaklga keltirish uchun metall, yog‘och, oyna va sh.k. ni abraziv materiallar yordamida ishlash; ishqab silliqlash, jilolash, sayqal berish. Yog‘ochni shlifovka qilmoq.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "ruscha < nemischa schliefen — yo‘nib yasamoq, silliqlamoq, sayqal bermoq"
   },
   {
     "word": "shlifovkachi",
@@ -23134,11 +23137,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\r. shavel — nordon bargli o‘tsimon o‘simlik] Otquloqqa o‘xshash, qorabug‘doylar oilasiga mansub, bargi mayda, ta’mi nordon, ovqatga ishlatiladigan ko‘p yillik o‘simlik; ko‘ziquloq. Sho‘rvaga shovul solmoq.",
+        "definition": "Otquloqqa o‘xshash, qorabug‘doylar oilasiga mansub, bargi mayda, ta’mi nordon, ovqatga ishlatiladigan ko‘p yillik o‘simlik; ko‘ziquloq. Sho‘rvaga shovul solmoq.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "ruscha shavel — nordon bargli o‘tsimon o‘simlik"
   },
   {
     "word": "shovul ii",

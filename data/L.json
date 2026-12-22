@@ -1590,7 +1590,7 @@
     "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "\\f. JLJ — cho‘loq] kam qo‘llanadi Cho‘loq, oqsoq. Ish deganda, ikki qo‘l, ikki oyog‘i lang ekan. «Mushtum».",
+        "definition": "kam qo‘llanadi Cho‘loq, oqsoq. Ish deganda, ikki qo‘l, ikki oyog‘i lang ekan. «Mushtum».",
         "examples": []
       }
     ],
@@ -1615,7 +1615,8 @@
           }
         ]
       }
-    ]
+    ],
+    "etymology": "forscha — cho‘loq"
   },
   {
     "word": "lang ii",
@@ -8896,13 +8897,14 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "\\r. lom — sindirib, ushatib olingan (parcha)] Bir yoki har ikkala uchi ham o‘tkir bo‘lgan uzun, ingichkaroq metall asbob; misrang.",
+        "definition": "Bir yoki har ikkala uchi ham o‘tkir bo‘lgan uzun, ingichkaroq metall asbob; misrang.",
         "examples": [
           "Lom bipan ero‘ymoq. biri devsifat, baquvvat yigitlar edi. Ho‘llarida gurzi, cho‘qmor, cho‘kich, lom, temir pona… — M. Ismoiliy, Farg‘ona t o."
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "ruscha lom — sindirib, ushatib olingan (parcha)"
   },
   {
     "url": "https://izoh.uz/word/lom-mim",
