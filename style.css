@@ -930,3 +930,35 @@ details.etym-long[open] .etym-body {
   background: var(--accent) !important;
   color: var(--bg) !important;
 }
+
+/* === Emerald Leather Palette Sync === */
+:root {
+  --bg: #F6F4EE;
+  --surface: #ECE8DF;
+  --ink: #161F1C;
+  --muted: #586661;
+  --rule: #D5D0C5;
+  --accent: #1B4E40;
+  --gold: #B38A4C;
+}
+
+[data-theme="dark"] {
+  --bg: #0D1613;
+  --surface: #14221D;
+  --ink: #EFEBE1;
+  --muted: #91A39C;
+  --rule: #22352E;
+  --accent: #6EB39E;
+  --gold: #C8A165;
+}
+
+.word-page,
+[data-theme="dark"] .word-page {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+}
+
+.etymology,
+[data-theme="dark"] .etymology {
+  background: color-mix(in srgb, var(--bg) 65%, transparent);
+}
