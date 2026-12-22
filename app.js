@@ -436,9 +436,18 @@ function renderWord(rec) {
       ? `<details class="etymology etym-long"><summary class="etym-label">${etymLabel} <span class="etym-more">· ${esc(toScript('batafsil'))}</span></summary><p class="etym-body">${etymBody}</p></details>`
       : `<div class="etymology"><span class="etym-label">${etymLabel}:</span> <span class="etym-body">${etymBody}</span></div>`
   ) : '';
-  const fmtList = v => Array.isArray(v) ? v.join(', ') : (v || '');
-  const synonyms = fmtList(rec.synonyms) ? toScript(fmtList(rec.synonyms)) : '';
-  const antonyms = fmtList(rec.antonyms) ? toScript(fmtList(rec.antonyms)) : '';
+  const fmtLinkedList = v => {
+    const arr = Array.isArray(v) ? v : (v ? String(v).split(',') : []);
+    return arr.map(raw => {
+      const s = String(raw || '').trim();
+      if (!s) return '';
+      const clean = s.replace(/\.+$/, '').trim();
+      const exact = lookupExactWord(clean);
+      return exact ? `<a class="xref-link" href="#/word/${encodeURIComponent(exact)}">${esc(toScript(clean))}</a>` : esc(toScript(clean));
+    }).filter(Boolean).join(', ');
+  };
+  const synonyms = fmtLinkedList(rec.synonyms);
+  const antonyms = fmtLinkedList(rec.antonyms);
 
   return `
     <article class="word-page">
@@ -446,8 +455,8 @@ function renderWord(rec) {
       ${pos ? `<p class="pos">${esc(pos)}</p>` : ''}
       ${etymHtml}
       ${meaningsHtml || ((!idiomsHtml && !synonyms && !antonyms && !etymHtml) ? `<p style="color:var(--muted);">${esc(toScript('Bu so‘z uchun izoh hali kiritilmagan.'))}</p>` : '')}
-      ${idiomsHtml}${synonyms ? `<div class="synonyms"><b>${esc(toScript('Sinonimlari:'))}</b> ${esc(synonyms)}</div>` : ''}
-      ${antonyms ? `<div class="antonyms"><b>${esc(toScript('Antonimlari:'))}</b> ${esc(antonyms)}</div>` : ''}
+      ${idiomsHtml}${synonyms ? `<div class="synonyms"><b>${esc(toScript('Sinonimlari:'))}</b> ${synonyms}</div>` : ''}
+      ${antonyms ? `<div class="antonyms"><b>${esc(toScript('Antonimlari:'))}</b> ${antonyms}</div>` : ''}
     </article>
   `;
 }
