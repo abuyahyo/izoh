@@ -1184,3 +1184,67 @@ details.etym-long[open] .etym-body {
   color: var(--muted);
   font-variant-numeric: tabular-nums;
 }
+
+
+/* === Home & Header Alignment Polish === */
+.header,
+header {
+  column-gap: 8px;
+}
+#tags-btn {
+  margin-left: auto !important;
+  margin-right: 0 !important;
+  border: 1px solid var(--rule);
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+  color: var(--accent);
+}
+#random-btn {
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  border: 1px solid var(--rule);
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+  color: var(--accent);
+}
+.settings-wrap {
+  margin-left: 0 !important;
+}
+#settings-btn {
+  border: 1px solid var(--rule);
+  background: transparent;
+  color: var(--muted);
+}
+#tags-btn:hover,
+#random-btn:hover,
+#settings-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.home-actions {
+  display: flex;
+  justify-content: center;
+  gap: 0.65rem;
+  margin-top: 1.5rem;
+  flex-wrap: wrap;
+}
+.home-action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 44px;
+  padding: 0.55rem 1.05rem;
+  border-radius: 12px;
+  border: 1px solid var(--rule);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 0.93rem;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+}
+.home-action-btn:hover,
+.home-action-btn:active {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 10%, var(--surface));
+  color: var(--ink);
+}

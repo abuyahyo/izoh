@@ -240,7 +240,7 @@ function splitDefMarker(def) {
 function renderHome() {
   const title = toScript('Izoh');
   const sub = toScript('O‘zbek tilining izohli lug‘ati');
-  const meta = toScript('49 930 so‘z · oflayn ishlaydi');
+  const meta = toScript('49 478 so‘z · oflayn ishlaydi');
   const hint = toScript('Qidirish uchun yuqoridagi maydonga so‘z yozing');
   return `
     <section class="home-editorial">
@@ -249,6 +249,10 @@ function renderHome() {
       <p class="home-sub">${esc(sub)}</p>
       <p class="home-meta">${esc(meta)}</p>
       <p class="home-hint">${esc(hint)}</p>
+      <div class="home-actions">
+        <a class="home-action-btn" href="#/tags">${esc(tagTx("Bo‘limlar"))}</a>
+        <button class="home-action-btn" type="button" onclick="document.getElementById('random-btn')?.click()">${esc(tagTx("Tasodifiy so‘z"))}</button>
+      </div>
     </section>
   `;
 }
