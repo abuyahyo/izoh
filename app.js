@@ -107,7 +107,11 @@ function latToCyr(s) {
     }
     if (matched) continue;
     const ch = s[i];
-    out += LAT_CYR_MAP[ch] || ch;
+    let mapped = LAT_CYR_MAP[ch] || ch;
+    if ((ch === 'e' || ch === 'E') && (i === 0 || !/[A-Za-z0-9]/.test(s[i - 1]))) {
+      mapped = ch === 'E' ? 'Э' : 'э';
+    }
+    out += mapped;
     i++;
   }
   return out;
@@ -203,7 +207,7 @@ const EXTRA_MARKERS = [
   'pedagogika ', 'matematika ', 'geometriya ', 'geografiya ',
   'geologiya ', 'anatomiya ', 'biologiya ', 'agronomiya ',
   'mifologiya ', 'grammatika ', 'bog‘lovchi ', 'ko‘makchi ',
-  'aviatsiya ', 'botanika ', 'zoologiya ', 'tibbiyot ',
+  'aviatsiya ', 'botanika ', 'zoologiya ', 'tibbiyot ', 'tibbiy ',
   'eskirgan ', 'kitobiy ', 'qurilish ', 'tarixiy ',
   'siyosiy ', 'texnika ', 'falsafa ', 'folklor ',
   'ko‘chma ', "ko'chma ", 'koʻchma ', 'fizika ',
