@@ -1,40 +1,52 @@
 # Изоҳ — Ўзбек тилининг изоҳли луғати
 
-Ўзбек тилидаги **49 930 сўз**нинг маъносини излаш ва ўрганиш учун мўлжалланган, интернетсиз ҳам ишлайдиган веб-илова (SPA / PWA).
+Ўзбек тилидаги **49 930 та** сўзнинг маъносини излаш ва ўрганиш учун мўлжалланган, интернетсиз ҳам ишлайдиган енгил веб-илова (SPA / PWA).
 
 **[Очиш → abuyahyo.github.io/izoh](https://abuyahyo.github.io/izoh/)**
 
 ## Имкониятлар
 
-- **Тезкор қидирув** — 49 930 сўз ичидан керакли сўз ва унинг изоҳини топиш.
-- **Офлайн ишлаш** — `sw.js` (Service Worker) ва `manifest.json` ёрдамида браузерга ўрнатиб, интернетсиз фойдаланиш.
-- **Енгил интерфейс** — алоҳида фреймворкларсиз, тез юкланадиган оддий тузилиш.
+- **Лотин ва кирилл қидирув** — иккала ёзувда ҳам қидириш ва ўқиш; турли апостроф белгилари (`'`, `‘`, `’`, `ʻ`) автоматик нормаллаштирилади.
+- **Бой луғат мақолалари** — рақамланган маънолар, омонимлар учун юқори индекс (`kustᴵᴵ`), ажратилган соҳа/туркум белгилари (`kitobiy`, `matematika`, `fizika`, `sifat ko‘chma`), алоҳида курсив адабий мисоллар ва манбалар, очилиб-ёпиладиган **Иборалар**, синоним/антонимлар ҳамда арабча RTL матнли этимологиялар.
+- **Тасодифий сўз** — 49 930 та сўз ичидан тасодифий сўзни очиш тугмаси.
+- **Мослашувчан созламалар** — ёруғ ва қоронғи зумрад мавзулар, матн ўлчамини ўзгартириш ва лотин/кирилл ёзувини алмаштириш.
+- **Офлайн ишлаш (PWA)** — `sw.js` (Service Worker) ва `manifest.json` орқали қурилмага ўрнатиб, интернетсиз фойдаланиш.
+- **Фреймворкларсиз** — тоза HTML, CSS ва JavaScript, тезкор юкланиш.
+
+## Маълумотларни тозалаш
+
+- **2 419** та такрорий сўз бирлаштирилди ва метамаълумотлари сақланди.
+- **5 954** та изоҳ ичига ёпишиб қолган адабий мисоллар алоҳида мисол блокларига ажратилди.
+- **3 491** та `..` OCR кўп нуқталари (`…`) ва **892** та этимологиядаги `..` хатолари тузатилди.
+- **3 232** та қисқартирилган соҳа ва сўз туркуми белгилари тўлиқ шаклига очилди (`mat.` → `matematika`, `kt.` → `kitobiy`, `sft.` → `sifat` ва ҳ.к.).
+- **2 553** та `part_of_speech` қиймати тартибга солинди (`ol` → `olmosh`, `sn` → `son`, `ab` → `qisqartma so‘z`, тушунарсиз `ys` олиб ташланди).
+- **89** та `q.` ҳаволали сўз асосий изоҳлари билан тўлдирилди, **80** та сохта `[персонаж]` этимология ва **324** та `inglotincha` → `inglizcha` хатолари тозаланди.
+- Бўш қолган **298** та сўз алоҳида `build/empty_words_todo.txt` рўйхатига ажратилган.
 
 ## Лойиҳа тузилиши
 
 | Файл / папка | Вазифаси |
 | --- | --- |
-| `index.html` | Асосий веб-саҳифа |
-| `app.js` | Қидирув ва интерфейс мантиқи |
-| `style.css` | Саҳифа безаги ва мослашувчан дизайн |
+| `index.html` | Асосий веб-саҳифа ва inline логотип |
+| `app.js` | Қидирув, роутер, лотин/кирилл ва интерфейс мантиқи |
+| `style.css` | Зумрад ва олтин мавзу, ёруғ/қоронғи режим |
 | `sw.js` | Офлайн кэшлаш (Service Worker) |
 | `manifest.json` | PWA созламалари |
-| `data/` | Луғат маълумотлари |
-| `build/` | Маълумотларни йиғиш / қайта ишлаш скриптлари |
-| `icons/` | Илова иконкалари |
-| `Izohli_Lugat_5jild.pdf` | Манба PDF материал (5 жилдли изоҳли луғат) |
+| `data/` | 28 та ҳарф бўйича JSON маълумотлар, `index.json` ва `letters.json` |
+| `build/` | Парсинг, тозалаш, иконка ва SW генерация скриптлари |
+| `icons/` | Рамкасиз `izohli / lug‘at` PNG иконкалари |
+| `Izohli_Lugat_5jild.pdf` | Манба PDF (5 жилдли изоҳли луғат) |
 
 ## Ишга тушириш
 
-```bash
-git clone https://github.com/abuyahyo/izoh.git
-cd izoh
-# Локал сервер орқали очиш тавсия этилади (masalan: npx serve .)
-```
+    git clone https://github.com/abuyahyo/izoh.git
+    cd izoh
+    python3 -m http.server 8000
 
-## Манба
+## Манбалар
 
-Сўзлар ва изоҳлар репозиторийдаги `Izohli_Lugat_5jild.pdf` (5 жилдли ўзбек тилининг изоҳли луғати) асосида тайёрланган.
+- Асосий манба: `Izohli_Lugat_5jild.pdf` (5 жилдли ўзбек тилининг изоҳли луғати).
+- Етишмаётган айрим сўзлар: [uz.wiktionary.org](https://uz.wiktionary.org/).
 
 ## Ҳисса қўшиш
 
@@ -44,20 +56,20 @@ cd izoh
 
 # Izoh — Explanatory Dictionary of the Uzbek Language
 
-An offline-capable single-page web application (PWA) for searching and exploring **49,930 Uzbek words** and their definitions.
+An offline-first single-page web application (PWA) for searching and reading **49,930 cleaned Uzbek dictionary entries**.
 
 **[Live Demo → abuyahyo.github.io/izoh](https://abuyahyo.github.io/izoh/)**
 
-### Features
+### Key Features
 
-- Search across 49,930 Uzbek dictionary entries
-- Offline support via Service Worker (`sw.js`) and PWA manifest (`manifest.json`)
-- Lightweight vanilla HTML, CSS, and JavaScript architecture
+- **Dual-script search & reading** in both Latin and Cyrillic Uzbek with apostrophe normalization (`'`, `‘`, `’`, `ʻ`)
+- **Structured entries** with numbered meanings, superscript homonyms, highlighted domain/POS labels, separated literary examples with citations, collapsible idioms, synonyms/antonyms, and RTL Arabic-aware etymologies
+- **Random word discovery**, **light/dark emerald themes**, and **adjustable font size**
+- **Offline PWA support** via Service Worker (`sw.js`) and `manifest.json`
+- **Zero frameworks** — lightweight vanilla HTML, CSS, and JavaScript
 
 ### Local Usage
 
-```bash
-git clone https://github.com/abuyahyo/izoh.git
-cd izoh
-# Serve the directory locally (for example: npx serve .)
-```
+    git clone https://github.com/abuyahyo/izoh.git
+    cd izoh
+    python3 -m http.server 8000
