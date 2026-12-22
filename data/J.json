@@ -3982,7 +3982,7 @@
     "part_of_speech": "ravish",
     "meanings": [
       {
-        "definition": "zid. Dunyoning toʻrt asosiy tomonlaridan biri; shimol.",
+        "definition": "Dunyoning toʻrt asosiy tomonlaridan biri.",
         "examples": [
           {
             "text": "Derazalari janubga qaragan uy.",
@@ -4000,7 +4000,10 @@
       }
     ],
     "idioms": [],
-    "etymology": "arabcha — janub"
+    "etymology": "arabcha — janub",
+    "antonyms": [
+      "shimol"
+    ]
   },
   {
     "url": "https://izoh.uz/word/janubi-g‘arb",
@@ -17723,7 +17726,7 @@
         ]
       },
       {
-        "definition": "4. zid. Ikkiga qoldiqsiz boʻlinadigan (butun sonlar haqida); toq.",
+        "definition": "4. Ikkiga qoldiqsiz boʻlinadigan (butun sonlar haqida).",
         "examples": [
           {
             "text": "Juft sonlar. Juft nomerli uylar.",
@@ -17792,7 +17795,10 @@
         "examples": []
       }
     ],
-    "etymology": "forscha — ikkita, qo‘shaloq bir xil narsa"
+    "etymology": "forscha — ikkita, qo‘shaloq bir xil narsa",
+    "antonyms": [
+      "toq"
+    ]
   },
   {
     "word": "juftak i",

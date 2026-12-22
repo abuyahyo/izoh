@@ -11222,7 +11222,7 @@
     "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "zid. Urush, jang, kurash, tortishuv, musobaqa va shu kabilarda gʻalaba qozongan, ustun chiqqan; muzaffar; magʻlub.",
+        "definition": "Urush, jang, kurash, tortishuv, musobaqa va shu kabilarda gʻalaba qozongan, ustun chiqqan; muzaffar.",
         "examples": [
           {
             "text": "Gʻolib xalq.",
@@ -11263,7 +11263,10 @@
         ]
       }
     ],
-    "etymology": "arabcha — g‘alaba qiluvchi, muzaffar"
+    "etymology": "arabcha — g‘alaba qiluvchi, muzaffar",
+    "antonyms": [
+      "magʻlub"
+    ]
   },
   {
     "url": "https://izoh.uz/word/g‘olibiyat",

@@ -15128,7 +15128,7 @@
     "part_of_speech": "sifat",
     "meanings": [
       {
-        "definition": "zid. Deduksiyaga oid, deduksiyaga asoslangan; induktiv.",
+        "definition": "Deduksiyaga oid, deduksiyaga asoslangan.",
         "examples": [
           {
             "text": "Deduktiv xulosa. Deduktiv metod.",
@@ -15137,7 +15137,10 @@
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "antonyms": [
+      "induktiv"
+    ]
   },
   {
     "url": "https://izoh.uz/word/defekt",
@@ -38108,7 +38111,7 @@
     "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "1. zid. Qarashlari, dili, ish faoliyati yaqin boʻlgan, inoqlik, ahillik bilan bogʻlangan ikki yoki undan ortiq kishining har biri; oʻrtoq. dushman.",
+        "definition": "1. Qarashlari, dili, ish faoliyati yaqin boʻlgan, inoqlik, ahillik bilan bogʻlangan ikki yoki undan ortiq kishining har biri; oʻrtoq.",
         "examples": [
           {
             "text": "Qadrdon doʻst. Chin doʻst. Qiyomatli doʻst. Vafodor doʻst. Oʻz doʻstim deb sir aytma, doʻstingning ham doʻsti bor.",
@@ -38229,6 +38232,9 @@
           }
         ]
       }
+    ],
+    "antonyms": [
+      "dushman"
     ]
   },
   {

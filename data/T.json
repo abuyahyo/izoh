@@ -1303,7 +1303,7 @@
     "part_of_speech": "sifat",
     "meanings": [
       {
-        "definition": "1. zid. Tabiatning oʻzida mavjud boʻlgan, inson taʼsiri boʻlmagan; sunʼiy.",
+        "definition": "1. Tabiatning oʻzida mavjud boʻlgan, inson taʼsiri boʻlmagan.",
         "examples": [
           {
             "text": "Tabiiy boyliklar. Tabiiy sharoit. Tabiiy gaz.",
@@ -1400,7 +1400,10 @@
         ]
       }
     ],
-    "etymology": "arabcha — tabiatga oid, tabiatda bo‘ladigan; odatiy, me’yoriy"
+    "etymology": "arabcha — tabiatga oid, tabiatda bo‘ladigan; odatiy, me’yoriy",
+    "antonyms": [
+      "sunʼiy"
+    ]
   },
   {
     "url": "https://izoh.uz/word/tabiiylik",

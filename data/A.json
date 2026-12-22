@@ -20617,7 +20617,7 @@
     "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "1. zid. Tekshirish obyektini fikran tarkibiy elementlarga ajratib tadqiq qilish usuli. sintez.",
+        "definition": "1. Tekshirish obyektini fikran tarkibiy elementlarga ajratib tadqiq qilish usuli.",
         "examples": [
           {
             "text": "Analiz shunday bir mantiqiy usuldirki, uning yordami bilan biz buyumlarni, hodisalarni fikran qismlarga boʻlib, ularning ayrim qismlarini, belgilarini, xususiyatlarini ajratamiz.",
@@ -20642,7 +20642,10 @@
         "examples": []
       }
     ],
-    "etymology": "yunoncha analysis — ajratish, ajralish"
+    "etymology": "yunoncha analysis — ajratish, ajralish",
+    "antonyms": [
+      "sintez"
+    ]
   },
   {
     "url": "https://izoh.uz/word/analizator",
@@ -23700,11 +23703,14 @@
     "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "zid. Xush koʻrmaslik, yoqtirmaslik munosabati, sovuq munosabat. simpatiya.",
+        "definition": "Xush koʻrmaslik, yoqtirmaslik munosabati, sovuq munosabat.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "antonyms": [
+      "simpatiya"
+    ]
   },
   {
     "url": "https://izoh.uz/word/antiqa",
@@ -30300,11 +30306,14 @@
     "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "zid. Narx-navoning arzon holati, payti; qimmatchilik.",
+        "definition": "Narx-navoning arzon holati, payti.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "antonyms": [
+      "qimmatchilik"
+    ]
   },
   {
     "url": "https://izoh.uz/word/arzonla",
@@ -31552,11 +31561,14 @@
     "part_of_speech": "sifat",
     "meanings": [
       {
-        "definition": "zid. Simmetrik boʻlmagan, simmetriyasiz; simmetrik.",
+        "definition": "Simmetrik boʻlmagan, simmetriyasiz.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "antonyms": [
+      "simmetrik"
+    ]
   },
   {
     "url": "https://izoh.uz/word/asimmetriya",
@@ -31564,11 +31576,14 @@
     "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "zid. Simmetriyaning yoʻqligi yoki buzilganligi; simmetriyasizlik; simmetriya.",
+        "definition": "Simmetriyaning yoʻqligi yoki buzilganligi; simmetriyasizlik.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "antonyms": [
+      "simmetriya"
+    ]
   },
   {
     "url": "https://izoh.uz/word/asir",
@@ -39471,11 +39486,11 @@
     "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "1. zid. Umuman erkak ot. biya.",
+        "definition": "1. Umuman erkak ot.",
         "examples": []
       },
       {
-        "definition": "2. zid. Bichilmagan erkak ot. axta (ot).",
+        "definition": "2. Bichilmagan erkak ot.",
         "examples": [
           {
             "text": "[Toʻlamat] Vaqti-vaqti bilan kolxozning zotli aygʻirlariga egar urib, sovitgani olib chiqardi.",
@@ -39484,7 +39499,11 @@
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "antonyms": [
+      "biya",
+      "axta (ot)"
+    ]
   },
   {
     "url": "https://izoh.uz/word/ayg‘iz",
@@ -42798,7 +42817,7 @@
     "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "zid. Boshlanish davri yoʻqlik, boshlanishi nomaʼlum zamon. abad.",
+        "definition": "Boshlanish davri yoʻqlik, boshlanishi nomaʼlum zamon.",
         "examples": [
           {
             "text": "Ariq qazish, suv chiqarish toʻgʻrisiga kelsak, bu eski gap, azalning ishi.",
@@ -42819,7 +42838,10 @@
         ]
       }
     ],
-    "etymology": "arabcha — ibtidosi yo‘qlik, ibtidosiz zamon"
+    "etymology": "arabcha — ibtidosi yo‘qlik, ibtidosiz zamon",
+    "antonyms": [
+      "abad"
+    ]
   },
   {
     "word": "azalda",

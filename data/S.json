@@ -4969,7 +4969,7 @@
     "part_of_speech": "sifat",
     "meanings": [
       {
-        "definition": "1. zid. Yomon; yaxshi emas; ijobiy.",
+        "definition": "1. Yomon; yaxshi emas.",
         "examples": [
           {
             "text": "Salbiy xatti-harakat.",
@@ -4995,7 +4995,10 @@
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "antonyms": [
+      "ijobiy"
+    ]
   },
   {
     "url": "https://izoh.uz/word/salbiya",

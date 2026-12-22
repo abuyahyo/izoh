@@ -13477,7 +13477,7 @@
     "part_of_speech": "sifat",
     "meanings": [
       {
-        "definition": "1. zid. Hajmi, oʻlchami meʼyordan yoki nisbatan ortiq; ulkan; kichik.",
+        "definition": "1. Hajmi, oʻlchami meʼyordan yoki nisbatan ortiq; ulkan.",
         "examples": [
           {
             "text": "Katta shahar. Katta hovli. Katta daryo. Katta soy. Katta tosh. Katta zal.",
@@ -13494,7 +13494,7 @@
         ]
       },
       {
-        "definition": "2. zid. Tarkib jihatdan meʼyoridan ortiq, ortiq miqdorli; kichik.",
+        "definition": "2. Tarkib jihatdan meʼyoridan ortiq, ortiq miqdorli.",
         "examples": [
           {
             "text": "Katta qoʻshin. Katta jamoa.",
@@ -13681,6 +13681,9 @@
           }
         ]
       }
+    ],
+    "antonyms": [
+      "kichik"
     ]
   },
   {
@@ -50442,12 +50445,15 @@
     "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "zid. Mol yoki pulni nasiyaga, qarzga bergan muassasa yoki shaxs; debitor.",
+        "definition": "Mol yoki pulni nasiyaga, qarzga bergan muassasa yoki shaxs.",
         "examples": []
       }
     ],
     "idioms": [],
-    "etymology": "lotincha creditor — qarz beruvchi"
+    "etymology": "lotincha creditor — qarz beruvchi",
+    "antonyms": [
+      "debitor"
+    ]
   },
   {
     "word": "kreking",

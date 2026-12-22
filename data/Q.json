@@ -34394,7 +34394,7 @@
     "part_of_speech": "sifat",
     "meanings": [
       {
-        "definition": "1. zid. Qiyinchilik bilan amalga oshadigan, koʻp kuch, mehnat va shu kabilar talab qiladigan; sermashaqqat, mashaqqatli; oson.",
+        "definition": "1. Qiyinchilik bilan amalga oshadigan, koʻp kuch, mehnat va shu kabilar talab qiladigan; sermashaqqat, mashaqqatli.",
         "examples": [
           {
             "text": "Qiyin ish. Qiyin masala. Qiyin vazifa.",
@@ -34466,7 +34466,10 @@
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "antonyms": [
+      "oson"
+    ]
   },
   {
     "url": "https://izoh.uz/word/qiyin-qistoq",
@@ -46075,7 +46078,7 @@
     "part_of_speech": "sifat",
     "meanings": [
       {
-        "definition": "1. zid. Rang-tusi mavjud ranglarning barchasidan toʻq; qozonkuya, koʻmir tusidagi; oq.",
+        "definition": "1. Rang-tusi mavjud ranglarning barchasidan toʻq; qozonkuya, koʻmir tusidagi.",
         "examples": [
           {
             "text": "Qora qozon. Qora soch. Qora koʻz. Qora siyoh.",
@@ -46126,7 +46129,7 @@
         ]
       },
       {
-        "definition": "4. zid. Qorongʻi; nursiz, ziyosiz; yorugʻ.",
+        "definition": "4. Qorongʻi; nursiz, ziyosiz.",
         "examples": [
           {
             "text": "Bu kungi kech Otabek bilan Homidning hayot va mamot masalalarini oʻzining qora quchogʻiga olgan qorongʻi bir tun edi",
@@ -46429,6 +46432,10 @@
           }
         ]
       }
+    ],
+    "antonyms": [
+      "oq",
+      "yorugʻ"
     ]
   },
   {
@@ -66897,7 +66904,7 @@
         ]
       },
       {
-        "definition": "2. zid. Rivojlanish, koʻkarishdan toʻxtamoq; koʻkarmoq.",
+        "definition": "2. Rivojlanish, koʻkarishdan toʻxtamoq.",
         "examples": [
           {
             "text": "Ekilgan koʻchatlarning baʼzilari quriyapti. Qurigan gul. Maysalar suv-sizlikdan quridi. Yashin urgan sada quriy boshladi. Chinor chirimas, archa qurimas.",
@@ -67038,6 +67045,9 @@
           }
         ]
       }
+    ],
+    "antonyms": [
+      "koʻkarmoq"
     ]
   },
   {

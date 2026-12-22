@@ -8272,7 +8272,7 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "1. zid. Ishni oʻng qoʻli bilan bajaradigan; chapaqay.",
+        "definition": "1. Ishni oʻng qoʻli bilan bajaradigan.",
         "examples": [
           {
             "text": "Oʻnaqay bola.",
@@ -8310,7 +8310,10 @@
         "examples": []
       }
     ],
-    "etymology": "O‘NAQAY 'ishni o‘ng qo‘li bilan bajaradigan’, ’o‘ng qo‘l yoki oyoqqa taalluqli’. O‘naqay kavushim kim bilandir adash bo‘lib holibdi. Bu sifat qadimgi tur — kiy tilda 'so‘lning tersi’ ma’nosini anglatgan oŋ so‘— zidan (Devon, I, 76; DS, 367) -aqay qo‘shimchasi bilan yasalgan; o‘zbek tilida ŋ undoshi n undoshiga, a unlilari ä unlilariga almashgan: oŋ + aqay = oŋaqay > onäqäy"
+    "etymology": "O‘NAQAY 'ishni o‘ng qo‘li bilan bajaradigan’, ’o‘ng qo‘l yoki oyoqqa taalluqli’. O‘naqay kavushim kim bilandir adash bo‘lib holibdi. Bu sifat qadimgi tur — kiy tilda 'so‘lning tersi’ ma’nosini anglatgan oŋ so‘— zidan (Devon, I, 76; DS, 367) -aqay qo‘shimchasi bilan yasalgan; o‘zbek tilida ŋ undoshi n undoshiga, a unlilari ä unlilariga almashgan: oŋ + aqay = oŋaqay > onäqäy",
+    "antonyms": [
+      "chapaqay"
+    ]
   },
   {
     "url": "https://izoh.uz/word/o‘nboshi",

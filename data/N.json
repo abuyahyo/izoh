@@ -9529,7 +9529,7 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "zid. Mahsulotning oʻrov-idishsiz sof ogʻirligi; brutto.",
+        "definition": "Mahsulotning oʻrov-idishsiz sof ogʻirligi.",
         "examples": [
           {
             "text": "Netto — besh kilogramm.",
@@ -9539,7 +9539,10 @@
       }
     ],
     "idioms": [],
-    "etymology": "italyancha netto — sof; haqiqiy"
+    "etymology": "italyancha netto — sof; haqiqiy",
+    "antonyms": [
+      "brutto"
+    ]
   },
   {
     "url": "https://izoh.uz/word/nevara",

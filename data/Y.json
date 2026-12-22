@@ -20290,7 +20290,7 @@
     "part_of_speech": "sifat",
     "meanings": [
       {
-        "definition": "1. zid. Hajmi, oʻlchamlari, qiymati jihatidan nisbatan katta; mayda.",
+        "definition": "1. Hajmi, oʻlchamlari, qiymati jihatidan nisbatan katta.",
         "examples": [
           {
             "text": "Yirik marvarid. Yirik guruch. Yirik tom-chi. Yirik olma. Yirik pul.",
@@ -20382,6 +20382,9 @@
         "definition": "so‘zlashuv tili Katta summadagi pul.",
         "examples": []
       }
+    ],
+    "antonyms": [
+      "mayda"
     ]
   },
   {

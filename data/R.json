@@ -10744,7 +10744,7 @@
     "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "1. zid. Rivojlanishning yuqoriroq shakldan quyi shaklga oʻtishi; orqaga qaytish, tanazzul; yomon tomonga oʻzgarish; progress.",
+        "definition": "1. Rivojlanishning yuqoriroq shakldan quyi shaklga oʻtishi; orqaga qaytish, tanazzul; yomon tomonga oʻzgarish.",
         "examples": []
       },
       {
@@ -10753,7 +10753,10 @@
       }
     ],
     "idioms": [],
-    "etymology": "lotincha regressus — orqaga ketish; aks harakat(lanish)"
+    "etymology": "lotincha regressus — orqaga ketish; aks harakat(lanish)",
+    "antonyms": [
+      "progress"
+    ]
   },
   {
     "url": "https://izoh.uz/word/regressiv",

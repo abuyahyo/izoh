@@ -9553,11 +9553,14 @@
         "examples": []
       },
       {
-        "definition": "2. zid. Buxgalteriya balansining oʻng tomoni: korxona va tashkilotlarning mansubligi va maqsadiga koʻra guruhlangan mablagʻlarining (oʻz zaxiralari, boshqa muassasalardan olingan qarzlar) hosil boʻlish manbalarini ifodalaydi; aktiv I.",
+        "definition": "2. Buxgalteriya balansining oʻng tomoni: korxona va tashkilotlarning mansubligi va maqsadiga koʻra guruhlangan mablagʻlarining (oʻz zaxiralari, boshqa muassasalardan olingan qarzlar) hosil boʻlish manbalarini ifodalaydi.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "antonyms": [
+      "aktiv I"
+    ]
   },
   {
     "word": "passiv i",
@@ -27643,12 +27646,15 @@
     "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "zid. Bir necha xudoga sigʻinuvchi, bir necha xudoni eʼtirof etuvchi din yoki diniy eʼtiqod, koʻp xudolilik; monoteizm.",
+        "definition": "Bir necha xudoga sigʻinuvchi, bir necha xudoni eʼtirof etuvchi din yoki diniy eʼtiqod, koʻp xudolilik.",
         "examples": []
       }
     ],
     "idioms": [],
-    "etymology": "poli- + yunoncha theos — xudo"
+    "etymology": "poli- + yunoncha theos — xudo",
+    "antonyms": [
+      "monoteizm"
+    ]
   },
   {
     "url": "https://izoh.uz/word/politexnik",
@@ -31607,7 +31613,7 @@
     "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "zid. Xonaning eshikka yaqin qismi, past tomoni; toʻr II.",
+        "definition": "Xonaning eshikka yaqin qismi, past tomoni.",
         "examples": [
           {
             "text": "Yasovul poygahdagi eshikdan Sulton Ali mirzoni boshlab kirganda, Shayboniyxon hali ham shohnishinda oʻsha joynamoz ustida oʻtirgan edi.",
@@ -31621,7 +31627,10 @@
       }
     ],
     "idioms": [],
-    "etymology": "forscha — ostona, kiraverish; kavush echiladigan joy"
+    "etymology": "forscha — ostona, kiraverish; kavush echiladigan joy",
+    "antonyms": [
+      "toʻr II"
+    ]
   },
   {
     "url": "https://izoh.uz/word/poygak",
@@ -36000,12 +36009,15 @@
         "examples": []
       },
       {
-        "definition": "2. zid. Adabiy-badiiy asarlarda asosiy bayondan oldin keladigan voqealarni tasvir-lovchi yoki ularni tushuntiruvchi muqaddima qismi; epilog.",
+        "definition": "2. Adabiy-badiiy asarlarda asosiy bayondan oldin keladigan voqealarni tasvir-lovchi yoki ularni tushuntiruvchi muqaddima qismi.",
         "examples": []
       }
     ],
     "idioms": [],
-    "etymology": "yunoncha prologos — muqadsima < pro — old, oldinda + logos — so‘z, nutq"
+    "etymology": "yunoncha prologos — muqadsima < pro — old, oldinda + logos — so‘z, nutq",
+    "antonyms": [
+      "epilog"
+    ]
   },
   {
     "word": "prolongasiya",

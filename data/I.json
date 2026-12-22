@@ -524,7 +524,7 @@
     "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "1. zid. Ichki boʻshliq; tash.",
+        "definition": "1. Ichki boʻshliq.",
         "examples": [
           {
             "text": "Chodirning ichi. Ogʻizning ichi.",
@@ -537,7 +537,7 @@
         ]
       },
       {
-        "definition": "2. zid. Narsalarning buyum eltadigan qismi; sirt.",
+        "definition": "2. Narsalarning buyum eltadigan qismi.",
         "examples": [
           {
             "text": "Ariqning ichi. Qopning ichi. Bosh yorilsa, boʻrk ichida.",
@@ -705,6 +705,10 @@
           }
         ]
       }
+    ],
+    "antonyms": [
+      "tash",
+      "sirt"
     ]
   },
   {
@@ -1238,7 +1242,7 @@
     "part_of_speech": "ravish",
     "meanings": [
       {
-        "definition": "1. zid. Xona, hovli, qalʼa va shu kabilarning ichki qismi, ichki tomoni; tashqari.",
+        "definition": "1. Xona, hovli, qalʼa va shu kabilarning ichki qismi, ichki tomoni.",
         "examples": [
           {
             "text": "Hamdamforma, maʼlum bir hovlining orqasiga oʻtib, oʻziga tanish boʻlgan bir derazadan ichkariga qaradi.",
@@ -1306,7 +1310,10 @@
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "antonyms": [
+      "tashqari"
+    ]
   },
   {
     "url": "https://izoh.uz/word/ichkarila",
@@ -1399,7 +1406,7 @@
         ]
       },
       {
-        "definition": "2. zid. Ich qism (tomon)ga oid; tashqi.",
+        "definition": "2. Ich qism (tomon)ga oid.",
         "examples": [
           {
             "text": "Jurnalning tashqi va ichki bezalishi izchil takomillashtirib borilmogʻi kerak.",
@@ -1463,6 +1470,9 @@
         "definition": "Ochiq badanni yopib turish, ter va boshqalar ajralmalarni shimib olish va shu kabilar uchun xizmat qiladigan, badan bilan tashqi engillar oraligʻida foydalaniladigan (kiyiladigan) gigiyenik kiyimlar.",
         "examples": []
       }
+    ],
+    "antonyms": [
+      "tashqi"
     ]
   },
   {
@@ -4585,7 +4595,7 @@
     "part_of_speech": "sifat",
     "meanings": [
       {
-        "definition": "1. zid. Maʼqul, maqbul deb topilganlikni ifodalovchi; maʼqullovchi, yoqlovchi; salbiy.",
+        "definition": "1. Maʼqul, maqbul deb topilganlikni ifodalovchi; maʼqullovchi, yoqlovchi.",
         "examples": [
           {
             "text": "Ijobiy baho. Ijobiy fikr. Ijobiy munosabat. Masalaga ijobiy qaramoq. Masala ijobiy hal boʻldi.",
@@ -4598,7 +4608,7 @@
         ]
       },
       {
-        "definition": "2. zid. Maʼqullashga, yoqlashga, maqtovga sazovor boʻlgan; yaxshi, foydali; salbiy.",
+        "definition": "2. Maʼqullashga, yoqlashga, maqtovga sazovor boʻlgan; yaxshi, foydali.",
         "examples": [
           {
             "text": "Ijobiy taʼsir.",
@@ -4611,7 +4621,7 @@
         ]
       },
       {
-        "definition": "3. zid. Yaxshi fazilatlarga, xislatlarga eta boʻlgan; ibratli; salbiy.",
+        "definition": "3. Yaxshi fazilatlarga, xislatlarga eta boʻlgan; ibratli.",
         "examples": [
           {
             "text": "Ijobiy obraz. Ijobiy qahramon.",
@@ -4621,7 +4631,10 @@
       }
     ],
     "idioms": [],
-    "etymology": "arabcha — qabul qilingan, maqbul"
+    "etymology": "arabcha — qabul qilingan, maqbul",
+    "antonyms": [
+      "salbiy"
+    ]
   },
   {
     "url": "https://izoh.uz/word/ijod",
@@ -11550,7 +11563,7 @@
     "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "1. zid. Ichki bozorda sotish yoki uchinchi bir davlatga tranzit qilish uchun mamlakatga chet ellardan tovarlar, xizmatlar, qimmatli qogʻozlar va boshqalar olib kirish; eksport.",
+        "definition": "1. Ichki bozorda sotish yoki uchinchi bir davlatga tranzit qilish uchun mamlakatga chet ellardan tovarlar, xizmatlar, qimmatli qogʻozlar va boshqalar olib kirish.",
         "examples": [
           {
             "text": "Mashinalar xamda boshqa murakkab asbob-uskunalarga boʻlgan bir oz ehtiyojning xam qariyb yarmisi import hisobiga qondirilar edi.",
@@ -11577,7 +11590,10 @@
       }
     ],
     "idioms": [],
-    "etymology": "inglizcha import < lotincha importare — kiritmoq; olib kirmoq"
+    "etymology": "inglizcha import < lotincha importare — kiritmoq; olib kirmoq",
+    "antonyms": [
+      "eksport"
+    ]
   },
   {
     "url": "https://izoh.uz/word/importyor",
@@ -16972,7 +16988,7 @@
     "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "zid. Oxir, nihoya; ibtido.",
+        "definition": "Oxir, nihoya.",
         "examples": [
           {
             "text": "Ishni intihosiga yetkazmoq.",
@@ -16990,7 +17006,10 @@
       }
     ],
     "idioms": [],
-    "etymology": "arabcha انتها — oxir, nihoya"
+    "etymology": "arabcha انتها — oxir, nihoya",
+    "antonyms": [
+      "ibtido"
+    ]
   },
   {
     "word": "intihosiz",
@@ -30335,7 +30354,7 @@
     "part_of_speech": "sifat",
     "meanings": [
       {
-        "definition": "1. zid. Tuzilishi, bichimi kelishgan, bejirim, yigʻnoq va qulay; qoʻpol.",
+        "definition": "1. Tuzilishi, bichimi kelishgan, bejirim, yigʻnoq va qulay.",
         "examples": [
           {
             "text": "Ixcham mashina,",
@@ -30369,7 +30388,10 @@
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "antonyms": [
+      "qoʻpol"
+    ]
   },
   {
     "url": "https://izoh.uz/word/ixchamla",

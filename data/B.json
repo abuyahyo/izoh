@@ -32119,7 +32119,7 @@
     "part_of_speech": "sifat",
     "meanings": [
       {
-        "definition": "1. zid. Bekitib, yopilib yoki toʻsib qoʻyilgan; yopiq. ochiq.",
+        "definition": "1. Bekitib, yopilib yoki toʻsib qoʻyilgan; yopiq.",
         "examples": [
           {
             "text": "Darvoza berk. Uy berk. Yoʻl berk. Chegara berk.",
@@ -32152,6 +32152,9 @@
           }
         ]
       }
+    ],
+    "antonyms": [
+      "ochiq"
     ]
   },
   {
@@ -82244,7 +82247,7 @@
     "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "1. zid. Tovarning idishi, oʻrovi bilan birgalikdagi ogʻirligi. netto.",
+        "definition": "1. Tovarning idishi, oʻrovi bilan birgalikdagi ogʻirligi.",
         "examples": []
       },
       {
@@ -82253,7 +82256,10 @@
       }
     ],
     "idioms": [],
-    "etymology": "italyancha brutto — qo‘pol; sof emas"
+    "etymology": "italyancha brutto — qo‘pol; sof emas",
+    "antonyms": [
+      "netto"
+    ]
   },
   {
     "url": "https://izoh.uz/word/bryussellik",
@@ -90031,7 +90037,7 @@
     "part_of_speech": "sifat",
     "meanings": [
       {
-        "definition": "1. zid. Chiqim; sarf-xarajat. daromad.",
+        "definition": "1. Chiqim; sarf-xarajat.",
         "examples": [
           {
             "text": "Daromadga qarab buromad.",
@@ -90058,7 +90064,10 @@
       }
     ],
     "idioms": [],
-    "etymology": "forscha — chiqish; xarajat, chiqim"
+    "etymology": "forscha — chiqish; xarajat, chiqim",
+    "antonyms": [
+      "daromad"
+    ]
   },
   {
     "word": "buronli",

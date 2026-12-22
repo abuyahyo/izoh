@@ -11158,7 +11158,7 @@
     "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "zid. Adabiy asarning xotimasi, asar qahramonlarining asarda tasvirlangan asosiy voqealardan keyingi taqdiri haqidagi qism, xotima; prolog.",
+        "definition": "Adabiy asarning xotimasi, asar qahramonlarining asarda tasvirlangan asosiy voqealardan keyingi taqdiri haqidagi qism, xotima.",
         "examples": [
           {
             "text": "Romanning epilogi,",
@@ -11172,7 +11172,10 @@
       }
     ],
     "idioms": [],
-    "etymology": "yunoncha epilogos — xotima < epi — keyin(gi) + logos — so‘z, nutq"
+    "etymology": "yunoncha epilogos — xotima < epi — keyin(gi) + logos — so‘z, nutq",
+    "antonyms": [
+      "prolog"
+    ]
   },
   {
     "word": "episentr",
