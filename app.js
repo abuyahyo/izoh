@@ -449,29 +449,62 @@ function renderTagsPage(data) {
   </div>`;
 }
 
-function renderTagWordsHtml(tag, words, page, query) {
+let TAG_SCROLL_OBSERVER = null;
+
+function formatTagWordsSlice(slice) {
+  return slice.map(w => `<a class="tag-word" href="#/word/${encodeURIComponent(w)}"><span>${formatTagWord(w)}</span></a>`).join('');
+}
+
+function mountTagFeed(words, query) {
+  if (TAG_SCROLL_OBSERVER) {
+    TAG_SCROLL_OBSERVER.disconnect();
+    TAG_SCROLL_OBSERVER = null;
+  }
   const norm = s => (s || '').toLowerCase().replace(/[‘’ʻ`ʼ']/g, '');
   const qn = norm(query);
   const filtered = qn ? words.filter(w => norm(w).includes(qn)) : words;
-  const totalPages = Math.max(1, Math.ceil(filtered.length / TAG_PAGE_SIZE));
-  const cur = Math.min(Math.max(1, page), totalPages);
-  const start = (cur - 1) * TAG_PAGE_SIZE;
-  const slice = filtered.slice(start, start + TAG_PAGE_SIZE);
   const fmtCnt = filtered.length.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
-  const listHtml = slice.length
-    ? slice.map(w => `<a class="tag-word" href="#/word/${encodeURIComponent(w)}"><span>${formatTagWord(w)}</span></a>`).join('')
-    : `<p class="tags-sub">${esc(tagTx("Hech narsa topilmadi."))}</p>`;
-  const baseHref = '#/tag/' + encodeURIComponent(tag);
-  const prevHtml = cur > 1
-    ? `<a href="${baseHref}?p=${cur - 1}">${esc(tagTx("← Oldingi"))}</a>`
-    : `<span class="disabled">${esc(tagTx("← Oldingi"))}</span>`;
-  const nextHtml = cur < totalPages
-    ? `<a href="${baseHref}?p=${cur + 1}">${esc(tagTx("Keyingi →"))}</a>`
-    : `<span class="disabled">${esc(tagTx("Keyingi →"))}</span>`;
-  const pagerHtml = totalPages > 1
-    ? `<div class="tag-pager">${prevHtml}<span class="page-info">${cur} / ${totalPages}</span>${nextHtml}</div>`
-    : '';
-  return { countText: `${fmtCnt} ${tagTx("ta so‘z")}`, listHtml, pagerHtml };
+  const countEl = document.getElementById('tag-count');
+  const wordsEl = document.getElementById('tag-words');
+  const sentinel = document.getElementById('tag-sentinel');
+  if (countEl) countEl.textContent = `${fmtCnt} ${tagTx("ta so‘z")}`;
+  if (!wordsEl) return;
+
+  if (!filtered.length) {
+    wordsEl.innerHTML = `<p class="tags-sub">${esc(tagTx("Hech narsa topilmadi."))}</p>`;
+    if (sentinel) sentinel.style.display = 'none';
+    return;
+  }
+
+  let loaded = 0;
+  function appendMore() {
+    if (loaded >= filtered.length) {
+      if (sentinel) sentinel.style.display = 'none';
+      if (TAG_SCROLL_OBSERVER) {
+        TAG_SCROLL_OBSERVER.disconnect();
+        TAG_SCROLL_OBSERVER = null;
+      }
+      return;
+    }
+    const next = filtered.slice(loaded, loaded + TAG_PAGE_SIZE);
+    loaded += next.length;
+    wordsEl.insertAdjacentHTML('beforeend', formatTagWordsSlice(next));
+    if (sentinel) sentinel.style.display = loaded < filtered.length ? 'block' : 'none';
+  }
+
+  wordsEl.innerHTML = '';
+  appendMore();
+
+  if (loaded < filtered.length && sentinel && 'IntersectionObserver' in window) {
+    TAG_SCROLL_OBSERVER = new IntersectionObserver(entries => {
+      if (entries.some(e => e.isIntersecting)) appendMore();
+    }, { rootMargin: '400px' });
+    TAG_SCROLL_OBSERVER.observe(sentinel);
+  } else if (loaded < filtered.length) {
+    wordsEl.insertAdjacentHTML('beforeend', formatTagWordsSlice(filtered.slice(loaded)));
+    loaded = filtered.length;
+    if (sentinel) sentinel.style.display = 'none';
+  }
 }
 
 function setupTagsBtn() {
@@ -506,36 +539,29 @@ async function route() {
 
     if (hash.startsWith('#/tag/')) {
       const raw = hash.slice(6);
-      const [encTag, qs] = raw.split('?');
+      const [encTag] = raw.split('?');
       const tag = decodeURIComponent(encTag);
-      const params = new URLSearchParams(qs || '');
-      const page = parseInt(params.get('p') || '1', 10) || 1;
       const data = await loadTagsIndex();
       const words = (data.tags && data.tags[tag]) || null;
       if (!words) {
         view.innerHTML = renderTagsPage(data);
         return;
       }
-      const initial = renderTagWordsHtml(tag, words, page, '');
       view.innerHTML = `<div class="tags-page">
         <div class="tags-head">
           <a class="tags-back" href="#/tags">${esc(tagTx("← Barcha bo‘limlar"))}</a>
           <h1 class="tags-title">${esc(tagTx(tag))}</h1>
-          <p class="tags-sub" id="tag-count">${esc(initial.countText)}</p>
+          <p class="tags-sub" id="tag-count"></p>
         </div>
         <input id="tag-filter" class="tag-filter" type="search" placeholder="${esc(tagTx("Shu bo‘limda qidirish…"))}" autocomplete="off">
-        <div class="tag-words" id="tag-words">${initial.listHtml}</div>
-        <div id="tag-pager">${initial.pagerHtml}</div>
+        <div class="tag-words" id="tag-words"></div>
+        <div id="tag-sentinel" style="height:1px"></div>
       </div>`;
       document.title = `${tagTx(tag)} — Izoh`;
+      mountTagFeed(words, '');
       const input = document.getElementById('tag-filter');
       if (input) {
-        input.addEventListener('input', () => {
-          const r = renderTagWordsHtml(tag, words, 1, input.value);
-          document.getElementById('tag-count').textContent = r.countText;
-          document.getElementById('tag-words').innerHTML = r.listHtml;
-          document.getElementById('tag-pager').innerHTML = r.pagerHtml;
-        });
+        input.addEventListener('input', () => mountTagFeed(words, input.value));
       }
       window.scrollTo(0, 0);
       return;
