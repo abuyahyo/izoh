@@ -424,6 +424,7 @@ function renderWord(rec) {
       }
     }
     let html = esc(converted);
+    html = html.replace(/\s*&lt;\s*/g, ` <span class="etym-sep" style="color:var(--muted);font-style:normal;">← ${esc(toScript('kelib chiqqan:'))}</span> `);
     html = html.replace(/[\u0600-\u06FF]+(?:\s+[\u0600-\u06FF]+)*/g, '<bdi dir="rtl" lang="ar" class="etym-ar">$&</bdi>');
     html = html.replace(/(?<![\p{L}])(fors-tojikcha|форс-тожикча|arabcha|арабча|forscha|форсча|lotincha|лотинча|yunoncha|юнонча|ruscha|русча|turkcha|туркча|inglizcha|инглизча|nemischa|немисча|fransuzcha|франсузча|italyancha|италянча|gollandcha|голландча|polyakcha|полякча|ispancha|испанча|portugalcha|португалча|tojikcha|тожикча|sanskritcha|санскритча|mongolcha|монголча|xitoycha|хитойча|yaponcha|японча)(?![\p{L}])/giu, '<span class="etym-lang">$1</span>');
     return html;
