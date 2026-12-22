@@ -233,7 +233,7 @@ function lookupExactWord(raw) {
 
 function formatDefBody(marker, rest) {
   const escRest = esc(toScript(rest));
-  const isQ = marker && marker.trim().toLowerCase() === 'q.';
+  const isQ = marker && (marker.trim().toLowerCase() === 'q.' || marker.trim().toLowerCase() === 'aynan');
   if (isQ) {
     const m = rest.match(/^(\s*)([^.,;:()]+(?:\s+[ivxIVX]+)?)/);
     if (m) {
@@ -343,7 +343,7 @@ function renderWord(rec) {
     return `<div class="meaning">
       ${multi ? `<span class="meaning-num">${i + 1}</span>` : ''}
       <div class="meaning-body">
-        <p class="meaning-def">${marker ? `<span class="marker">${esc(toScript(marker))}</span>` : ''}${formatDefBody(marker, rest)}</p>
+        <p class="meaning-def">${marker ? `<span class="marker">${esc(toScript(marker.trim().toLowerCase() === 'aynan' ? "Ma’nosi shu so‘z bilan bir xil: " : marker))}</span>` : ''}${formatDefBody(marker, rest)}</p>
         ${fmtExamples(m.examples)}
       </div>
     </div>`;
