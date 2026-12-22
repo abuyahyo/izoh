@@ -56,7 +56,7 @@
 
 # Izoh — Explanatory Dictionary of the Uzbek Language
 
-An offline-first single-page web application (PWA) for searching and reading **48,465 cleaned Uzbek dictionary entries**.
+An offline-first single-page web application (PWA) for searching and reading **48,464 cleaned Uzbek dictionary entries**.
 
 **[Live Demo → abuyahyo.github.io/izoh](https://abuyahyo.github.io/izoh/)**
 
