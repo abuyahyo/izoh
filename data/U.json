@@ -13442,7 +13442,7 @@
     "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "1. Narsalarning yuqori tomoni; tepa; zid. past.",
+        "definition": "1. Narsalarning yuqori tomoni; tepa.",
         "examples": [
           {
             "text": "Usti ochiq aravaga yuklar ortildi.",
@@ -13541,6 +13541,9 @@
         "definition": "Koʻrinishdan yaxshi, mazmun-mohiyati yaroqsiz, nomaqbul.",
         "examples": []
       }
+    ],
+    "antonyms": [
+      "past"
     ]
   },
   {

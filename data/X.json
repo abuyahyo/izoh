@@ -16881,7 +16881,7 @@
         ]
       },
       {
-        "definition": "3. etnografiya Oʻrta Osiyoda ilgari maʼlum imtiyozga ega boʻlgan oqsuyaklar va ularning avlodlari; zid. fuqaro.",
+        "definition": "3. etnografiya Oʻrta Osiyoda ilgari maʼlum imtiyozga ega boʻlgan oqsuyaklar va ularning avlodlari.",
         "examples": [
           {
             "text": "Abdurasul, men sizga aytsam, bizning Qamishkapa eskidan urugʻga ajrab keladi: fuqaro va xoʻja.",
@@ -16915,7 +16915,10 @@
         ]
       }
     ],
-    "etymology": "XO‘JA Bu ot forscha خواجه <sL— hurmatli, obro‘-e'-tiborli kishi; xo‘jayin, sohib; savdogar; murabbiy"
+    "etymology": "XO‘JA Bu ot forscha خواجه <sL— hurmatli, obro‘-e'-tiborli kishi; xo‘jayin, sohib; savdogar; murabbiy",
+    "antonyms": [
+      "fuqaro"
+    ]
   },
   {
     "url": "https://izoh.uz/word/xo‘jag‘at",

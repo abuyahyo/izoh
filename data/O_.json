@@ -7363,7 +7363,7 @@
     "part_of_speech": "sifat",
     "meanings": [
       {
-        "definition": "1. Hayoti tugagan; oʻlgan, jonsiz; zid. tirik.",
+        "definition": "1. Hayoti tugagan; oʻlgan, jonsiz.",
         "examples": [
           {
             "text": "Joy oldi quchogʻingdan Sonsiz oʻlik tan. Kim ne qildi kimlarga, Bilmaysan, nedan?",
@@ -7486,6 +7486,9 @@
           }
         ]
       }
+    ],
+    "antonyms": [
+      "tirik"
     ]
   },
   {

@@ -5118,7 +5118,7 @@
         ]
       },
       {
-        "definition": "2. Hali tutilmagan yoki juda kam ishlatilgan, asl holatini yoʻqotmagan; zid. eski.",
+        "definition": "2. Hali tutilmagan yoki juda kam ishlatilgan, asl holatini yoʻqotmagan.",
         "examples": [
           {
             "text": "Yangi kiyim. Yangi mashina.",
@@ -5182,7 +5182,10 @@
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "antonyms": [
+      "eski"
+    ]
   },
   {
     "word": "yangi i",
@@ -36139,7 +36142,7 @@
         ]
       },
       {
-        "definition": "2. Javob ichida kelib, inkor maʼnosini ifodalaydi; zid. ha.",
+        "definition": "2. Javob ichida kelib, inkor maʼnosini ifodalaydi.",
         "examples": [
           {
             "text": "Sidiqjon bir sonini egarga qoʻyib, juvonga tomon oʻgirilib oʻtirdi: — Bu yerlar ham Qoʻshchinorga qarash-limi? — Yoʻq.",
@@ -36507,6 +36510,9 @@
           }
         ]
       }
+    ],
+    "antonyms": [
+      "ha"
     ]
   },
   {
@@ -36752,11 +36758,14 @@
         ]
       },
       {
-        "definition": "4. falsafa Mavjud emaslik; zid. borliq.",
+        "definition": "4. falsafa Mavjud emaslik.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "antonyms": [
+      "borliq"
+    ]
   },
   {
     "url": "https://izoh.uz/word/yo‘qol",

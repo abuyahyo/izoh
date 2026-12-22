@@ -13366,12 +13366,15 @@
     "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "fizika Manfiy zaryadlangan elektrod; zid. anod.",
+        "definition": "fizika Manfiy zaryadlangan elektrod.",
         "examples": []
       }
     ],
     "idioms": [],
-    "etymology": "yunoncha Kathod — pastga yo‘nalish, qaytish"
+    "etymology": "yunoncha Kathod — pastga yo‘nalish, qaytish",
+    "antonyms": [
+      "anod"
+    ]
   },
   {
     "url": "https://izoh.uz/word/katok",
@@ -25887,7 +25890,7 @@
     "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "1. buxg. Muayyan davr mobaynida turli manbalardan kelib tushadigan pul, moddiy boylik, mablagʻlarning umumlashma atamasi; tushum.",
+        "definition": "1. buxgalteriya Muayyan davr mobaynida turli manbalardan kelib tushadigan pul, moddiy boylik, mablagʻlarning umumlashma atamasi; tushum.",
         "examples": [
           {
             "text": "Kirim va chiqim. Kirim daftari.",
@@ -35574,7 +35577,7 @@
     "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "musiqa Bir necha tovushlarning garmonik uygʻunligi; ohangdoshlik; zid. dissonans.",
+        "definition": "musiqa Bir necha tovushlarning garmonik uygʻunligi; ohangdoshlik.",
         "examples": [
           {
             "text": "Forobiy bilan Ibn Sino ikkovi konsonanslar va dissonanslar toʻgʻrisidagi taʼlimotni qayta koʻrib chiqishgan.",
@@ -35584,7 +35587,10 @@
       }
     ],
     "idioms": [],
-    "etymology": "fransuzcha consonance < lotincha consonare — hamohang eshitilmoq, uyg‘unlashmoq"
+    "etymology": "fransuzcha consonance < lotincha consonare — hamohang eshitilmoq, uyg‘unlashmoq",
+    "antonyms": [
+      "dissonans"
+    ]
   },
   {
     "url": "https://izoh.uz/word/konsonantizm",
@@ -50414,7 +50420,7 @@
     "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "buxg. Kirim-chiqim daftarlarining chiqimlar, unadigan pullar yoziladigan oʻng tomoni; zid. debet.",
+        "definition": "buxgalteriya Kirim-chiqim daftarlarining chiqimlar, unadigan pullar yoziladigan oʻng tomoni.",
         "examples": [
           {
             "text": "— Buxgalteriyaning debet-krediti uchma-uch boʻlishi kerak, — dedi Ochil.",
@@ -50424,7 +50430,10 @@
       }
     ],
     "idioms": [],
-    "etymology": "lotincha creditum — qarz < credere — ishonmoq"
+    "etymology": "lotincha creditum — qarz < credere — ishonmoq",
+    "antonyms": [
+      "debet"
+    ]
   },
   {
     "url": "https://izoh.uz/word/kreditor",

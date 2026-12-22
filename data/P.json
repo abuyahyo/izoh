@@ -9485,7 +9485,7 @@
     "part_of_speech": "sifat",
     "meanings": [
       {
-        "definition": "1. buxg. Korxona va tashkilotlarning barcha qarzlari va majburiyatlari.",
+        "definition": "1. buxgalteriya Korxona va tashkilotlarning barcha qarzlari va majburiyatlari.",
         "examples": []
       },
       {
@@ -9503,12 +9503,15 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "Buxgalteriya balansining o‘ng tomoni: korxona va tashkilotlarning mansubligi va maqsadiga ko‘ra guruhlangan mablag‘larining (o‘z zaxiralari, boshqa muassasalardan olingan qarzlar) hosil bo‘lish manbalarini ifodalaydi; zid. aktiv I.",
+        "definition": "Buxgalteriya balansining o‘ng tomoni: korxona va tashkilotlarning mansubligi va maqsadiga ko‘ra guruhlangan mablag‘larining (o‘z zaxiralari, boshqa muassasalardan olingan qarzlar) hosil bo‘lish manbalarini ifodalaydi.",
         "examples": []
       }
     ],
     "idioms": [],
-    "etymology": "lotincha passivus — harakatsiz"
+    "etymology": "lotincha passivus — harakatsiz",
+    "antonyms": [
+      "aktiv I"
+    ]
   },
   {
     "word": "passiv ii",
@@ -32525,12 +32528,15 @@
     "part_of_speech": "sifat",
     "meanings": [
       {
-        "definition": "Negativdan ko‘chirilgan va narsaning haqiqiy rang-tusini (oq, qora yoki boshqa ranglarni) aks ettiradigan fotosurat va shunday surat tushirilgan plastinka yoki plyonka; zid. negativ I.",
+        "definition": "Negativdan ko‘chirilgan va narsaning haqiqiy rang-tusini (oq, qora yoki boshqa ranglarni) aks ettiradigan fotosurat va shunday surat tushirilgan plastinka yoki plyonka.",
         "examples": []
       }
     ],
     "idioms": [],
-    "etymology": "lotincha positivus — musbat, ijobiy"
+    "etymology": "lotincha positivus — musbat, ijobiy",
+    "antonyms": [
+      "negativ I"
+    ]
   },
   {
     "word": "pozitiv ii",

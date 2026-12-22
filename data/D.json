@@ -14899,7 +14899,7 @@
     "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "buxg. Kirim-chiqim daftarining kirim, yaʼni undirilgan qarz, daromad yozib boriladigan chap tomoni; zid. kredit.",
+        "definition": "buxgalteriya Kirim-chiqim daftarining kirim, yaʼni undirilgan qarz, daromad yozib boriladigan chap tomoni.",
         "examples": [
           {
             "text": "— Buxgalterning debet-krediti uchma-uch boʻlib turishi kerak,— dedi Odil.",
@@ -14909,7 +14909,10 @@
       }
     ],
     "idioms": [],
-    "etymology": "lotincha debet — u qarzdor"
+    "etymology": "lotincha debet — u qarzdor",
+    "antonyms": [
+      "kredit"
+    ]
   },
   {
     "url": "https://izoh.uz/word/debit",
@@ -14929,7 +14932,7 @@
     "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "buxg . Biror idora, tashkilot yoki muassasadan qarzdor boʻlgan shaxs yoki tashkilot; zid. kreditor.",
+        "definition": "buxg . Biror idora, tashkilot yoki muassasadan qarzdor boʻlgan shaxs yoki tashkilot.",
         "examples": [
           {
             "text": "Debitor boʻlmoq.",
@@ -14947,7 +14950,10 @@
       }
     ],
     "idioms": [],
-    "etymology": "lotincha debitor — qarzdor"
+    "etymology": "lotincha debitor — qarzdor",
+    "antonyms": [
+      "kreditor"
+    ]
   },
   {
     "word": "debitorlik",
@@ -15117,12 +15123,15 @@
     "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "mnt. Umumiy holatdan juzʼiy xulosa chiqargan holda muhokama yuritish; umumiy holatdan juzʼiy natija chiqarish; zid. induksiya.",
+        "definition": "mnt. Umumiy holatdan juzʼiy xulosa chiqargan holda muhokama yuritish; umumiy holatdan juzʼiy natija chiqarish.",
         "examples": []
       }
     ],
     "idioms": [],
-    "etymology": "lotincha deductio — payqab olish; xulosa chiqarish"
+    "etymology": "lotincha deductio — payqab olish; xulosa chiqarish",
+    "antonyms": [
+      "induksiya"
+    ]
   },
   {
     "url": "https://izoh.uz/word/deduktiv",
@@ -28027,7 +28036,7 @@
     "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "1. musiqa 1 Tovushlar uygʻunsizligi; hamohanglikning yoʻqligi yoki buzilishi; zid. konsonans.",
+        "definition": "1. musiqa 1 Tovushlar uygʻunsizligi; hamohanglikning yoʻqligi yoki buzilishi.",
         "examples": [
           {
             "text": "Forobiy bilan Ibn Sino ikkovi konsonanslar va dissonanslar toʻgʻrisidagi taʼlimotini qayta koʻrib chiqishgan.",
@@ -28045,7 +28054,10 @@
       }
     ],
     "idioms": [],
-    "etymology": "fransuzcha dissonanse < lotincha dissonare — har xil ohang chiqarmoq; sozlanmaganlik, uyg‘un emaslik"
+    "etymology": "fransuzcha dissonanse < lotincha dissonare — har xil ohang chiqarmoq; sozlanmaganlik, uyg‘un emaslik",
+    "antonyms": [
+      "konsonans"
+    ]
   },
   {
     "word": "dissosiasiya",
@@ -39083,12 +39095,15 @@
     "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "falsafa Dunyoning negizida bir-biri bilan kelishtirib boʻlmaydigan holatlar, tamoyillar, fikrlash tarzi, dunyoqarash yonma-yon mavjud deb biluvchi, materialistik qarash bilan idealistik qarashni kelishtirishga urinuvchi falsafiy oqim; zid. monizm.",
+        "definition": "falsafa Dunyoning negizida bir-biri bilan kelishtirib boʻlmaydigan holatlar, tamoyillar, fikrlash tarzi, dunyoqarash yonma-yon mavjud deb biluvchi, materialistik qarash bilan idealistik qarashni kelishtirishga urinuvchi falsafiy oqim.",
         "examples": []
       }
     ],
     "idioms": [],
-    "etymology": "lotincha dualis — ko‘shaloq, ikki yoqlama"
+    "etymology": "lotincha dualis — ko‘shaloq, ikki yoqlama",
+    "antonyms": [
+      "monizm"
+    ]
   },
   {
     "url": "https://izoh.uz/word/dub",

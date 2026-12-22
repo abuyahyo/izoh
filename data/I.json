@@ -454,7 +454,7 @@
     "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "kitobiy Biror narsa, ish-harakat, voqea-hodisa va shu kabilarning avvali, boshlanish davri; zid. intiho.",
+        "definition": "kitobiy Biror narsa, ish-harakat, voqea-hodisa va shu kabilarning avvali, boshlanish davri.",
         "examples": [
           {
             "text": "Voqeaning ibtidosi va intihosi.",
@@ -472,7 +472,10 @@
       }
     ],
     "idioms": [],
-    "etymology": ""
+    "etymology": "",
+    "antonyms": [
+      "intiho"
+    ]
   },
   {
     "url": "https://izoh.uz/word/ibtidoiy",
@@ -12799,7 +12802,7 @@
     "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "1. mnt. Juzʼiy hodisalardan umumiy natija chiqarish, ayrim faktlardan umumiy xulosaga kelish; zid. deduksiya.",
+        "definition": "1. mnt. Juzʼiy hodisalardan umumiy natija chiqarish, ayrim faktlardan umumiy xulosaga kelish.",
         "examples": []
       },
       {
@@ -12808,7 +12811,10 @@
       }
     ],
     "idioms": [],
-    "etymology": "lotincha inductio — burish, to‘g‘rilash; qo‘zg‘atish"
+    "etymology": "lotincha inductio — burish, to‘g‘rilash; qo‘zg‘atish",
+    "antonyms": [
+      "deduksiya"
+    ]
   },
   {
     "url": "https://izoh.uz/word/induktiv",
@@ -13406,7 +13412,7 @@
     "part_of_speech": "sifat",
     "meanings": [
       {
-        "definition": "1. Koʻndalang kesimi meʼyordan kichik; zid. yoʻgʻon.",
+        "definition": "1. Koʻndalang kesimi meʼyordan kichik.",
         "examples": [
           {
             "text": "Ingichka ip. Ingichka sim. Ingichka tolali paxta. Ingichka tolali jun.",
@@ -13451,6 +13457,9 @@
         "definition": "",
         "examples": []
       }
+    ],
+    "antonyms": [
+      "yoʻgʻon"
     ]
   },
   {
@@ -29798,11 +29807,14 @@
         ]
       },
       {
-        "definition": "falsafa Mavjud emaslik; zid. borliq.",
+        "definition": "falsafa Mavjud emaslik.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "antonyms": [
+      "borliq"
+    ]
   },
   {
     "word": "iuqsa",

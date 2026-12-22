@@ -4124,7 +4124,7 @@
     "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "iqtisodiyot Sotish yoki boshqa maqsadlarda chet ellarga mol yoki kapital chiqarish va chiqarilgan mol, kapital; zid. import.",
+        "definition": "iqtisodiyot Sotish yoki boshqa maqsadlarda chet ellarga mol yoki kapital chiqarish va chiqarilgan mol, kapital.",
         "examples": [
           {
             "text": "Bir soʻz bilan aytganda, respublikamiz import oʻlkasidan eksport oʻlkasiga aylanib bormoqda.",
@@ -4145,7 +4145,10 @@
         ]
       }
     ],
-    "etymology": "inglizcha export < lotincha exportare — chetga (tashqi bozorga) chiqarmoq"
+    "etymology": "inglizcha export < lotincha exportare — chetga (tashqi bozorga) chiqarmoq",
+    "antonyms": [
+      "import"
+    ]
   },
   {
     "url": "https://izoh.uz/word/eksportbop",

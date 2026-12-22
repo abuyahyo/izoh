@@ -16949,7 +16949,7 @@
         ]
       },
       {
-        "definition": "2. diniy Xudo tomonidan belgilangan toʻgʻri yoʻl; haqiqiy eʼtiqod yoʻlidan yurish; zid. zalolat.",
+        "definition": "2. diniy Xudo tomonidan belgilangan toʻgʻri yoʻl; haqiqiy eʼtiqod yoʻlidan yurish.",
         "examples": []
       },
       {
@@ -16958,7 +16958,10 @@
       }
     ],
     "idioms": [],
-    "etymology": "arabcha هِدَايَة — boshlab borish; etaklash, to‘g‘ri yo‘lga boshlash, boshqarish"
+    "etymology": "arabcha هِدَايَة — boshlab borish; etaklash, to‘g‘ri yo‘lga boshlash, boshqarish",
+    "antonyms": [
+      "zalolat"
+    ]
   },
   {
     "url": "https://izoh.uz/word/hidsiz",
@@ -25908,7 +25911,7 @@
         ]
       },
       {
-        "definition": "2. sport Komandaning hujum chizigʻida oʻynovchi sportchi; zid. himoyachi.",
+        "definition": "2. sport Komandaning hujum chizigʻida oʻynovchi sportchi.",
         "examples": [
           {
             "text": "Bolalar koʻchani boshlariga koʻtarib, changitib, toʻp tepishardi. Ular tarafma-taraf boʻlib olishgan, ikki tomonning darvozaboni, hujumchi-yu himoyachilari bor.",
@@ -25921,7 +25924,10 @@
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "antonyms": [
+      "himoyachi"
+    ]
   },
   {
     "url": "https://izoh.uz/word/hujumkor",

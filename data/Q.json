@@ -31711,7 +31711,7 @@
         ]
       },
       {
-        "definition": "3. Davomiyligi uzun boʻlmagan (vaqt haqida); zid. uzun.",
+        "definition": "3. Davomiyligi uzun boʻlmagan (vaqt haqida).",
         "examples": [
           {
             "text": "Qisqa muddat.",
@@ -31791,6 +31791,9 @@
         "definition": "",
         "examples": []
       }
+    ],
+    "antonyms": [
+      "uzun"
     ]
   },
   {
@@ -49274,7 +49277,7 @@
     "part_of_speech": "sifat",
     "meanings": [
       {
-        "definition": "1. sifat Qorongʻilik bosgan, qorongʻilikka choʻmgan, ziyodan, nurdan mahrum boʻlgan; zid. yorugʻ.",
+        "definition": "1. sifat Qorongʻilik bosgan, qorongʻilikka choʻmgan, ziyodan, nurdan mahrum boʻlgan.",
         "examples": [
           {
             "text": "Qorongʻi kecha. Qorongʻi uy.",
@@ -49338,7 +49341,7 @@
         ]
       },
       {
-        "definition": "5. koʻchma Roʻshnolik, yaxshilikdan xoli; zid. yorugʻ.",
+        "definition": "5. koʻchma Roʻshnolik, yaxshilikdan xoli.",
         "examples": [
           {
             "text": "Dunyo shunday yasalgan ekan, bolam. Birovga yorugʻ, birovga qorongʻi.",
@@ -49371,6 +49374,9 @@
           }
         ]
       }
+    ],
+    "antonyms": [
+      "yorugʻ"
     ]
   },
   {
@@ -50167,7 +50173,7 @@
     "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "1. Nami, suvi qochib, qattiq holga kelmoq, qattiq boʻlmoq; zid. yumshamoq.",
+        "definition": "1. Nami, suvi qochib, qattiq holga kelmoq, qattiq boʻlmoq.",
         "examples": [
           {
             "text": "Alebastr tez qotadi. Yelim qurib, qotib qolibdi. Qotgan non. Xamir toshdek qotibdi.",
@@ -50391,6 +50397,9 @@
         "definition": "aynan Harom oʻlmoq.",
         "examples": []
       }
+    ],
+    "antonyms": [
+      "yumshamoq"
     ]
   },
   {
@@ -73439,7 +73448,7 @@
         ]
       },
       {
-        "definition": "5. kam qo‘llanadi Past; zid. baland.",
+        "definition": "5. kam qo‘llanadi Past.",
         "examples": [
           {
             "text": "Qabr yoniga tizlagan Otabek va yuqori, quyi doʻmbaygan qabrlar bu tilovatga someʼ kabi edilar. A.",
@@ -73461,7 +73470,10 @@
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "antonyms": [
+      "baland"
+    ]
   },
   {
     "url": "https://izoh.uz/word/quyichirchiqlik",

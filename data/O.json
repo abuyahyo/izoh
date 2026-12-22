@@ -2815,7 +2815,7 @@
     "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "1. falsafa Bizdan tashqarida va bizning ongimizga bogʻliq boʻlmagan holda mavjud boʻlgan, subyekt (inson)ning amaliy va bilish faoliyati qaratilgan tashqi olam, borliq, voqelik, moddiy dunyo, mavjudot; zid. subyekt.",
+        "definition": "1. falsafa Bizdan tashqarida va bizning ongimizga bogʻliq boʻlmagan holda mavjud boʻlgan, subyekt (inson)ning amaliy va bilish faoliyati qaratilgan tashqi olam, borliq, voqelik, moddiy dunyo, mavjudot.",
         "examples": [
           {
             "text": "Obyektning qaysi galaktikaga va yulduz turkumiga tegishli ekanligi toʻgʻrisida nima deya olamiz?",
@@ -2850,7 +2850,10 @@
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "antonyms": [
+      "subyekt"
+    ]
   },
   {
     "url": "https://izoh.uz/word/obyektiv",
@@ -39204,7 +39207,7 @@
         ]
       },
       {
-        "definition": "6. Uyning, xonaning eshikka yaqin oʻrni; poygak; zid. toʻr II.",
+        "definition": "6. Uyning, xonaning eshikka yaqin oʻrni; poygak.",
         "examples": [
           {
             "text": "Asalxon bir toʻda qizlar bilan oyoqroqda gʻuj boʻlib turganini koʻrgan Soraxon oʻrtaga tushib, yigitlarni chaqib oldi.",
@@ -39597,6 +39600,9 @@
         "definition": "Oʻz ixtiyori, xohishi bilan yoʻqolmoq, yoʻq boʻlib ketmoq.",
         "examples": []
       }
+    ],
+    "antonyms": [
+      "toʻr II"
     ]
   },
   {

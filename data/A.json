@@ -50,7 +50,7 @@
     "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "1. eskirgan, kitobiy Soʻngi yoʻq kelgusi zamon; zid. azal.",
+        "definition": "1. eskirgan, kitobiy Soʻngi yoʻq kelgusi zamon.",
         "examples": []
       },
       {
@@ -75,7 +75,10 @@
         ]
       }
     ],
-    "etymology": "arabcha — doimiylik"
+    "etymology": "arabcha — doimiylik",
+    "antonyms": [
+      "azal"
+    ]
   },
   {
     "url": "https://izoh.uz/word/abadiy",
@@ -3799,7 +3802,7 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "eskirgan, kitobiy Yoʻqlik, mavjud emaslik; zid. borlik.",
+        "definition": "eskirgan, kitobiy Yoʻqlik, mavjud emaslik.",
         "examples": []
       }
     ],
@@ -3815,7 +3818,10 @@
         ]
       }
     ],
-    "etymology": "arabcha — yo‘q, yo‘qlik"
+    "etymology": "arabcha — yo‘q, yo‘qlik",
+    "antonyms": [
+      "borlik"
+    ]
   },
   {
     "url": "https://izoh.uz/word/adamellit",
@@ -22841,7 +22847,7 @@
     "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "fizika Musbat zaryadlangan elektrod; zid. katod.",
+        "definition": "fizika Musbat zaryadlangan elektrod.",
         "examples": [
           {
             "text": "Mis anod. Anod toki.",
@@ -22851,7 +22857,10 @@
       }
     ],
     "idioms": [],
-    "etymology": "yunoncha anodos — yuqoriga harakatlanish; ko‘tarilish, yuqorilash"
+    "etymology": "yunoncha anodos — yuqoriga harakatlanish; ko‘tarilish, yuqorilash",
+    "antonyms": [
+      "katod"
+    ]
   },
   {
     "url": "https://izoh.uz/word/anomaliya",
@@ -24787,7 +24796,7 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "falsafa mnt. Tajribaga asoslanmagan, tajribadan olinmagan, tajribadan oldingi; zid. aposteriori.",
+        "definition": "falsafa mnt. Tajribaga asoslanmagan, tajribadan olinmagan, tajribadan oldingi.",
         "examples": [
           {
             "text": "Apriori daʼvo.",
@@ -24797,7 +24806,10 @@
       }
     ],
     "idioms": [],
-    "etymology": "lotincha a priori — avval boshdan, avval turgandan"
+    "etymology": "lotincha a priori — avval boshdan, avval turgandan",
+    "antonyms": [
+      "aposteriori"
+    ]
   },
   {
     "word": "aprobasiya",

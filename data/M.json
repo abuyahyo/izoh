@@ -3022,7 +3022,7 @@
         ]
       },
       {
-        "definition": "4. diniy Shariatga koʻra, ayol kishi yuzi ochiq holda koʻrishishi mumkin boʻlgan, ammo nikoh noravo boʻlgan yaqin erkak qarindosh (ayolning otasi, oʻgʻillari, aka-uka, amaki, buva, togʻa, qaynotasi); zid. nomahram.",
+        "definition": "4. diniy Shariatga koʻra, ayol kishi yuzi ochiq holda koʻrishishi mumkin boʻlgan, ammo nikoh noravo boʻlgan yaqin erkak qarindosh (ayolning otasi, oʻgʻillari, aka-uka, amaki, buva, togʻa, qaynotasi).",
         "examples": []
       },
       {
@@ -3045,7 +3045,10 @@
       }
     ],
     "idioms": [],
-    "etymology": "arabcha — man, harom qilingan; haramga kirish huquqi bor"
+    "etymology": "arabcha — man, harom qilingan; haramga kirish huquqi bor",
+    "antonyms": [
+      "nomahram"
+    ]
   },
   {
     "url": "https://izoh.uz/word/mahrum",
@@ -38089,12 +38092,15 @@
         "examples": []
       },
       {
-        "definition": "tilshunoslik Arab tilida xotin jinsiga oid so‘z yoki so‘z shakli, masalan, muallima, murabbiya, sayyora; zid. muzakkar.",
+        "definition": "tilshunoslik Arab tilida xotin jinsiga oid so‘z yoki so‘z shakli, masalan, muallima, murabbiya, sayyora.",
         "examples": []
       }
     ],
     "idioms": [],
-    "etymology": "arabcha — xotinlarga xos nozik, muloyim; xotin jinsi"
+    "etymology": "arabcha — xotinlarga xos nozik, muloyim; xotin jinsi",
+    "antonyms": [
+      "muzakkar"
+    ]
   },
   {
     "url": "https://izoh.uz/word/muarrix",

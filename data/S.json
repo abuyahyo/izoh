@@ -37060,7 +37060,7 @@
     "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "1. Predmet va hodisalarni bir butun holda, ularni tashkil etuvchi qismlarning birligi va oʻzaro bogʻlanishida oʻrganadigan ilmiy-tadqiqot usuli; zid. analiz.",
+        "definition": "1. Predmet va hodisalarni bir butun holda, ularni tashkil etuvchi qismlarning birligi va oʻzaro bogʻlanishida oʻrganadigan ilmiy-tadqiqot usuli.",
         "examples": [
           {
             "text": "Sintez usuli bilan faqatgina tabiiy fanlarning emas, balki texnik va ijtimoiy fanlarning integratsiyalashuvi natijasida kibernetika, bionika, semiotika, tizimlar nazariyasi yaratildi.",
@@ -37101,7 +37101,10 @@
       }
     ],
     "idioms": [],
-    "etymology": "yunoncha synthesis — birikish, ko‘shilish; biriktirish, qo‘shish"
+    "etymology": "yunoncha synthesis — birikish, ko‘shilish; biriktirish, qo‘shish",
+    "antonyms": [
+      "analiz"
+    ]
   },
   {
     "url": "https://izoh.uz/word/sintezator",
