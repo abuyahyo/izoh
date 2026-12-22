@@ -196,7 +196,7 @@ function esc(s) {
 // Split italic-marker prefixes ("aynan ", "ay. ", "kam ishl. " etc.) from definition
 const DEF_MARKERS = ['aynan ', 'ay. ', 'kam ishl. ', 'q. ', 'qar. '];
 const EXTRA_MARKERS = [
-  'so‘zlashuv tilida ', 'bolalar nutqida ', 'qishloq xo‘jaligi ',
+  'kam qo‘llanadi ', 'kam qo‘llaniladi ', 'so‘zlashuv tilida ', 'bolalar nutqida ', 'qishloq xo‘jaligi ',
   'adabiyotshunoslik ', 'huquqshunoslik ', 'farmatsevtika ',
   'tilshunoslik ', 'astronomiya ', 'arxitektura ', 'etnografiya ',
   'dengizchilik ', 'taqlid so‘z ', 'iqtisodiyot ', 'psixologiya ',
