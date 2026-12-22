@@ -176,25 +176,44 @@ main {
 .word-page .synonyms,
 .word-page .antonyms {
   margin: 16px 0 0;
-  padding: 10px 14px;
-  border-radius: 6px;
-  background: var(--surface);
+  padding: 11px 14px;
+  border-radius: 8px;
   color: var(--ink);
   font-size: 14px;
   line-height: 1.55;
-  border-left: 2px solid var(--accent);
-}
-.word-page .antonyms {
-  border-left-color: var(--gold);
 }
 .word-page .synonyms b,
 .word-page .antonyms b {
-  font-size: 11px;
   font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--muted);
   margin-right: 8px;
+}
+.word-page .synonyms {
+  background: rgba(30, 77, 69, 0.08);
+  border: 1px solid rgba(30, 77, 69, 0.16);
+}
+.word-page .synonyms b {
+  color: #1E4D45;
+}
+.word-page .antonyms {
+  background: rgba(145, 74, 62, 0.07);
+  border: 1px solid rgba(145, 74, 62, 0.18);
+}
+.word-page .antonyms b {
+  color: #8B4338;
+}
+[data-theme="dark"] .word-page .synonyms {
+  background: rgba(138, 185, 172, 0.09);
+  border: 1px solid rgba(138, 185, 172, 0.18);
+}
+[data-theme="dark"] .word-page .synonyms b {
+  color: #9BC4B8;
+}
+[data-theme="dark"] .word-page .antonyms {
+  background: rgba(196, 118, 108, 0.09);
+  border: 1px solid rgba(196, 118, 108, 0.20);
+}
+[data-theme="dark"] .word-page .antonyms b {
+  color: #D49A92;
 }
 
 .meaning {
