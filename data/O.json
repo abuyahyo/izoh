@@ -6701,7 +6701,7 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "nem. Oftlzier < lot. officiarius — mansabdor shaxs < officium — ish, xizmat] Qurolli kuchlar, polisiya va jandarmeriyaning komandirlar tarkibidagi harbiy xizmatchi. Artilleriya ofiseri. Aloqa ofiseri. Dengiz floti ofiseri.",
+        "definition": "Qurolli kuchlar, polisiya va jandarmeriyaning komandirlar tarkibidagi harbiy xizmatchi. Artilleriya ofiseri. Aloqa ofiseri. Dengiz floti ofiseri.",
         "examples": [
           {
             "text": "Polkovnik soldat va ofiserlarning jangovar tayyorgarligi qanday borayotganligini tekshirdi. A. Qahhor, Oltin yulduz",
@@ -6710,7 +6710,8 @@
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "nemischa Oftlzier < lotincha officiarius — mansabdor shaxs < officium — ish, xizmat"
   },
   {
     "word": "ofisiant",

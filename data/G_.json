@@ -1055,13 +1055,14 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "a. oShuT — «g‘azal» s. ning ko‘pl.] G‘azallar; g‘azal usulida yozilgan she’rlar.",
+        "definition": "G‘azallar; g‘azal usulida yozilgan she’rlar.",
         "examples": [
           "-Sizlar meni dindor odam o‘ylab, g‘azaliyotimni ma’qullamayotibsizlar, deb dinsizligini isbotlash uchun atayin qog‘ozga o‘rab kelgan bir to‘g‘ram kolbasani g‘arch-g‘urch chaynab ko‘rsatadi — S. Ahmad, Oydin kechalar"
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "arabcha — «g‘azal» s. ning ko‘pl."
   },
   {
     "word": "g'azalnavis",
@@ -2591,7 +2592,7 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "a. j-i_n —«g‘adir» s. ning ko‘pl.] Sirt yoki tashqi tomoniga turli narsa(lar) bo‘rtib chiqqan, g‘adir-budur, notekis.",
+        "definition": "Sirt yoki tashqi tomoniga turli narsa(lar) bo‘rtib chiqqan, g‘adir-budur, notekis.",
         "examples": [
           "-[Sultonning] G‘udur, qo‘pol qo‘li juda og‘ir ekan — elkamni bosib tushdi, lekin bo‘sh kelmadim, tikka turaverdim, — dedi Ahmad — A. Muxtor, Davr mening taqsirimda",
           "O‘rnidan sakrab turib, qoziqqa osig‘liq g‘udur sochiqni oldi — A. Xoliqov, Chipqon",
@@ -2599,7 +2600,8 @@
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "arabcha — i_n —«g‘adir» s. ning ko‘pl."
   },
   {
     "word": "g'udurlamoq",

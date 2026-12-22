@@ -436,7 +436,7 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "a. — fojiali, halokatli] kt. ayn. foji('). Faje ahvol. Faje voqea.",
+        "definition": "kitobiy ayn. foji('). Faje ahvol. Faje voqea.",
         "examples": [
           {
             "text": "Yaqin tarixning o‘ziyoq uning [Navoiyning] ko‘ziga faje manzaralarni behisob qatorlashtiradi. Oybek, Navoiy",
@@ -445,7 +445,8 @@
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "arabcha — fojiali, halokatli"
   },
   {
     "url": "https://izoh.uz/word/faks",

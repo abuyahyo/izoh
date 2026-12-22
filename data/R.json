@@ -6494,13 +6494,14 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "a. il J j — Ollohning rasuli] ayn. rasul 1. Bir kun so‘radilar Rasulullohdan: - Taqdir hukmi ekan — bo‘lgani bo‘ldi, Zarra foyda yo‘qdir garchi oh-vohdan, Ayting, men netayin, padarim o‘ldi?",
+        "definition": "aynan rasul 1. Bir kun so‘radilar Rasulullohdan: - Taqdir hukmi ekan — bo‘lgani bo‘ldi, Zarra foyda yo‘qdir garchi oh-vohdan, Ayting, men netayin, padarim o‘ldi?",
         "examples": [
           "— A. Oripov, Haj daftari"
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "arabcha — Ollohning rasuli"
   },
   {
     "url": "https://izoh.uz/word/rasvo",
@@ -13947,11 +13948,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "fr. revolutionnaire < lot. revolutio — to‘ntarish] q. inqilobchi.",
+        "definition": "q. inqilobchi.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "fransuzcha revolutionnaire < lotincha revolutio — to‘ntarish"
   },
   {
     "word": "revolyusiya",
@@ -21842,7 +21844,7 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "a. oL> j-uj — rasm-odatlar; belgilar] esk. kt. Rusum; rusumlar. Rusumoti jang.",
+        "definition": "eskirgan kt. Rusum; rusumlar. Rusumoti jang.",
         "examples": [
           {
             "text": "Keng, baland, serhasham ipak chodirda [Husayn Boyqaro] beklari bilan «Rusumoti jang» haqida so‘zlashdi. Oybek, Navoiy",
@@ -21851,7 +21853,8 @@
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "arabcha — uj — rasm-odatlar; belgilar"
   },
   {
     "word": "ruta",

@@ -5578,13 +5578,14 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "a. jA „l — arab yozuvi turlari — ~ (nasx) va jJl*:; —(ta’liq) nomlaridan] 14-asrda shakllangan va 15asrda O‘rta Osiyo hududiga ham tarqalgan arab mumtoz xat turlaridan biri (nasx va ta’liq xatlari asosida yaratilgan).",
+        "definition": "14-asrda shakllangan va 15asrda O‘rta Osiyo hududiga ham tarqalgan arab mumtoz xat turlaridan biri (nasx va ta’liq xatlari asosida yaratilgan).",
         "examples": [
           "Hofiz Ko‘ykiy bu nodir asarning nafis nasta’liq xat bilan ko‘chirilgan nusxasini ko‘rib, shohlik tekkan gadodek quvonib ketdi — X. Sultonov, Bir oqshom ertagi"
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "arabcha — arab yozuvi turlari — ~ (nasx) va jJl*:; —(ta’liq) nomlaridan"
   },
   {
     "word": "nasx",
@@ -10893,14 +10894,15 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "f. — yarim, yarimta] Yarim, sal, to‘la emas.",
+        "definition": "Yarim, sal, to‘la emas.",
         "examples": [
           "U, nim qorong‘i uy o‘rtasida chalqancha yotgani holda, bir nimalar deb shivirlar… edi — P. Tursun, O‘qituvchi",
           "Uning gapi og‘zida qoldi, ko‘zlari xiyol kengayib, shsh ochiqlabi titradi — P. Qodirov, Uch ildiz"
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "forscha — yarim, yarimta"
   },
   {
     "url": "https://izoh.uz/word/nima",
@@ -21303,13 +21305,14 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "a. ^ — yulduzlar; yulduzlar jadvali, goroskop]: ilmi nujum esk. kt. ayn. astrologiya.",
+        "definition": ": ilmi nujum esk. kt. ayn. astrologiya.",
         "examples": [
           "Madrasalarda Ulug‘bek zamonida o‘qitilgan ilmi nujum va riyoziyot fanlari chiqarib tashlangan, mullavachchalar faqat diniy masalalarnigina o‘rganar edi — M. Osim, Elchilar"
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "arabcha — yulduzlar; yulduzlar jadvali, goroskop"
   },
   {
     "url": "https://izoh.uz/word/nukleotid",

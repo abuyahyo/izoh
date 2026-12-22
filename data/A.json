@@ -1756,7 +1756,7 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "f. 0 La^ j j_il — qoshi kamon] esk. poet. Qayrilma qosh, qoshlari kamon singari qayrilgan. Abro‘kamon qiz.",
+        "definition": "eskirgan poet. Qayrilma qosh, qoshlari kamon singari qayrilgan. Abro‘kamon qiz.",
         "examples": [
           {
             "text": "Kulbachcha va cho‘rilar orasida abro‘kamon, mo‘rchamiyon, pistadahan… sarviravonlari juda ko‘p. S. Ayniy, Qullar",
@@ -1765,7 +1765,8 @@
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "forscha — qoshi kamon"
   },
   {
     "url": "https://izoh.uz/word/absenteist",
@@ -8750,11 +8751,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "yun. agnostos — bilib bo‘lmas] Borliqni, narsa-hodisalar va ularning mohiyatini bilish mumkinligini qisman yoki butunlay inkor etuvchi nazariya.",
+        "definition": "Borliqni, narsa-hodisalar va ularning mohiyatini bilish mumkinligini qisman yoki butunlay inkor etuvchi nazariya.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "yunoncha agnostos — bilib bo‘lmas"
   },
   {
     "url": "https://izoh.uz/word/agnostitsizm",

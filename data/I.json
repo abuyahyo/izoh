@@ -3764,13 +3764,14 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "a. cc,UI — kamsitish, xo‘rlash, tahqirlash] esk. kt. Beparvolik, pisand qilmaslik, behurmat qilish, tahqirlash.",
+        "definition": "eskirgan kt. Beparvolik, pisand qilmaslik, behurmat qilish, tahqirlash.",
         "examples": [
           "Dadaboy… xudoning uyiga ihonat keltirib yotgan fosiq. «Mushtum». Kishi ikki holda: biri — vatanida avqoti (tirikchiligi, turmushi) kechmasa va yana biri — izo va ihonat jon-jonidan o‘tib ketsa, safar ixtiyor qilur — Q. Mirzo, Olam go‘zal"
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "arabcha — kamsitish, xo‘rlash, tahqirlash"
   },
   {
     "url": "https://izoh.uz/word/ihota",
@@ -9482,13 +9483,14 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "a. yjkVI - e xudoyim] und.",
+        "definition": "und.",
         "examples": [
           "s. Iloyo, xudoyo. O‘g‘lim bo‘lsa shundog‘ bo‘lar edida, mendan keyin ham davlatim shuniki, ilohi, omon bo‘lsin! — A. Qodiriy, O‘tgan kunlar Ilohi, bizni birodar etgin. Gazetadan."
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "arabcha — e xudoyim"
   },
   {
     "word": "ilohim",
@@ -25777,7 +25779,7 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "a. >LJ — musulmonchilik] Islom dini va islom olami; musulmon(chi)lik.",
+        "definition": "Islom dini va islom olami; musulmon(chi)lik.",
         "examples": [
           "Ajab emaski, ularning nasabi islomiyatdan ilgarigi Buxoro otashparastlariga borib etsa — S. Ayniy, Esdaliklar"
         ]

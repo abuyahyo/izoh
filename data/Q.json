@@ -4644,13 +4644,14 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "a. + f. j — qalami yuruvchi; ta’sir doirasi, hokimiyat chegarasi] esk. kt. Biror hukmdorning hukmi yuradigan hududi va uning qo‘l ostida bo‘lgan erlar.",
+        "definition": "eskirgan kt. Biror hukmdorning hukmi yuradigan hududi va uning qo‘l ostida bo‘lgan erlar.",
         "examples": [
           "Qalamravidagi barcha shaharlar va qishloqlarga sarkorlar tarqatdi — A. Qodiriy, Mehrobdan chayon"
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "arabcha — qalami yuruvchi; ta’sir doirasi, hokimiyat chegarasi"
   },
   {
     "url": "https://izoh.uz/word/qalamtarosh",
@@ -5258,13 +5259,14 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "a. , 1 1 — yurakka aloqador; samimiy] kam qo‘ll. Qalbdan bo‘lgan, qalbga oid.",
+        "definition": "kam qo‘ll. Qalbdan bo‘lgan, qalbga oid.",
         "examples": [
           "Bunda uning qalbiy nigohi tobora chuqurlashib boradi, ongli kamolotning yangi qopqalarini ochadi — I. G‘afurov, Sharq Prometeyi"
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "arabcha — yurakka aloqador; samimiy"
   },
   {
     "url": "https://izoh.uz/word/qalbli",
@@ -18696,11 +18698,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "a. U_ki — aslo, qat’iyan] esk. ayn. qat’iyan. Hukumat ishchisi bo‘la turib, hukumatning obro‘sini bir pul qilmoqlari qat’an joiz emas. «Mushtum».",
+        "definition": "eskirgan ayn. qat’iyan. Hukumat ishchisi bo‘la turib, hukumatning obro‘sini bir pul qilmoqlari qat’an joiz emas. «Mushtum».",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "arabcha — aslo, qat’iyan"
   },
   {
     "word": "qat’ii",
