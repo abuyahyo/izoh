@@ -5228,11 +5228,19 @@
   },
   {
     "word": "yangi ii",
-    "part_of_speech": "",
+    "part_of_speech": "ravish",
     "meanings": [
       {
-        "definition": "(urg‘u oldingi bo‘g‘inda) rvsh. Yaqindagina, hozirgina U yangi shu erda edi. Tandirdan yangi uzilgan nonlar.",
+        "definition": "(urg‘u oldingi bo‘g‘inda) Yaqindagina, hozirgina.",
         "examples": [
+          {
+            "text": "U yangi shu yerda edi.",
+            "source": ""
+          },
+          {
+            "text": "Tandirdan yangi uzilgan nonlar.",
+            "source": ""
+          },
           {
             "text": "Yangi bo‘shangan sovliq qo‘zisini yalaydi. S. Ahmad, Yulduz",
             "source": ""
