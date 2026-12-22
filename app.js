@@ -87,6 +87,11 @@ const LAT_CYR_SINGLE = Object.fromEntries(
 
 function latToCyr(s) {
   if (!s) return '';
+  const romans = [];
+  s = s.replace(/\b(XXI|XX|XIX|XVIII|XVII|XVI|XV|XIV|XIII|XII|XI|IX|VIII|VII|VI|IV|III|II)\b/g, m => {
+    romans.push(m);
+    return `\x00R${romans.length - 1}\x00`;
+  });
   // Apostrophe variants: normalize to simple '
   s = s.replace(/[ʻʼ‘’]/g, "'");
   // Match multi-char sequences first (case-insensitive for some)
@@ -113,6 +118,9 @@ function latToCyr(s) {
     }
     out += mapped;
     i++;
+  }
+  if (romans.length) {
+    out = out.replace(/\x00[РR](\d+)\x00/g, (_, idx) => romans[Number(idx)]);
   }
   return out;
 }
