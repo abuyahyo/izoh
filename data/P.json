@@ -111,7 +111,7 @@
   {
     "url": "https://izoh.uz/word/pachaq-pachaq",
     "word": "pachaq-pachaq",
-    "part_of_speech": "",
+    "part_of_speech": "sifat",
     "meanings": [
       {
         "definition": "Butunlay mayda-mayda, pora-pora boʻlgan, pachagʻi, abjagʻi chiqqan.",
@@ -24251,22 +24251,6 @@
     ],
     "idioms": [],
     "etymology": "yunoncha plasma — yasalgan narsa; tuzilma"
-  },
-  {
-    "word": "plchlq-pachlq",
-    "part_of_speech": "",
-    "meanings": [
-      {
-        "definition": "Butunlay mayda-mayda, pora-pora bo‘lgan, pachag‘i, abjag‘i chiqqan. Tarelka toshga urilib pachaq-pachaq bo‘ldi.",
-        "examples": [
-          {
-            "text": "Shashvar to‘qmoq bilan boshiga urdim, boshi pachaq-pachaq bo‘lib ketdi. «Ertaklar»",
-            "source": ""
-          }
-        ]
-      }
-    ],
-    "idioms": []
   },
   {
     "url": "https://izoh.uz/word/plebey",
