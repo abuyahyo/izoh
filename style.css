@@ -962,3 +962,11 @@ details.etym-long[open] .etym-body {
 [data-theme="dark"] .etymology {
   background: color-mix(in srgb, var(--bg) 65%, transparent);
 }
+
+/* === Header Logo Size === */
+.logo svg,
+.logo-mark {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+}
