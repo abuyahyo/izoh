@@ -1198,11 +1198,16 @@
   },
   {
     "word": "gallamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "folklor Aldamoq, laqillatmoq. Boy qizjonning otasini aldanglar, Puli ko‘p, deb enasini gallanglar. «Hasan batrak».",
-        "examples": []
+        "definition": "folklor Aldamoq, laqillatmoq.",
+        "examples": [
+          {
+            "text": "Boy qizjonning otasini aldanglar, Puli ko‘p, deb enasini gallanglar.",
+            "source": "«Hasan batrak»"
+          }
+        ]
       }
     ],
     "idioms": []
