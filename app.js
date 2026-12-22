@@ -95,7 +95,11 @@ function latToCyr(s) {
     let matched = false;
     for (const key of LAT_CYR_KEYS) {
       if (s.slice(i, i + key.length) === key) {
-        out += LAT_CYR_MAP[key];
+        let ch = LAT_CYR_MAP[key];
+        if ((key === 'e' || key === 'E') && (i === 0 || /[\s(\[«"“„—–.,;:!?\-]/.test(s[i - 1]))) {
+          ch = key === 'E' ? 'Э' : 'э';
+        }
+        out += ch;
         i += key.length;
         matched = true;
         break;
