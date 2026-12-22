@@ -191,13 +191,41 @@ function esc(s) {
 
 // Split italic-marker prefixes ("aynan ", "ay. ", "kam ishl. " etc.) from definition
 const DEF_MARKERS = ['aynan ', 'ay. ', 'kam ishl. ', 'q. ', 'qar. '];
+const EXTRA_MARKERS = [
+  'so‘zlashuv tilida ', 'bolalar nutqida ', 'qishloq xo‘jaligi ',
+  'adabiyotshunoslik ', 'huquqshunoslik ', 'farmatsevtika ',
+  'tilshunoslik ', 'astronomiya ', 'arxitektura ', 'etnografiya ',
+  'dengizchilik ', 'taqlid so‘z ', 'iqtisodiyot ', 'psixologiya ',
+  'pedagogika ', 'matematika ', 'geometriya ', 'geografiya ',
+  'geologiya ', 'anatomiya ', 'biologiya ', 'agronomiya ',
+  'mifologiya ', 'grammatika ', 'bog‘lovchi ', 'ko‘makchi ',
+  'aviatsiya ', 'botanika ', 'zoologiya ', 'tibbiyot ',
+  'eskirgan ', 'kitobiy ', 'qurilish ', 'tarixiy ',
+  'siyosiy ', 'texnika ', 'falsafa ', 'folklor ',
+  'ko‘chma ', "ko'chma ", 'koʻchma ', 'fizika ',
+  'musiqa ', 'san’at ', 'harbiy ', 'maxsus ',
+  'ravish ', 'olmosh ', 'yuklama ', 'kimyo ',
+  'diniy ', 'sheva ', 'aynan ', 'sifat ',
+  'fe’l ', 'undov ', 'ot ',
+];
+const ALL_MARKERS = [...new Set([...DEF_MARKERS, ...EXTRA_MARKERS])].sort((a, b) => b.length - a.length);
+
 function splitDefMarker(def) {
-  for (const m of DEF_MARKERS) {
-    if (def.startsWith(m)) {
-      return { marker: m.trim(), rest: def.slice(m.length) };
+  let rest = def;
+  const found = [];
+  for (let i = 0; i < 3; i++) {
+    let hit = false;
+    for (const m of ALL_MARKERS) {
+      if (rest.startsWith(m)) {
+        found.push(m.trim());
+        rest = rest.slice(m.length);
+        hit = true;
+        break;
+      }
     }
+    if (!hit) break;
   }
-  return { marker: '', rest: def };
+  return { marker: found.join(' '), rest };
 }
 
 // === Renderers ===

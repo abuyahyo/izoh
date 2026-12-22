@@ -970,3 +970,12 @@ details.etym-long[open] .etym-body {
   height: 48px;
   flex-shrink: 0;
 }
+
+/* === Styled Meaning Markers === */
+.meaning-def .marker,
+[data-theme="dark"] .meaning-def .marker {
+  color: var(--accent);
+  font-style: italic;
+  font-weight: 500;
+  margin-right: 0.32em;
+}
