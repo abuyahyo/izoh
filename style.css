@@ -1277,3 +1277,5 @@ a.tag-word:hover,
 .tag-pager a:hover {
   color: var(--ink) !important;
 }
+
+a.tags-back { color: var(--accent) !important; text-decoration: none !important; }
