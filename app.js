@@ -378,9 +378,43 @@ function renderWord(rec) {
   const formatEtymHtml = (raw) => {
     const expanded = expandEtym(raw || '');
     if (!expanded) return '';
-    let html = esc(toScript(expanded));
+    const EURO_RE = /^(lotincha|yunoncha|fransuzcha|inglizcha|nemischa|italyancha|gollandcha|polyakcha|ispancha|portugalcha)\b/i;
+    const OTHER_RE = /^(arabcha|forscha|fors-tojikcha|ruscha|turkcha|tojikcha|sanskritcha|mongolcha|xitoycha|yaponcha)\b/i;
+    const parts = expanded.split(/(\s*[+<—–;]\s*)/);
+    let inEuro = false;
+    let afterDash = false;
+    let converted = '';
+    for (let i = 0; i < parts.length; i++) {
+      const seg = parts[i];
+      if (i % 2 === 1) {
+        if (seg.includes('—') || seg.includes('–')) afterDash = true;
+        else if (seg.includes('+') || seg.includes('<')) afterDash = false;
+        converted += seg;
+        continue;
+      }
+      const tr = seg.trim();
+      if (EURO_RE.test(tr)) {
+        inEuro = true;
+        afterDash = false;
+        const m = seg.match(/^(\s*)([A-Za-z-]+)(.*)$/);
+        if (m) {
+          converted += m[1] + toScript(m[2]) + m[3];
+        } else {
+          converted += seg;
+        }
+      } else if (OTHER_RE.test(tr)) {
+        inEuro = false;
+        afterDash = false;
+        converted += toScript(seg);
+      } else if (inEuro && !afterDash) {
+        converted += seg;
+      } else {
+        converted += toScript(seg);
+      }
+    }
+    let html = esc(converted);
     html = html.replace(/[\u0600-\u06FF]+(?:\s+[\u0600-\u06FF]+)*/g, '<bdi dir="rtl" lang="ar" class="etym-ar">$&</bdi>');
-    html = html.replace(/(?<![\p{L}])(fors-tojikcha|форс-тожикча|arabcha|арабча|forscha|форсча|lotincha|лотинча|yunoncha|юнонча|ruscha|русча|turkcha|туркча|inglizcha|инглизча|nemischa|немисча|fransuzcha|франсузча|italyancha|италянча|ispancha|испанча|tojikcha|тожикча|sanskritcha|санскритча|mongolcha|монголча|xitoycha|хитойча|yaponcha|японча)(?![\p{L}])/giu, '<span class="etym-lang">$1</span>');
+    html = html.replace(/(?<![\p{L}])(fors-tojikcha|форс-тожикча|arabcha|арабча|forscha|форсча|lotincha|лотинча|yunoncha|юнонча|ruscha|русча|turkcha|туркча|inglizcha|инглизча|nemischa|немисча|fransuzcha|франсузча|italyancha|италянча|gollandcha|голландча|polyakcha|полякча|ispancha|испанча|portugalcha|португалча|tojikcha|тожикча|sanskritcha|санскритча|mongolcha|монголча|xitoycha|хитойча|yaponcha|японча)(?![\p{L}])/giu, '<span class="etym-lang">$1</span>');
     return html;
   };
   const etymRaw = rec.etymology ? expandEtym(rec.etymology) : '';
