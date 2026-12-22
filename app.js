@@ -319,10 +319,10 @@ function toScript(s) {
 }
 
 function fmtHeadwordHtml(word) {
-  const txt = toScript(word || '');
-  const m = txt.match(/^(.*?)\s+(i|ii|iii|iv|v|I|II|III|IV|V)$/);
-  if (!m) return esc(txt);
-  return `${esc(m[1])}<sup class="homonym">${m[2].toUpperCase()}</sup>`;
+  const raw = String(word || '');
+  const m = raw.match(/^(.*?)\s+(i|ii|iii|iv|v|I|II|III|IV|V)$/);
+  if (!m) return esc(toScript(raw));
+  return `${esc(toScript(m[1]))}<sup class="homonym">${m[2].toUpperCase()}</sup>`;
 }
 
 function renderWord(rec) {
