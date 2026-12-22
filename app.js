@@ -257,7 +257,8 @@ function formatDefBody(marker, rest) {
   // "<Word> [I/II] fe’lining orttirma/majhul/o‘zlik/birgalik nisbati"
   const nisbatM = rest.match(/^(\s*)([^\s.,;:()0-9]+(?:\s+[ivxIVX]+)?)(\s+fe[‘’ʻ']lining\s+(?:orttirma|majhul|o[‘’ʻ']zlik|birgalik)\s+nisbati)/i);
   if (nisbatM) {
-    const exact = lookupExactWord(nisbatM[2].trim());
+    const rawTarget = nisbatM[2].trim();
+    const exact = lookupExactWord(rawTarget) || (/moq$/i.test(rawTarget) ? lookupExactWord(rawTarget.replace(/moq$/i, '')) : null);
     if (exact) {
       return esc(toScript(nisbatM[1]))
         + `<a class="xref-link" href="#/word/${encodeURIComponent(exact)}">${esc(toScript(nisbatM[2]))}</a>`
