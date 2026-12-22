@@ -62,6 +62,7 @@ function getScript() { return SCRIPT; }
 
 // === Latin -> Cyrillic (reverse map) ===
 const LAT_CYR_MAP = {
+  'ye': 'е', 'Ye': 'Е', 'YE': 'Е',
   'shch':'щ', 'Shch':'Щ', 'yo':'ё', 'Yo':'Ё',
   'yu':'ю', 'Yu':'Ю', 'ya':'я', 'Ya':'Я',
   'ch':'ч', 'Ch':'Ч', 'sh':'ш', 'Sh':'Ш',
