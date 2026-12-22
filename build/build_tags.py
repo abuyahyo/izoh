@@ -1,0 +1,97 @@
+import json, pathlib, re
+
+GROUPS = {
+    "grammatik": [
+        "ot", "fe’l", "sifat", "ravish", "son", "olmosh", "atoqli ot",
+        "ko‘makchi", "bog‘lovchi", "undov", "modal so‘z", "yuklama",
+        "qisqartma so‘z", "taqlid so‘z", "tasviriy so‘z", "kirish so‘z",
+        "grammatika",
+    ],
+    "uslubiy": [
+        "sheva", "eskirgan", "kitobiy", "so‘zlashuv tilida",
+        "bolalar nutqida", "kam qo‘llanadi", "ko‘chma", "folklor",
+        "poetik", "maxsus", "aynan",
+    ],
+    "soha": [
+        "botanika", "tibbiyot", "huquqshunoslik", "tarixiy", "etnografiya",
+        "diniy", "texnika", "kimyo", "fizika", "matematika", "iqtisodiyot",
+        "musiqa", "adabiyotshunoslik", "biologiya", "zoologiya", "anatomiya",
+        "fiziologiya", "farmatsevtika", "geografiya", "geologiya",
+        "geometriya", "astronomiya", "psixologiya", "pedagogika", "falsafa",
+        "tilshunoslik", "mifologiya", "arxitektura", "qurilish", "harbiy",
+        "san’at", "siyosiy", "dengizchilik", "aviatsiya", "agronomiya",
+        "qishloq xo‘jaligi",
+    ],
+}
+
+ALIASES = {
+    "so‘zlashuv tili": "so‘zlashuv tilida",
+    "kam qoʻllanadi": "kam qo‘llanadi",
+    "kam qo‘llaniladi": "kam qo‘llanadi",
+    "ko'chma": "ko‘chma",
+    "koʻchma": "ko‘chma",
+    "huquq": "huquqshunoslik",
+    "tibbiy": "tibbiyot",
+    "din": "diniy",
+    "iqtisod": "iqtisodiyot",
+    "adabiyot": "adabiyotshunoslik",
+}
+
+ALL_TAGS = [t for lst in GROUPS.values() for t in lst]
+SORTED_PREFIXES = sorted(set(ALL_TAGS) | set(ALIASES.keys()), key=len, reverse=True)
+
+def norm_tag(t):
+    t = (t or "").strip().lower()
+    return ALIASES.get(t, t)
+
+def extract_leading_tags(d):
+    out = []
+    cur = (d or "").strip()
+    for _ in range(3):
+        low = cur.lower()
+        found = None
+        for p in SORTED_PREFIXES:
+            if low.startswith(p + " "):
+                found = p
+                break
+        if not found:
+            break
+        out.append(norm_tag(found))
+        cur = cur[len(found):].lstrip()
+    return out
+
+tag_words = {t: set() for t in ALL_TAGS}
+
+for p in sorted(pathlib.Path("data").glob("*.json")):
+    if p.stem in ("index", "letters", "tags_index"):
+        continue
+    for r in json.loads(p.read_text(encoding="utf-8")):
+        w = r.get("word")
+        if not w:
+            continue
+        pos = norm_tag(r.get("part_of_speech"))
+        if pos in tag_words:
+            tag_words[pos].add(w)
+        for m in (r.get("meanings") or []):
+            for t in extract_leading_tags(m.get("definition")):
+                if t in tag_words:
+                    tag_words[t].add(w)
+
+out = {
+    "groups": {
+        g: [t for t in lst if tag_words[t]]
+        for g, lst in GROUPS.items()
+    },
+    "tags": {
+        t: sorted(ws, key=lambda s: s.lower())
+        for t, ws in tag_words.items()
+        if ws
+    },
+}
+
+out_p = pathlib.Path("data/tags_index.json")
+out_p.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+kb = out_p.stat().st_size / 1024
+print(f"[+] data/tags_index.json yozildi ({kb:.1f} KB)")
+for g, lst in out["groups"].items():
+    print(f"  {g}: {len(lst)} ta teg, {sum(len(out['tags'][t]) for t in lst)} ta bog‘lanish")

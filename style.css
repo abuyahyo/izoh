@@ -979,3 +979,136 @@ details.etym-long[open] .etym-body {
   font-weight: 500;
   margin-right: 0.32em;
 }
+
+
+/* === Tags / Categories Browser === */
+.tags-page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.tags-head {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+.tags-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: var(--accent);
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 500;
+  width: fit-content;
+}
+.tags-title {
+  margin: 0;
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: var(--text);
+}
+.tags-sub {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.tags-group {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 14px;
+  padding: 1rem 1.1rem;
+}
+.tags-group-title {
+  margin: 0 0 0.85rem;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+  font-weight: 700;
+}
+.tags-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+.tag-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.48rem 0.78rem;
+  border-radius: 999px;
+  border: 1px solid var(--rule);
+  background: var(--bg);
+  color: var(--text);
+  text-decoration: none;
+  font-size: 0.92rem;
+  transition: border-color 0.15s, background 0.15s;
+}
+.tag-chip:hover {
+  border-color: var(--accent);
+}
+.tag-count {
+  font-size: 0.78rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.tag-filter {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.65rem 0.85rem;
+  border-radius: 10px;
+  border: 1px solid var(--rule);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.95rem;
+  outline: none;
+}
+.tag-filter:focus {
+  border-color: var(--accent);
+}
+.tag-words {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
+  gap: 0.5rem;
+}
+.tag-word {
+  display: block;
+  padding: 0.55rem 0.75rem;
+  border-radius: 10px;
+  border: 1px solid var(--rule);
+  background: var(--surface);
+  color: var(--text);
+  text-decoration: none;
+  font-size: 0.95rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.tag-word:hover {
+  border-color: var(--accent);
+}
+.tag-pager {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 0.25rem;
+}
+.tag-pager a,
+.tag-pager span.disabled {
+  padding: 0.5rem 0.9rem;
+  border-radius: 10px;
+  border: 1px solid var(--rule);
+  background: var(--surface);
+  color: var(--text);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+.tag-pager span.disabled {
+  opacity: 0.4;
+}
+.tag-pager .page-info {
+  font-size: 0.88rem;
+  color: var(--muted);
+}

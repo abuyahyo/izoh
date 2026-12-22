@@ -349,6 +349,81 @@ function renderWord(rec) {
   `;
 }
 
+
+// === Tags / Categories Browser ===
+let TAGS_INDEX = null;
+const TAG_PAGE_SIZE = 100;
+const TAG_GROUP_LABELS = {
+  grammatik: 'Grammatik',
+  uslubiy: 'Uslubiy / nutqiy',
+  soha: 'Soha belgilari',
+};
+
+function tagTx(s) {
+  return SCRIPT === 'kiril' ? latToCyr(s) : s;
+}
+
+async function loadTagsIndex() {
+  if (TAGS_INDEX) return TAGS_INDEX;
+  const res = await fetch('data/tags_index.json');
+  if (!res.ok) throw new Error("Bo'limlar indeksi yuklanmadi");
+  TAGS_INDEX = await res.json();
+  return TAGS_INDEX;
+}
+
+function renderTagsPage(data) {
+  const groups = ['grammatik', 'uslubiy', 'soha'];
+  const blocks = groups.map(g => {
+    const list = (data.groups && data.groups[g]) || [];
+    const chips = list.map(t => {
+      const cnt = (data.tags[t] || []).length;
+      const fmtCnt = cnt.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+      return `<a class="tag-chip" href="#/tag/${encodeURIComponent(t)}"><span>${esc(tagTx(t))}</span><span class="tag-count">${fmtCnt}</span></a>`;
+    }).join('');
+    return `<section class="tags-group"><h2 class="tags-group-title">${esc(tagTx(TAG_GROUP_LABELS[g]))}</h2><div class="tags-grid">${chips}</div></section>`;
+  }).join('');
+  return `<div class="tags-page">
+    <div class="tags-head">
+      <h1 class="tags-title">${esc(tagTx("Bo‘limlar"))}</h1>
+      <p class="tags-sub">${esc(tagTx("So‘zlarni grammatik, uslubiy yoki soha belgisi bo‘yicha ko‘ring."))}</p>
+    </div>
+    ${blocks}
+  </div>`;
+}
+
+function renderTagWordsHtml(tag, words, page, query) {
+  const norm = s => (s || '').toLowerCase().replace(/[‘’ʻ`ʼ']/g, '');
+  const qn = norm(query);
+  const filtered = qn ? words.filter(w => norm(w).includes(qn)) : words;
+  const totalPages = Math.max(1, Math.ceil(filtered.length / TAG_PAGE_SIZE));
+  const cur = Math.min(Math.max(1, page), totalPages);
+  const start = (cur - 1) * TAG_PAGE_SIZE;
+  const slice = filtered.slice(start, start + TAG_PAGE_SIZE);
+  const fmtCnt = filtered.length.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+  const listHtml = slice.length
+    ? slice.map(w => `<a class="tag-word" href="#/word/${encodeURIComponent(w)}">${esc(tagTx(w))}</a>`).join('')
+    : `<p class="tags-sub">${esc(tagTx("Hech narsa topilmadi."))}</p>`;
+  const baseHref = '#/tag/' + encodeURIComponent(tag);
+  const prevHtml = cur > 1
+    ? `<a href="${baseHref}?p=${cur - 1}">${esc(tagTx("← Oldingi"))}</a>`
+    : `<span class="disabled">${esc(tagTx("← Oldingi"))}</span>`;
+  const nextHtml = cur < totalPages
+    ? `<a href="${baseHref}?p=${cur + 1}">${esc(tagTx("Keyingi →"))}</a>`
+    : `<span class="disabled">${esc(tagTx("Keyingi →"))}</span>`;
+  const pagerHtml = totalPages > 1
+    ? `<div class="tag-pager">${prevHtml}<span class="page-info">${cur} / ${totalPages}</span>${nextHtml}</div>`
+    : '';
+  return { countText: `${fmtCnt} ${tagTx("ta so‘z")}`, listHtml, pagerHtml };
+}
+
+function setupTagsBtn() {
+  const btn = document.getElementById('tags-btn');
+  if (!btn) return;
+  btn.addEventListener('click', () => {
+    location.hash = '#/tags';
+  });
+}
+
 // === Router ===
 async function route() {
   const hash = location.hash || '#/';
@@ -359,6 +434,51 @@ async function route() {
     if (hash === '#/' || hash === '') {
       view.innerHTML = renderHome();
       document.title = "Izoh — O‘zbek tilining izohli lug‘ati";
+      window.scrollTo(0, 0);
+      return;
+    }
+
+    if (hash === '#/tags') {
+      const data = await loadTagsIndex();
+      view.innerHTML = renderTagsPage(data);
+      document.title = tagTx("Bo‘limlar") + " — Izoh";
+      window.scrollTo(0, 0);
+      return;
+    }
+
+    if (hash.startsWith('#/tag/')) {
+      const raw = hash.slice(6);
+      const [encTag, qs] = raw.split('?');
+      const tag = decodeURIComponent(encTag);
+      const params = new URLSearchParams(qs || '');
+      const page = parseInt(params.get('p') || '1', 10) || 1;
+      const data = await loadTagsIndex();
+      const words = (data.tags && data.tags[tag]) || null;
+      if (!words) {
+        view.innerHTML = renderTagsPage(data);
+        return;
+      }
+      const initial = renderTagWordsHtml(tag, words, page, '');
+      view.innerHTML = `<div class="tags-page">
+        <div class="tags-head">
+          <a class="tags-back" href="#/tags">${esc(tagTx("← Barcha bo‘limlar"))}</a>
+          <h1 class="tags-title">${esc(tagTx(tag))}</h1>
+          <p class="tags-sub" id="tag-count">${esc(initial.countText)}</p>
+        </div>
+        <input id="tag-filter" class="tag-filter" type="search" placeholder="${esc(tagTx("Shu bo‘limda qidirish…"))}" autocomplete="off">
+        <div class="tag-words" id="tag-words">${initial.listHtml}</div>
+        <div id="tag-pager">${initial.pagerHtml}</div>
+      </div>`;
+      document.title = `${tagTx(tag)} — Izoh`;
+      const input = document.getElementById('tag-filter');
+      if (input) {
+        input.addEventListener('input', () => {
+          const r = renderTagWordsHtml(tag, words, 1, input.value);
+          document.getElementById('tag-count').textContent = r.countText;
+          document.getElementById('tag-words').innerHTML = r.listHtml;
+          document.getElementById('tag-pager').innerHTML = r.pagerHtml;
+        });
+      }
       window.scrollTo(0, 0);
       return;
     }
@@ -651,6 +771,7 @@ async function init() {
   setupSettings();
   setupSearch();
   setupRandom();
+  setupTagsBtn();
   setupSW();
   await loadIndex();
   window.addEventListener('hashchange', route);
