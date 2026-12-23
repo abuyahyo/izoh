@@ -13123,6 +13123,22 @@
     "etymology": "forscha"
   },
   {
+    "word": "jo'gari",
+    "part_of_speech": "ot",
+    "meanings": [
+      {
+        "definition": "sheva Jo‘xori.",
+        "examples": [
+          {
+            "text": "Uyda yemakka bir qism jo‘gari qolmadi.",
+            "source": "S. Siyoyev, Yorug‘lik"
+          }
+        ]
+      }
+    ],
+    "idioms": []
+  },
+  {
     "word": "jo'gi",
     "part_of_speech": "",
     "meanings": [
@@ -18013,17 +18029,6 @@
         "examples": [
           "Beruniy… O‘rta Osiyo jug‘rofiyunlarining asarlarini o‘qishga kirishib ketdi — M. Osim, Jayhun ustida bulutlar Eski sharq jug‘rofiyunlari, sayyohlari Osiyo, Afrika va Evropadan iborat bo‘lgan qadim dunyoni sharqdan g‘arbga qarab taxminiy etti bab-barobar xayoliy chiziqlarga taqsim qiladilar. «O‘TA»."
         ]
-      }
-    ],
-    "idioms": []
-  },
-  {
-    "word": "jugari",
-    "part_of_speech": "sheva",
-    "meanings": [
-      {
-        "definition": "Jo‘xori. Uyda emakka bir qism jo‘gari qolmadi. S. Siyoev, Yorug‘lik.",
-        "examples": []
       }
     ],
     "idioms": []
