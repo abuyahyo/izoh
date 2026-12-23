@@ -19085,11 +19085,16 @@
   },
   {
     "word": "qavartirmoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "ko‘chma Mubolag‘a qilmoq; bo‘rttirmoq. Nuri erdan ko‘ngilsiz edi. Ayniqsa, keyingi kunlarda erining qusurini o‘z xayolida g‘oyat qavartirib yubordi. Oybek, Tanlangan asarlar.",
-        "examples": []
+        "definition": "ko‘chma Mubolag‘a qilmoq; bo‘rttirmoq.",
+        "examples": [
+          {
+            "text": "Nuri erdan ko‘ngilsiz edi. Ayniqsa, keyingi kunlarda erining qusurini o‘z xayolida g‘oyat qavartirib yubordi.",
+            "source": "Oybek, Tanlangan asarlar"
+          }
+        ]
       }
     ],
     "idioms": []
