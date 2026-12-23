@@ -12025,11 +12025,10 @@
   },
   {
     "word": "yeb-ichmoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
-        "number": "1",
-        "definition": "Yeyiladigan, ichiladigan narsalardan iste’mol qilmoq. . . . 2 Qattiq dakki (jazo) bermoq, yulib-talamoq…",
+        "definition": "Yeyiladigan, ichiladigan narsalardan iste’mol qilmoq.",
         "examples": [
           {
             "text": "Hamma yeb-ichish bilan ovora bo‘lib, hech kimdan ovoz chiqmay qolgan paytda…",
@@ -12044,6 +12043,10 @@
             "source": "S. Nurov"
           }
         ]
+      },
+      {
+        "definition": "Qattiq dakki (jazo) bermoq, yulib-talamoq.",
+        "examples": []
       }
     ]
   },
