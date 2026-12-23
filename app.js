@@ -244,7 +244,7 @@ function formatDefBody(marker, rest) {
   const escRest = esc(toScript(rest));
   const isQ = marker && /(?:^|[,\s])(q\.|aynan)$/i.test(marker.trim());
   if (isQ) {
-    const m = rest.match(/^(\s*)([^.,;:()]+(?:\s+[ivxIVX]+)?)/);
+    const m = rest.match(/^(\s*)([^\s.,;:()0-9]+(?:\s+[ivxIVX]+)?)/);
     if (m) {
       const exact = lookupExactWord(m[2].trim());
       if (exact) {
