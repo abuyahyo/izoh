@@ -43512,7 +43512,7 @@
   },
   {
     "word": "qontalab",
-    "part_of_speech": "",
+    "part_of_speech": "sifat",
     "meanings": [
       {
         "definition": "Qon to‘kishni qo‘msab qolgan, qonsiragan, qonga tashna.",
@@ -43521,8 +43521,13 @@
         ]
       },
       {
-        "definition": "Intiqom, o‘ch, qasos olish payida bo‘lgan, qonga qon talab qiluvchi. Qontalab raqib.",
-        "examples": []
+        "definition": "Intiqom, o‘ch, qasos olish payida bo‘lgan, qonga qon talab qiluvchi.",
+        "examples": [
+          {
+            "text": "Qontalab raqib.",
+            "source": ""
+          }
+        ]
       }
     ],
     "idioms": []
