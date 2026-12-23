@@ -45917,11 +45917,18 @@
         ]
       },
       {
-        "definition": "Biror a’zoni silkitmoq, qimirlatmoq. Qoshini qoqmoq. Qanot qoqmoq.",
+        "definition": "6. Biror a’zoni silkitmoq, qimirlatmoq.",
         "examples": [
           {
-            "text": "Shakar buvi belini ushlab, kiftini qoqqancha bobilladi. H. Nazir, Tomosha. Rais darrov o‘rnidan turdi, bir qo‘lini orqasiga qo‘yib, ikkinchi qo‘lini boshi uzra kamalak qilib, ikki-uch elka qoqdi-da, ig‘unday yo‘g‘on gavdali bo‘lishiga qaramasdan, bedanaday yo‘rg‘aladi. A. Qahhor, Qo‘shchinor chiroqlari",
-            "source": ""
+            "text": "Qoshini qoqmoq. Qanot qoqmoq."
+          },
+          {
+            "text": "Shakar buvi belini ushlab, kiftini qoqqancha bobilladi.",
+            "source": "H. Nazir, Tomosha"
+          },
+          {
+            "text": "Rais darrov o‘rnidan turdi, bir qo‘lini orqasiga qo‘yib, ikkinchi qo‘lini boshi uzra kamalak qilib, ikki-uch elka qoqdi-da, shunday yo‘g‘on gavdali bo‘lishiga qaramasdan, bedanaday yo‘rg‘aladi.",
+            "source": "A. Qahhor, Qo‘shchinor chiroqlari"
           }
         ]
       },
@@ -45948,7 +45955,7 @@
         ]
       },
       {
-        "definition": "kuloq solmoq.",
+        "definition": "quloq solmoq.",
         "examples": [
           "Yoshlaringga arz etarmishsan: «Qachon tugar yorimning jangi?» Yosh demishki: «G‘arbga quloq sol, Kelayotir zafar ohangi». T. To‘la; 2) qulog‘iga etkazmoq; aytmoq. Dono xalqimiz ham bu haqda hamisha qulog‘imizga qoqib turadi: «Go‘zallik yuzda emas, aqlda!» M. Ismoiliy, Insondahamma narsa go‘zal bo‘lishi kerak; 3) e’tiroz bildirmoq, qarshilik qilmoq. Hoji ona mening onam bo‘ladi! Kimki onamning so‘ziga quloq qoqsa, xafa qilsa, unday xotin menga — taloq. Hamza, Boy ila xizmatchi. Jonkeldi, o‘lib turgan ekan, quloq qoqmay, xo‘p dedi — A. Qodiriy, O‘tgan kunlar"
         ]
