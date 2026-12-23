@@ -15209,17 +15209,26 @@
   },
   {
     "word": "xor i",
-    "part_of_speech": "",
+    "part_of_speech": "sifat",
     "meanings": [
       {
-        "definition": "Bee’tibor; kamsitilgan, tahqir413 langan.",
+        "definition": "Bee’tibor; kamsitilgan, tahqirlangan.",
         "examples": [
           "Ochman! Yalang‘ochman! Xorman! Siz u deb so‘kasiz, bu deb so‘kasiz, bas-da shuncha xo‘rlanganim! — M. Ismoiliy, Farg‘ona t o."
         ]
       },
       {
-        "definition": "Nochor ahvolga tushgan; g‘oyat qashshoq. Xunar — zar, hunarsiz — xor. Maqol. Hunarli el xor bo‘lmas. Maqol.",
-        "examples": []
+        "definition": "Nochor ahvolga tushgan; g‘oyat qashshoq.",
+        "examples": [
+          {
+            "text": "Hunar — zar, hunarsiz — xor.",
+            "source": "Maqol"
+          },
+          {
+            "text": "Hunarli el xor bo‘lmas.",
+            "source": "Maqol"
+          }
+        ]
       },
       {
         "definition": "Beqadr, qimmati tushgan.",
@@ -17395,7 +17404,7 @@
       }
     ],
     "idioms": [],
-    "etymology": "forscha jljj\". — pastkash, jirkanch, razil; e’tibori yo‘q, haqir"
+    "etymology": "forscha — pastkash, jirkanch, razil; e’tibori yo‘q, haqir"
   },
   {
     "url": "https://izoh.uz/word/xo‘r-xo‘r",
