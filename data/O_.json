@@ -3273,19 +3273,19 @@
   },
   {
     "word": "oʻtirmoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "etymology": "O‘TIR- 'oyoqlarni bukib va tanani tik tutib biror joyda o‘rinlash-’. Ukam yonimga kelib o‘ t i r d i. Bu fe’l qadimgi turkiy tildagi ’oyoqlarni bukib biror joyga joylan-’ ma’nosini anglatgan ol- fe’lidan (ESTYa, I, 491) —dur orttirma qo‘shimchasi bilan hosil qilingan (PDP, 404; DS, 366: oIig-); o‘sha davrlardayoq d undoshi t undoshiga almashgan (PDP, 404; Devon, I, 228; DS, 366: oIig-). Bu so‘z dastlab ’o‘zingni biror joyni ishg‘ol qildir-’ ma’nosini bildirgan, keyinchalik ort-tirma ma’nosi so‘ngan. Eski o‘zbek tilida bu fe’l ol-tur- shaklida ko‘p ishlatilgan; hozirgi o‘zbek tilida bu so‘z tarkibidagi undoshi talaffuz qilinmay qo‘ygan, ikkinchi bo‘g‘indagi u unlisi esa i unlisiga almashgan: ol— + dur = oldur- > oltur- > otir—",
     "meanings": [
       {
         "number": "2",
-        "definition": "Asosan shunday (o‘tirgan) holda biror joy, makonda bo‘lmoq. m.",
+        "definition": "Asosan shunday (o‘tirgan) holda biror joy, makonda bo‘lmoq.",
         "examples": [
           {
-            "text": "Choyxonada uzoq o‘tir-moq.",
+            "text": "Choyxonada uzoq o‘tirmoq.",
             "source": ""
           },
           {
-            "text": "Saodatxon oldingi qatorda o‘tir-gan Lolaxonga qaradi.",
+            "text": "Saodatxon oldingi qatorda o‘tirgan Lolaxonga qaradi.",
             "source": "S. Zunnunova"
           },
           {
@@ -3335,7 +3335,7 @@
         "definition": "Jazo muddatini o‘tamoq. v Sho‘xligi boshiga yetib, bir-ikki yil o‘ti-rib ham chiqibdi. R. Rahmon, Me\\r ko‘zda.",
         "examples": [
           {
-            "text": "Turmadao‘tir-moq. Qalyuqda o‘tirmoq. Zindonda o‘tirmoq.",
+            "text": "Turmadao‘tirmoq. Qalyuqda o‘tirmoq. Zindonda o‘tirmoq.",
             "source": ""
           },
           {
