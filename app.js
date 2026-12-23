@@ -377,7 +377,7 @@ function renderWord(rec) {
           const idDef = (id.definition || '').trim();
           const { marker: idM, rest: idRest } = idDef ? splitDefMarker(idDef) : { marker: '', rest: '' };
           return `<div class="idiom">
-            <p class="idiom-def"><b>${esc(toScript(id.phrase || ''))}</b>${idDef ? ` — ${idM ? `<span class="marker">${esc(toScript((m => m === 'aynan' ? "Ma’nosi shu so‘z bilan bir xil: " : m === 'q.' ? "Qarang: " : idM)(idM.trim().toLowerCase())))}</span>` : ''}${formatDefBody(idM, idRest)}` : ''}</p>
+            <p class="idiom-def"><b>${esc(toScript(id.phrase || ''))}</b>${idDef ? ` — ${idM ? `<span class="marker">${esc(toScript((m => m === 'aynan' ? "Ma’nosi shu so‘z bilan bir xil: " : m === 'q.' ? "Qarang: " : idM.trimEnd() + ' ')(idM.trim().toLowerCase())))}</span>` : ''}${formatDefBody(idM, idRest)}` : ''}</p>
             ${fmtExamples(id.examples)}
           </div>`;
         }).join('')}
