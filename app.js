@@ -242,7 +242,7 @@ function lookupExactWord(raw) {
 
 function formatDefBody(marker, rest) {
   const escRest = esc(toScript(rest));
-  const isQ = marker && (marker.trim().toLowerCase() === 'q.' || marker.trim().toLowerCase() === 'aynan');
+  const isQ = marker && /(?:^|[,\s])(q\.|aynan)$/i.test(marker.trim());
   if (isQ) {
     const m = rest.match(/^(\s*)([^.,;:()]+(?:\s+[ivxIVX]+)?)/);
     if (m) {
