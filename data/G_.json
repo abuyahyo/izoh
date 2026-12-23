@@ -22,7 +22,7 @@
   },
   {
     "word": "g'adablamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "kam qo‘llanadi Jahl, po‘pisa bilan koyimoq, tanbeh bermoq.",
@@ -76,7 +76,7 @@
   },
   {
     "word": "g'ag'illamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "«G‘aq-g‘aq» degan tovush chiqarmoq.",
@@ -155,7 +155,7 @@
   },
   {
     "word": "g'ajilamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "kam qo‘llanadi aynan g‘ajimoq.",
@@ -310,7 +310,7 @@
   },
   {
     "word": "g'aldiramoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "aynan g‘uldiramoq.",
@@ -371,7 +371,7 @@
   },
   {
     "word": "g'amlamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "Ma’lum vaqt, fursat uchun yig‘ib tayyorlamoq, to‘plamoq, tayyorlab qo‘ymoq. Qishga o‘tin g‘amlamoq. Oziq-ovqat g‘amlamoq.",
@@ -437,7 +437,7 @@
   },
   {
     "word": "g'aqillamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "«G‘aq-g‘aq» etgan tovush chiqarmoq.",
@@ -467,7 +467,7 @@
   },
   {
     "word": "g'aramlamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "G‘aram holatga olmoq; g‘aram qilmoq. Pichanni g‘aramlamoq. G‘o‘zapoya g‘aramlamoq.",
@@ -527,7 +527,7 @@
   },
   {
     "word": "g'archillamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "«G‘arch-g‘arch» tovush chiqarmoq.",
@@ -577,7 +577,7 @@
   },
   {
     "word": "g'ariblanmoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "aynan g‘ariblashmoq.",
@@ -590,7 +590,7 @@
   },
   {
     "word": "g'ariblashmoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "Ayanchli, nochor ahvolga tushib qolmoq; kambag‘allashmoq.",
@@ -724,7 +724,7 @@
   },
   {
     "word": "g'artillamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "«G‘art», «g‘art-g‘art» etgan tovush chiqarmoq.",
@@ -780,7 +780,7 @@
   },
   {
     "word": "g'ashlamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "G‘ashlikka solmoq, g‘ash qilmoq.",
@@ -793,7 +793,7 @@
   },
   {
     "word": "g'ashlanmoq i",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "G‘ashlik, injiqlik qilmoq.",
@@ -860,7 +860,7 @@
   },
   {
     "word": "g'atillamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "«G‘at-g‘at» etgan tovush chiqarmoq, «g‘at-g‘at» qilmoq.",
@@ -871,7 +871,7 @@
   },
   {
     "word": "g'ayirlanmoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "Birovni ko‘ra olmaslik, hasad qilmoq; rashk qilmoq.",
@@ -896,7 +896,7 @@
   },
   {
     "word": "g'ayratlanmoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "G‘ayratga kirmoq, g‘ayrati qo‘zg‘amoq.",
@@ -1134,7 +1134,7 @@
   },
   {
     "word": "g'ichillamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "aynan g‘ijirlamoq.",
@@ -1147,7 +1147,7 @@
   },
   {
     "word": "g'ichirlamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "aynan g‘irchillamoq.",
@@ -1292,7 +1292,7 @@
   },
   {
     "word": "g'ijillashmoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "Adi-badi aytishmoq; janjallashmoq.",
@@ -1337,7 +1337,7 @@
   },
   {
     "word": "g'ijimlamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "Kaftlari orasida mahkam, ezgan holda tutmoq, siqib ushlamoq.",
@@ -1356,7 +1356,7 @@
   },
   {
     "word": "g'ijirlamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "so‘zlashuv tilida Shamollash yoki biror kasallik tufayli xirillashga yaqin ovoz chiqarmoq.",
@@ -1369,7 +1369,7 @@
   },
   {
     "word": "g'ijirlashmoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "q. g‘ijillashmoq.",
@@ -1474,7 +1474,7 @@
   },
   {
     "word": "g'ildirlamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "ko‘chma Aylanmoq, aylanib yurmoq; parvona bo‘lmoq.",
@@ -1487,7 +1487,7 @@
   },
   {
     "word": "g'iloflamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "Narsaga, buyumga g‘ilof qoplamoq, g‘ilofga solmoq. Ko‘rpani g‘iloflamoq.",
@@ -1536,7 +1536,7 @@
   },
   {
     "word": "g'imillamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "so‘zlashuv tilida G‘imirlamoq.",
@@ -1565,7 +1565,7 @@
   },
   {
     "word": "g'imirchilamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "Ichi g‘imirchilamoq — Biror ish-harakat qilish payiga tushmoq, g‘ayrati ko‘zimoq.",
@@ -1578,7 +1578,7 @@
   },
   {
     "word": "g'imirlamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "Engil-elpi, mayda ish-yumushlar bilan mashg‘ul bo‘lmoq, kuymanmoq.",
@@ -1591,7 +1591,7 @@
   },
   {
     "word": "g'imirsilamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "aynan g‘imirsimoq.",
@@ -1629,7 +1629,7 @@
   },
   {
     "word": "g'ing'illamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "ko‘chma So‘zlarni tushunarsiz tarzda, past ovoz bilan aytmoq; shu tarzda gapirmoq, xirgoyi qilmoq.",
@@ -1657,7 +1657,7 @@
   },
   {
     "word": "g'ing'irlamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "aynan g‘ing‘illamoq.",
@@ -1670,7 +1670,7 @@
   },
   {
     "word": "g'ingillamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "aynan g‘ing‘illamoq.",
@@ -1681,7 +1681,7 @@
   },
   {
     "word": "g'ingshimoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "Ma’nosiz yoki ma’nosini ilg‘ab bo‘lmaydigan tovushlar chiqarmoq.",
@@ -1729,7 +1729,7 @@
   },
   {
     "word": "g'iqillamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "«G‘iq-g‘iq» etgan tovush chiqarmoq.",
@@ -1833,7 +1833,7 @@
   },
   {
     "word": "g'iringlamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "Biror narsadan jonga tegar darjada noliyvermoq, hasrat qilaverib yoki keraksiz gaplarni gapiraverib to‘ydirmoq; g‘ing‘illamoq, g‘ingshimoq.",
@@ -1844,7 +1844,7 @@
   },
   {
     "word": "g'irmaymoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "Ko‘zni qisib, qiyshiq qaramoq; shig‘raymoq.",
@@ -1895,7 +1895,7 @@
   },
   {
     "word": "g'irvaymoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "aynan g‘irmaymoq.",
@@ -1917,7 +1917,7 @@
   },
   {
     "word": "g'itillamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "«G‘it» etgan ovoz chiqarmoq, g‘iytillamoq.",
@@ -1983,7 +1983,7 @@
   },
   {
     "word": "g'iyqillamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "«G‘iyq» etgan ovoz chiqarmoq; «g‘iyt» etmoq, g‘iytillamoq.",
@@ -2013,7 +2013,7 @@
   },
   {
     "word": "g'iytillamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "«G‘iyt-g‘iyt» tovush chiqarmoq, «g‘iyt-g‘iyt» qilmoq, «g‘iyt» etmoq.",
@@ -2029,7 +2029,7 @@
   },
   {
     "word": "g'izillamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "Chaqqon va tez harakat bilan yurmoq, yugurmoq.",
@@ -2072,7 +2072,7 @@
   },
   {
     "word": "g'o'daymoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "ko‘chma Gaplashmay, ish yoki suhbatga aralashmay turmoq; serraymoq.",
@@ -2100,7 +2100,7 @@
   },
   {
     "word": "g'o'dranmoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "aynan g‘udranmoq.",
@@ -2150,7 +2150,7 @@
   },
   {
     "word": "g'o'ldirlamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "aynan g‘udullamoq.",
@@ -2161,7 +2161,7 @@
   },
   {
     "word": "g'o'ng'illamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "ko‘chma Tushunib bo‘lmaydigan tarzda so‘zlamoq, po‘ng‘illamoq, do‘ng‘illamoq.",
@@ -2174,7 +2174,7 @@
   },
   {
     "word": "g'o'ng'irlamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "aynan g‘o‘ng‘illamoq.",
@@ -2232,7 +2232,7 @@
   },
   {
     "word": "g'o'tillamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "«G‘o‘t-g‘o‘t» tovush chiqarmoq.",
@@ -2338,7 +2338,7 @@
   },
   {
     "word": "g'ovurlashmoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "G‘ovur ko‘tarmoq, shovqinlashmoq.",
@@ -2456,7 +2456,7 @@
   },
   {
     "word": "g'ozlanmoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "Gavdani tik tutmoq, rostlamoq, qadni ko‘tarmoq.",
@@ -2541,7 +2541,7 @@
   },
   {
     "word": "g'udranmoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "Gap-so‘zidan tutilib, tayinsiz gap qilmoq; dovdirab, telba-teskari gapirmoq.",
@@ -2565,7 +2565,7 @@
   },
   {
     "word": "g'udullamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "aynan g‘udranmoq.",
@@ -2605,7 +2605,7 @@
   },
   {
     "word": "g'udurlamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "aynan g‘udullamoq.",
@@ -2646,7 +2646,7 @@
   },
   {
     "word": "g'ujlamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "Bir joyga to‘plamoq, g‘uj qilmoq. Qo‘ylarni bir burchakka g‘ujlamoq.",
@@ -2668,7 +2668,7 @@
   },
   {
     "word": "g'ujumlamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "Uzum boshidan bittabitta (donalab) yoki shingillab uzmoq. Uzumni g‘ujumlamoq.",
@@ -2779,7 +2779,7 @@
   },
   {
     "word": "g'ulaimoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "aynan olaymoq.",
@@ -2792,7 +2792,7 @@
   },
   {
     "word": "g'uldiramoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "aynan g‘ulduramoq.",
@@ -2805,7 +2805,7 @@
   },
   {
     "word": "g'ulduramoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "Eshitilar-eshitilmas qilib noaniq gapirmoq, o‘zicha allanimalar demoq; g‘udullamoq, g‘udranmoq.",
@@ -2993,7 +2993,7 @@
   },
   {
     "word": "g'ururlanmoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "Mag‘rurlik, kibr hissini tuymoq, shunday holatda bo‘lmoq; kibrlanmoq.",
@@ -3033,7 +3033,7 @@
   },
   {
     "word": "g'usg'uslamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "Qopishga, urishishga undamoq, olkishlamoq. Itlarni g‘usg‘uslab urishtirmoq.",
@@ -3055,7 +3055,7 @@
   },
   {
     "word": "g'uvg'uvlamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "«G‘uv-g‘uv» etgan ovoz chiqarmoq.",
@@ -3069,7 +3069,7 @@
   },
   {
     "word": "g'uvullamoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "definition": "Turli xil tovushli va harakatli holatga kelmoq; shov-shuv yoki g‘ovur ko‘tarmoq.",
