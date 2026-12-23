@@ -12,14 +12,15 @@ const MULTI_PREFIXES = ["Sh", "Ch", "SH", "CH", "sh", "ch"];
 const APOST_PREFIXES = ["O'", "G'", "O‘", "G‘", "o'", "g'", "o‘", "g‘"];
 
 function letterOf(word) {
-  if (!word) return '?';
+  const nw = normSearch(word);
+  if (!nw) return '?';
   for (const p of APOST_PREFIXES) {
-    if (word.startsWith(p)) return p[0].toUpperCase() + "'";
+    if (nw.startsWith(p)) return p[0].toUpperCase() + "'";
   }
   for (const p of MULTI_PREFIXES) {
-    if (word.startsWith(p)) return p[0].toUpperCase() + p[1].toLowerCase();
+    if (nw.startsWith(p)) return p[0].toUpperCase() + p[1].toLowerCase();
   }
-  return word[0].toUpperCase();
+  return nw[0].toUpperCase();
 }
 
 function letterToFile(letter) {
@@ -335,7 +336,7 @@ function renderNotFound(word) {
       <div class="nf-rule" aria-hidden="true">—</div>
       <h1>${esc(toScript('Topilmadi'))}</h1>
       <p><strong>${esc(toScript(word))}</strong> ${esc(toScript('so‘zi lug‘atda mavjud emas.'))}</p>
-      <p style="margin-top:24px;"><a href="#/">${esc(toScript('Bosh sahifa'))}</a></p>
+      <p style="margin-top:24px;"><a class="xref-link" href="#/">${esc(toScript('Bosh sahifa'))}</a></p>
     </div>
   `;
 }
