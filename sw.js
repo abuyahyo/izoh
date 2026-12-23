@@ -10,7 +10,7 @@
 // CACHE_VERSION is replaced at build time by build/build_sw.py from content hash.
 // Any change to index.html / app.js / style.css / manifest.json → new version → new cache.
 
-const CACHE_VERSION = '8245232bb84c';
+const CACHE_VERSION = 'b77fa57e50d2';
 const SHELL_CACHE = `izoh-shell-${CACHE_VERSION}`;
 const DATA_CACHE  = `izoh-data-${CACHE_VERSION}`;
 
