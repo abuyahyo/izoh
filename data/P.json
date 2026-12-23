@@ -6064,11 +6064,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "paremiya [yun. paroimia — masal, ramzli xikoya] ad. Ma’lum bir tildagi avloddan avlodga og‘zaki shaklda ko‘chib yuruvchi, ixcham va sodda, qisqa va mazmundor, mantiqiy umumlashma sifatida paydo bo‘lgan turg‘un ibora; maqol, matal.",
+        "definition": "paremiya ad. Ma’lum bir tildagi avloddan avlodga og‘zaki shaklda ko‘chib yuruvchi, ixcham va sodda, qisqa va mazmundor, mantiqiy umumlashma sifatida paydo bo‘lgan turg‘un ibora; maqol, matal.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "yunoncha paroimia — masal, ramzli xikoya"
   },
   {
     "url": "https://izoh.uz/word/paremiologiya",
@@ -9156,7 +9157,7 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "ko‘chma Oddiy, jo‘n, shunchaki. Tegirmonchi: -Lekin siz hanuz nashmaloq gaplarni aytib kelgansiz! — dedi. A. Qodiriy, Kichik asarlar. P ATTPTTA [f. «q. — chivin] Yozda juda ko‘payib ketadigan, turli suyuq organik moddalar bilan oziqlanadigan qo‘sh parda qanotli hasharot. Yo‘l pashsha. Pashshalarni qo‘rimoq. Qora pashsha.",
+        "definition": "ko‘chma Oddiy, jo‘n, shunchaki. Tegirmonchi: -Lekin siz hanuz nashmaloq gaplarni aytib kelgansiz! — dedi. A. Qodiriy, Kichik asarlar. P ATTPTTA Yozda juda ko‘payib ketadigan, turli suyuq organik moddalar bilan oziqlanadigan qo‘sh parda qanotli hasharot. Yo‘l pashsha. Pashshalarni qo‘rimoq. Qora pashsha.",
         "examples": [
           {
             "text": "Atrofda g‘uv-g‘uv pashsha: oyoqlarga yopishadi, burun kataklariga suqiladi, quloqlarni uzadi. Oybek, Tanlangan asarlar. Hamma yoq jim. Faqat pashsha g‘ing‘illaydi. A. Qahhor, Bemor. Oshga pashsha bo‘lmoq ayn. oshga pashsha tushmoq. Marziyanikiga borganimda doim oshga pashsha bo‘ladiganlar Dushan bilan Fozil edi. A. Muxtor, Davr mening taqdirimda. Oshga pashsha tushmoq Begona kishi aralashib, ishni buzmoq, ishning beliga tepmoq. -Esizgina, endi gaplasha boshlagan edik-a. Oshga pashsha tushdi, — dedi Elmurod boshini chayqab. P. Tursun, O‘qituvchi. Pashsha(ni) qo‘rib o‘tirmoq Bekor vaqt, kun o‘tkazmoq, kunni bekorga o‘tkazmoq. [Boboqul ota:] Hamma dalaga yopishib yotgan bo‘lsa-yu, men idorada pashsha qo‘rib o‘tirsam kelishmas. H. Nazir, So‘nmas chaqmoqlar. Pashshadan fil yasamoq yoki pashshani (yoki pashshaday narsani) fil qilmoq Arzimas narsani oshirib yubormoq, ulg‘aytirib ko‘rsatmoq, haddan tashqari mubolag‘a qilmoq. Uzzukun pashshani fil qilib, qayoqdagi gaplarni chulg‘atib yurdingiz, mana endi el oldida yuzingiz shuvut. A. Muhiddin, Ko‘ngillar",
@@ -9165,7 +9166,8 @@
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "forscha — chivin"
   },
   {
     "url": "https://izoh.uz/word/pashsha",
@@ -9995,11 +9997,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "pasterizasiya [fr. Pasteur — ayni jarayonni taklif etgan fransuz olimi Lui Paster nomidan] maxs. kim. Suyuqliklar va oziq-ovqat mahsulotlari (masalan, vino, sut)dagi mikrob va zamburug‘larni muayyan muddat muayyan haroratda qizdirish bilan yo‘qotish usuli.",
+        "definition": "pasterizasiya maxs. kim. Suyuqliklar va oziq-ovqat mahsulotlari (masalan, vino, sut)dagi mikrob va zamburug‘larni muayyan muddat muayyan haroratda qizdirish bilan yo‘qotish usuli.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "fransuzcha Pasteur — ayni jarayonni taklif etgan fransuz olimi Lui Paster nomidan"
   },
   {
     "word": "pastgekislik",
@@ -23753,11 +23756,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "(A) [nem. Platzkarte < Platz — joy + Karte — bilet] t. y. Passajir poezdi vagonida muayyan raqamli alohida joyni egallash huquqini beradigan bilet.",
+        "definition": "(A) t. y. Passajir poezdi vagonida muayyan raqamli alohida joyni egallash huquqini beradigan bilet.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "nemischa Platzkarte < Platz — joy + Karte — bilet"
   },
   {
     "url": "https://izoh.uz/word/plast",
@@ -24294,11 +24298,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "pleyer [ingl. player — o‘yinchi, aktyor; o‘ynovchi < play — o‘yin; o‘ynamoq] Magnit tasmasidagi yozuvni quloqchin (naushnik) orqali aynan qayta eshittiruvchi portativ magnitofon.",
+        "definition": "pleyer Magnit tasmasidagi yozuvni quloqchin (naushnik) orqali aynan qayta eshittiruvchi portativ magnitofon.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "inglizcha player — o‘yinchi, aktyor; o‘ynovchi < play — o‘yin; o‘ynamoq"
   },
   {
     "word": "plenar",
@@ -27527,11 +27532,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "(LAR) [yun. polypus < poli… + pus — oyoq] tib. Surunkali yallig‘lanish natijasida shilliq pardaning ma’lum qismlarida hosil bo‘ladigan so‘rg‘ichsimon o‘siqchalar.",
+        "definition": "(LAR) tib. Surunkali yallig‘lanish natijasida shilliq pardaning ma’lum qismlarida hosil bo‘ladigan so‘rg‘ichsimon o‘siqchalar.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "yunoncha polypus < poli… + pus — oyoq"
   },
   {
     "word": "poliplar",

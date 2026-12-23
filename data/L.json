@@ -5484,7 +5484,7 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "liberalizasiya [lot. liberalis — erkin, ozod] Mamlakat ijtimoiy hayotining barcha sohalarida keng erkinliklar berish; iqtisodiyotga va fuqarolar shaxsiy hayotiga davlat aralashuvini bekor qilish yoki kamaytirish. Narx-navoni liberallashtirish.",
+        "definition": "liberalizasiya Mamlakat ijtimoiy hayotining barcha sohalarida keng erkinliklar berish; iqtisodiyotga va fuqarolar shaxsiy hayotiga davlat aralashuvini bekor qilish yoki kamaytirish. Narx-navoni liberallashtirish.",
         "examples": [
           {
             "text": "Hozir sud-huquq tizimida libepaiviammupum davom etmoqda.",
@@ -5493,7 +5493,8 @@
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "lotincha liberalis — erkin, ozod"
   },
   {
     "url": "https://izoh.uz/word/liberiyalik",

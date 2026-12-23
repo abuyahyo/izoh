@@ -41912,11 +41912,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "terrariy [lot. terra — er, maydon] Uncha katta bo‘lmagan, tajriba yoki namoyish qilinadigan sudraluvchilar, ham suvda, ham quruqlikda yashovchi jonivorlarni saqlash, o‘rganish hamda ko‘paytirishga mo‘ljallangan maxsus joy, bino. Kuzatish postlari tovus, kiyik, olmaxon saqlanayotgan kataklarga, qurbaqa va ilonlar boqilayotgan terrariumga o‘rnatilgan. Gazetadan.",
+        "definition": "terrariy Uncha katta bo‘lmagan, tajriba yoki namoyish qilinadigan sudraluvchilar, ham suvda, ham quruqlikda yashovchi jonivorlarni saqlash, o‘rganish hamda ko‘paytirishga mo‘ljallangan maxsus joy, bino. Kuzatish postlari tovus, kiyik, olmaxon saqlanayotgan kataklarga, qurbaqa va ilonlar boqilayotgan terrariumga o‘rnatilgan. Gazetadan.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "lotincha terra — er, maydon"
   },
   {
     "url": "https://izoh.uz/word/terrasa",
@@ -52698,11 +52699,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "tiramo(h) [f. g>1_og>_> — xira oy; kuz] shv. Kuz. Orila bilmadi tog‘larning qori, Tiramada pishar bog‘ning anori. «Qunduz bilan Yulduz». To‘g‘risi, bunga kech muramoda ekinzoriga go‘ng sepib chiqishi ham poydevor yaratdi. «Yoshlik».",
+        "definition": "tiramo(h) shv. Kuz. Orila bilmadi tog‘larning qori, Tiramada pishar bog‘ning anori. «Qunduz bilan Yulduz». To‘g‘risi, bunga kech muramoda ekinzoriga go‘ng sepib chiqishi ham poydevor yaratdi. «Yoshlik».",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "forscha — xira oy; kuz"
   },
   {
     "word": "tiramoq",
@@ -67885,7 +67887,7 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "so‘zlashuv tilida Toz. tost [ingl. toast < lot. panis tostus — qovurib qizartirilgan non (Angliyada tost aytuvchining oldiga stakan va shunday non bo‘lagi qo‘yilgan)] Qadahlarga quyilgan ichkilik va uni ko‘tarish oldidan kimsa nomiga yoki biror narsa sharafiga yaxshi tilaklar bildirib aytiladigan qisqacha so‘z, nutq. Birinchi tost. Tost aytmoq.",
+        "definition": "so‘zlashuv tilida Toz. tost Qadahlarga quyilgan ichkilik va uni ko‘tarish oldidan kimsa nomiga yoki biror narsa sharafiga yaxshi tilaklar bildirib aytiladigan qisqacha so‘z, nutq. Birinchi tost. Tost aytmoq.",
         "examples": [
           {
             "text": "O‘ktam xushkayf bo‘lib, ketma-ket tost ko‘tardi. Oybek, O. v. shabadalar. Oq musallasni Yo may charosni Ko‘tarar do‘stlar, Aytishar tostlar. M. Shayxzoda",
@@ -67894,7 +67896,8 @@
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "inglizcha toast < lot. panis tostus — qovurib qizartirilgan non (Angliyada tost aytuvchining oldiga stakan va shunday non bo‘lagi qo‘yilgan)"
   },
   {
     "url": "https://izoh.uz/word/tosh",

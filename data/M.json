@@ -11361,7 +11361,7 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "so‘zlashuv tilida Mash’al. M ATTTAQ QAT [a. — qiyinchilik, og‘irlik] Qattiq qiyinchilik, og‘irchilik, zahmat. Mashaqqatlarni engmoq. Maishqqat tortmoq. Mashaqqat chekmoq. Mashaqqat ko‘rmoq. Mashaqqatga solmoq. Tikansiz gul bo‘lmas, mashaqqatsiz — hunar. Maqol.",
+        "definition": "so‘zlashuv tilida Mash’al. M ATTTAQ QAT Qattiq qiyinchilik, og‘irchilik, zahmat. Mashaqqatlarni engmoq. Maishqqat tortmoq. Mashaqqat chekmoq. Mashaqqat ko‘rmoq. Mashaqqatga solmoq. Tikansiz gul bo‘lmas, mashaqqatsiz — hunar. Maqol.",
         "examples": [
           {
             "text": "Etti yasharligidan beri boshidan o‘tgan falokatlar, mashaqqatlar uni [Nekqadamni] qaritgan edi. S. Ayniy, Qullar. Kunlar, tunlar cho‘lda qattiq mashaqqat va qo‘nimsizlik bilan kechar edi. Oybek, O.v. shabadalar",
@@ -11370,7 +11370,8 @@
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "arabcha — qiyinchilik, og‘irlik"
   },
   {
     "url": "https://izoh.uz/word/mashaqqat",
@@ -28302,7 +28303,7 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "(A) [a. — yorug‘lik manbai bo‘lgan joy; mayoq; minora] Biror binoga qo‘shib yoki alohida qurilgan, mezana shaklidagi baland inshoot. Masjid minorasi. Buxoro minoralari. Minora qubbasi.",
+        "definition": "(A) Biror binoga qo‘shib yoki alohida qurilgan, mezana shaklidagi baland inshoot. Masjid minorasi. Buxoro minoralari. Minora qubbasi.",
         "examples": [
           {
             "text": "Amirning dori bor, minori bor, nog‘oraxonasi bor. S. Ayniy, Doxunda. Moviy osmon bilan o‘pishgan minoralar, havorang gumbazlar… savlat to‘kib turadi bu yerda. N. Ulug‘jonov, Samarqand sayqali",
@@ -28311,7 +28312,8 @@
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "arabcha — yorug‘lik manbai bo‘lgan joy; mayoq; minora"
   },
   {
     "url": "https://izoh.uz/word/minora",

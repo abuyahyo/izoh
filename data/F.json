@@ -2566,7 +2566,7 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "(Y) [f. j_ s — Fransiya, Evropaga oid] Fransiyada (yoki Evropada) ishlab chiqarilgan, tayyorlangan yoki o‘sha hududga mansub (mahsulot). Farangi soat. Farangi tovuq. Farangi ip.",
+        "definition": "(Y) Fransiyada (yoki Evropada) ishlab chiqarilgan, tayyorlangan yoki o‘sha hududga mansub (mahsulot). Farangi soat. Farangi tovuq. Farangi ip.",
         "examples": [
           {
             "text": "Xurjun ortilgan eshakni qishloqma-qishloq oldiga solib borib: «Farangi ip, iroqi sovun, oq saqich, qora saqich!» deb qichqiradigan attor ham bedarak yo‘qoldi. P. Tursun, O‘qituvchi. Bundan rosa o‘n yil burun mana shu boloxonadagi qaznoqda tuxum bosib yotgan farangi tovuq, birdaniga qoqolab, tom orqasiga — Sobirjon qorining bog‘iga uchib tushdi. A. Qahhor, Qo‘shchinor chiroqlari",
@@ -2575,7 +2575,8 @@
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "forscha — Fransiya, Evropaga oid"
   },
   {
     "word": "farangiston",
@@ -10536,13 +10537,14 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "(Ъ) [a. j- — og‘riq-azobli, musibatli, qayg‘uli; og‘ir] Musibatli, fojiali, qayg‘uli.",
+        "definition": "(Ъ) Musibatli, fojiali, qayg‘uli.",
         "examples": [
           "Bu voqea meni yo o‘ta baxtiyorlikka yoki foji' bir falokatga olib borar — A. Qodiriy, Mehrobdan chayon"
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "arabcha — — og‘riq-azobli, musibatli, qayg‘uli; og‘ir"
   },
   {
     "url": "https://izoh.uz/word/fojia",
@@ -11502,7 +11504,7 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "forig‘ulbol [a. JLJI - o‘y-xayollardan xoli, tinch, xotirjam] esk. kt. Tashvishdan xoli, ozod; xotirjam, osoyishta; huzur-halovatli. Forig‘bol yashamoq.",
+        "definition": "forig‘ulbol esk. kt. Tashvishdan xoli, ozod; xotirjam, osoyishta; huzur-halovatli. Forig‘bol yashamoq.",
         "examples": [
           {
             "text": "Yozilurmi endi, forig‘bol, Tarqalganday kuzgi tumanlar? M. Ali, Boqiy dunyo",
@@ -11511,7 +11513,8 @@
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "arabcha — o‘y-xayollardan xoli, tinch, xotirjam"
   },
   {
     "url": "https://izoh.uz/word/forig‘",

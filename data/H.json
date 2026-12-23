@@ -453,7 +453,7 @@
     "meanings": [
       {
         "number": "3",
-        "definition": "Biror ishni qilish imkon-ixtiyori, haq-huquqi. Ostonadan hatlab chiqishga had-di yo‘q. Oybek, Tanlangan asarlar. . :Had qilmoq Jur’at qilmoq, botinmoq. Avvaliga bu motabar zot hayoti asosida ocherk yozmoqchi bo‘ldim. Birok, hade-ganda bu ishga had qilavermadim. R. Rah-mon, Xalq professori. Yigit bo‘la turib, bu gapni men dangal aytolmaganman-u, qiz bola had qilarmidi. Gazetadan. Haddan (yoki haddidan) oshmoq’iror ish, xatti-harakat-da tartib-qoida, me’yor doirasidan chiqmoq. . . Haddi sig‘moq Biror ish, xatti-harakatni qilish imkon-huquqiga ega bo‘lmoq; jur’at qilmoq, botinmoq. . . . Haddini olmoq ayn. hadisini ol-moq q. hadis II. . . :HAD II [a. — chek, chegara, marra] mat. :Tenglamani tashkil etuvchi sonlardan har qaysisi yoki son o‘rnida ishlatilgan bel-gilardan bittasi. Noma’lum hadni topish. Chetki hadlarni ko‘paytirish. O‘rta hadga taqsimlash.",
+        "definition": "Biror ishni qilish imkon-ixtiyori, haq-huquqi. Ostonadan hatlab chiqishga had-di yo‘q. Oybek, Tanlangan asarlar. . :Had qilmoq Jur’at qilmoq, botinmoq. Avvaliga bu motabar zot hayoti asosida ocherk yozmoqchi bo‘ldim. Birok, hade-ganda bu ishga had qilavermadim. R. Rah-mon, Xalq professori. Yigit bo‘la turib, bu gapni men dangal aytolmaganman-u, qiz bola had qilarmidi. Gazetadan. Haddan (yoki haddidan) oshmoq’iror ish, xatti-harakat-da tartib-qoida, me’yor doirasidan chiqmoq. . . Haddi sig‘moq Biror ish, xatti-harakatni qilish imkon-huquqiga ega bo‘lmoq; jur’at qilmoq, botinmoq. . . . Haddini olmoq ayn. hadisini ol-moq q. hadis II. . . :HAD II mat. :Tenglamani tashkil etuvchi sonlardan har qaysisi yoki son o‘rnida ishlatilgan bel-gilardan bittasi. Noma’lum hadni topish. Chetki hadlarni ko‘paytirish. O‘rta hadga taqsimlash.",
         "examples": [
           {
             "text": "Xafa bo‘lmang, biz haq olmasdan ishlaymiz. Axir biz qulmiz-ku, haq talab qilishga haddimiz bormi!",
@@ -461,7 +461,8 @@
           }
         ]
       }
-    ]
+    ],
+    "etymology": "arabcha — chek, chegara, marra"
   },
   {
     "word": "haddili",
@@ -5634,13 +5635,14 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "(Y) [f. — birga qadam tashlovchi: hamroh, yo‘ldosh] kam qo‘ll. Ishlarida birga bo‘luvchi, ko‘maklashuvchi.",
+        "definition": "(Y) kam qo‘ll. Ishlarida birga bo‘luvchi, ko‘maklashuvchi.",
         "examples": [
           "Shakar, uydan ko‘ngli to‘lmagan bo‘lsa ham, shundoq kampir chekiga tushganidan xursand. Axir tayyor hampo… beminnatgina suyanchiq topaman, deb tushiga kiribdimi! — H. Nazir, Ko‘kterak shabadasi"
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "forscha — birga qadam tashlovchi: hamroh, yo‘ldosh"
   },
   {
     "word": "hampolik",
@@ -6251,11 +6253,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "handasiy [a. ... v. * , 1 -& — handasaga, geometriyaga oid] esk. Handasaga oid. Me’mor ilgari bir loyihalari yo‘qolgani sababli qog‘ozu tasvir-chiziqlarini, handasaviy hisoblarni juda ehtiyot qilardi. Mirmuhsin, Me’mor.",
+        "definition": "handasiy esk. Handasaga oid. Me’mor ilgari bir loyihalari yo‘qolgani sababli qog‘ozu tasvir-chiziqlarini, handasaviy hisoblarni juda ehtiyot qilardi. Mirmuhsin, Me’mor.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "arabcha — & — handasaga, geometriyaga oid"
   },
   {
     "url": "https://izoh.uz/word/hang-mang",
@@ -11015,11 +11018,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "Vohasrato [f. + a. j - evoh, hayhot, afsus] Qattiq afsuslanish, achinish his-tuyg‘usini bildiradi; evoh. Olib kenglar ikkigina go‘dagim, Vo hasrato, o‘char bo‘ldi chirog‘im. «Erali va Sherali».",
+        "definition": "Vohasrato Qattiq afsuslanish, achinish his-tuyg‘usini bildiradi; evoh. Olib kenglar ikkigina go‘dagim, Vo hasrato, o‘char bo‘ldi chirog‘im. «Erali va Sherali».",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "forscha — evoh, hayhot, afsus"
   },
   {
     "url": "https://izoh.uz/word/hassa",
@@ -13316,13 +13320,14 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "(M) [a. + f. - esiz, afsus] esk. kt. Afsus, attang.",
+        "definition": "(M) esk. kt. Afsus, attang.",
         "examples": [
           "Hayfkim, ahpi tamiz ushbu mahalda xor ekan… Muqimiy. Tesha yonidagi o‘rtog‘iga Saidiyni ko‘rsatib, -Yozuvchi bo‘lsa, tuzuk yozuvchi bo‘lar, hayfki, bizning kishimiz emas, — debdi — A. Qahhor, Sarob"
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "arabcha — esiz, afsus"
   },
   {
     "url": "https://izoh.uz/word/hayfsan",

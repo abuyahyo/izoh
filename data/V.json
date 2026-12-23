@@ -823,11 +823,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "vahhobizm [a. Muhammad Abdulvahhob (oqimning asoschisi) nomidan] Markaziy Arabistonda XIX asrda paydo bo‘lgan, islom dinining sunniylik yo‘nalishi — hanbaliya mazhabidagi aqidaparast oqim (dastlab Islom dinining ilk davrdagi holatini tiklash uchun kurashuvchi diniy oqim sifatida maydonga chiqqan, keyinchalik uning faoliyati siyosiy, hatto terroristik tus olgan).",
+        "definition": "vahhobizm Markaziy Arabistonda XIX asrda paydo bo‘lgan, islom dinining sunniylik yo‘nalishi — hanbaliya mazhabidagi aqidaparast oqim (dastlab Islom dinining ilk davrdagi holatini tiklash uchun kurashuvchi diniy oqim sifatida maydonga chiqqan, keyinchalik uning faoliyati siyosiy, hatto terroristik tus olgan).",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "arabcha Muhammad Abdulvahhob (oqimning asoschisi) nomidan"
   },
   {
     "word": "vahim",
@@ -5876,7 +5877,7 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "ko‘chma Biron jihatiga (bedanaga ishqibozligi yoki boshqa xususiyatiga) ko‘ra kishi nomiga qo‘shib, laqab sifatida ishlatiladi. -Qaymoq bozorga kirib… yursam, bir burchakda ikki xurma qatig‘ini erga qo‘yib mahalladagi og‘aynilardan tegirmonchi Abdulla vavag‘ning ukasi… Ubay o‘tiribdi, — dedi Shum bola. G‘. G‘ulom, Shum bola. BATOFI [ingl. wag(g)on — arava] Temir yo‘llarda yo‘lovchilar va yuklarni tashish uchun mo‘ljallangan, ochiq yoki yopiq (uy) shakldagi g‘ildirakli maxsus qurilma. Temir yo‘l vagoni. Tramvay vagoni. Vagon o‘qi.",
+        "definition": "ko‘chma Biron jihatiga (bedanaga ishqibozligi yoki boshqa xususiyatiga) ko‘ra kishi nomiga qo‘shib, laqab sifatida ishlatiladi. -Qaymoq bozorga kirib… yursam, bir burchakda ikki xurma qatig‘ini erga qo‘yib mahalladagi og‘aynilardan tegirmonchi Abdulla vavag‘ning ukasi… Ubay o‘tiribdi, — dedi Shum bola. G‘. G‘ulom, Shum bola. BATOFI Temir yo‘llarda yo‘lovchilar va yuklarni tashish uchun mo‘ljallangan, ochiq yoki yopiq (uy) shakldagi g‘ildirakli maxsus qurilma. Temir yo‘l vagoni. Tramvay vagoni. Vagon o‘qi.",
         "examples": [
           {
             "text": "Poezd yaqinlashdi. Vagonlarda tik turib kelayotgan soldatlar ko‘rindi. R. Fayziy, Sen etim emassan. Bir izli tramvay yo‘lida birgina vagon bekat-bekatda kutib turardi. N. Safarov, Olovli izlar. Ha, u yuk tashiydigan vagonda jo‘naydi… yuklarning orasida pisib ketadi. Oybek, Tanlangan asarlar",
@@ -5885,7 +5886,8 @@
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "inglizcha wag(g)on — arava"
   },
   {
     "word": "vaxdoniyat",

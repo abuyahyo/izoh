@@ -7028,11 +7028,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "gemato- [yun. haima, haimatos — qon] O‘zlashma baynalmilal so‘zlar tarkibida kelib, qonga aloqadorlikni bildiradi.",
+        "definition": "gemato- O‘zlashma baynalmilal so‘zlar tarkibida kelib, qonga aloqadorlikni bildiradi.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "yunoncha haima, haimatos — qon"
   },
   {
     "url": "https://izoh.uz/word/gemodez",
@@ -13282,7 +13283,7 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "O‘jarlik, qaysarlik. Hech kim legionga xohish bildirmay turgan shunday nozik bir paytda “o‘zimniki to‘g‘ri ” deb golslik qilishni o‘rinsiz bilgan Ali Naimxon bir isqirt asirning guvohligiga ishonib qo‘ya qolishni ham istamas edi. Shuhrat, Oltin zanglamas. gol [ingl. goal — mo‘ljal, nishon] Futbol, xokkey kabi o‘yinlarda qarshi komanda darvozasiga kiritilgan to‘p. Gol urmoq.",
+        "definition": "O‘jarlik, qaysarlik. Hech kim legionga xohish bildirmay turgan shunday nozik bir paytda “o‘zimniki to‘g‘ri ” deb golslik qilishni o‘rinsiz bilgan Ali Naimxon bir isqirt asirning guvohligiga ishonib qo‘ya qolishni ham istamas edi. Shuhrat, Oltin zanglamas. gol Futbol, xokkey kabi o‘yinlarda qarshi komanda darvozasiga kiritilgan to‘p. Gol urmoq.",
         "examples": [
           {
             "text": "Futbol boshlandi. Boshida hammasi joyida edi. O‘n besh minutlar o‘tgach, mehmonlar chiroyli gol urib, oldinga chiqib olishdi.",
@@ -13291,7 +13292,8 @@
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "inglizcha goal — mo‘ljal, nishon"
   },
   {
     "url": "https://izoh.uz/word/gol",

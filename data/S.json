@@ -34027,7 +34027,7 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "(Y) [f. — simobday, simobga o‘xshash] Simob rangidagi, kumushrang; kumushsimon oq yaltiroq. Simobi salla.",
+        "definition": "(Y) Simob rangidagi, kumushrang; kumushsimon oq yaltiroq. Simobi salla.",
         "examples": [
           {
             "text": "Robiya tovoniga tushadigan uzun simobi chakmonini boshiga yopindi-yu, Tohirning otiga mingashib chiqib ketdi. P. Qodirov, Yulduzli tunlar. Boshiga simobiy salla, egniga banoras to‘n kiygan bir otliq darvoza oldida egardan tushdi-da, jilovni o‘z xizmatkoriga tutqazdi. M. Osim, O‘tror",
@@ -34036,7 +34036,8 @@
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "forscha — simobday, simobga o‘xshash"
   },
   {
     "url": "https://izoh.uz/word/simobiy",
@@ -61733,11 +61734,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "sterillash [lot. sterilis — toza, pushtsiz, naslsiz] Qaynatib, qizitib, qatron qilib yoki kimyoviy yo‘l bilan mikroblardan tozalash, zararsizlantirish.",
+        "definition": "sterillash Qaynatib, qizitib, qatron qilib yoki kimyoviy yo‘l bilan mikroblardan tozalash, zararsizlantirish.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "lotincha sterilis — toza, pushtsiz, naslsiz"
   },
   {
     "url": "https://izoh.uz/word/sterilizator",

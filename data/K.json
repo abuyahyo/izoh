@@ -7437,11 +7437,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "(A) [ingl. canister — tunuka idishcha, quticha] Havo kiritmaydigan qopqoqli bak (turli xil suyuqliklar, masalan, benzin solish uchun ishlatiladi). Bir kuni mashinasiga to‘rtta kanistrda benzin olib… Gazetadan.",
+        "definition": "(A) Havo kiritmaydigan qopqoqli bak (turli xil suyuqliklar, masalan, benzin solish uchun ishlatiladi). Bir kuni mashinasiga to‘rtta kanistrda benzin olib… Gazetadan.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "inglizcha canister — tunuka idishcha, quticha"
   },
   {
     "word": "kanistra",
@@ -8906,7 +8907,7 @@
     "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "Karash paydo bo‘lmoq, karash qoplamoq. Bemorning [qorin tifi bilan og‘rigan] tili karashlanadi… Gazetadan. ■ZS D; 320 KAP ATTT MA [f. d l .7. — nozik ko‘z qarashi, jilva, noz] Birovga yoqish uchun gavda, ayniqsa, yuz-ko‘z bilan qilingan nozli harakat; qichiq. Karashma qilmoq.",
+        "definition": "Karash paydo bo‘lmoq, karash qoplamoq. Bemorning [qorin tifi bilan og‘rigan] tili karashlanadi… Gazetadan. ■ZS D; 320 KAP ATTT MA Birovga yoqish uchun gavda, ayniqsa, yuz-ko‘z bilan qilingan nozli harakat; qichiq. Karashma qilmoq.",
         "examples": [
           {
             "text": "-Ketay deb o‘rnimdan turgandim, — dedi Zarifa Sheralidan ko‘z uzmay, karashma bilan uning diqqatini o‘ziga jalb etishga tirishib. S. Karomatov, Oltin qum",
@@ -8915,7 +8916,8 @@
         ]
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "forscha — nozik ko‘z qarashi, jilva, noz"
   },
   {
     "url": "https://izoh.uz/word/karashma",
@@ -29125,11 +29127,12 @@
     "part_of_speech": "",
     "meanings": [
       {
-        "definition": "(TIRISh) [ingl. cloning — jinssiz ko‘payish < yun. klon — shox, novda; avlod, nasl] biol. O‘z ajdodi (ota-onalari)ning biologik (genetik) nusxasi hisoblanadigan avlod (nasl)ni jinsiy bo‘lmagan, oddiy hujayradan sun’iy ravishda qayta tiklash, yaratish.",
+        "definition": "(TIRISh) biol. O‘z ajdodi (ota-onalari)ning biologik (genetik) nusxasi hisoblanadigan avlod (nasl)ni jinsiy bo‘lmagan, oddiy hujayradan sun’iy ravishda qayta tiklash, yaratish.",
         "examples": []
       }
     ],
-    "idioms": []
+    "idioms": [],
+    "etymology": "inglizcha cloning — jinssiz ko‘payish < yun. klon — shox, novda; avlod, nasl"
   },
   {
     "url": "https://izoh.uz/word/klonlashtir",
