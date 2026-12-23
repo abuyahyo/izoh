@@ -289,9 +289,16 @@ function splitDefMarker(def) {
   for (let i = 0; i < 3; i++) {
     let hit = false;
     for (const m of ALL_MARKERS) {
+      const mTrim = m.trim();
       if (rest.startsWith(m)) {
-        found.push(m.trim());
+        found.push(mTrim);
         rest = rest.slice(m.length);
+        hit = true;
+        break;
+      }
+      if (rest.startsWith(mTrim + ', ')) {
+        found.push(mTrim + ',');
+        rest = rest.slice(mTrim.length + 2);
         hit = true;
         break;
       }
@@ -305,7 +312,7 @@ function splitDefMarker(def) {
 function renderHome() {
   const title = toScript('Izoh');
   const sub = toScript('O‘zbek tilining izohli lug‘ati');
-  const meta = toScript('48 465 so‘z · oflayn ishlaydi');
+  const meta = toScript('48 462 so‘z · oflayn ishlaydi');
   const hint = toScript('Qidirish uchun yuqoridagi maydonga so‘z yozing');
   return `
     <section class="home-editorial">
