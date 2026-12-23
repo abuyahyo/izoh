@@ -2528,10 +2528,10 @@
   },
   {
     "word": "yalanmoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "Yalamoq fe’l o‘zl.",
+        "definition": "Yalamoq fe’lining o‘zlik nisbati",
         "examples": [
           "n. To‘lqin gohgoh qirg‘oqqa sapchiydi, ocmu yalanib, ildizi ochilib qolgan daraxtlarni qo‘porib, yulibyulqib ketadi. H. Nu’mon va — A. Shorahmedov, Ota",
           "It nonni yutdi-yu, erdagi uvoqlarini yalab, minnatdor bo‘lib, bolaga tikildi, tilini chiqarib, yalanib turaverdi — R. Fayziy, Hazrati inson Ichi yalanmoq Ichi sidirilmoq, ochqamoq. [Kampir:] Bay-bay-ey, cholim bechora, ichi yalanib, och keldi-ya… Oybek, Ulug‘ yo‘l."
@@ -6578,10 +6578,10 @@
   },
   {
     "word": "yaqinlashtirmoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "Yaqinlashmoq fe’l ort.",
+        "definition": "Yaqinlashmoq fe’lining orttirma nisbati",
         "examples": [
           "n. Toshni ko‘ndalanguiiab, men aytganda, bir martaba chayqab, bekning ko‘zlariga yaqinlashtirasiz — A. Qahhor, Ko‘r ko‘zning ochilishi",
           "Dehqonlarni bunday majlislarga yaqinlashtirish kerak emas, ajab emaski, bularning oralarida bol’sheviklarning tilchilari bo‘lsa — S. Ayniy, Qullar"
@@ -7412,7 +7412,7 @@
     "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "Yaramoq fe’l ort. n. Biror kuniga yaratmoq.",
+        "definition": "Yaramoq fe’lining orttirma nisbati Biror kuniga yaratmoq.",
         "examples": []
       }
     ],
@@ -9892,10 +9892,10 @@
   },
   {
     "word": "yashnatmoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "Yashnamoq fe’l ort. n. Yaxshi parvarish qilib, kechki g‘o‘zalarni ham yashnatib yubordik.",
+        "definition": "Yashnamoq fe’lining orttirma nisbati Yaxshi parvarish qilib, kechki g‘o‘zalarni ham yashnatib yubordik.",
         "examples": [
           {
             "text": "Yashnatdim bo‘z qirlar, bepoyon dashtni. G‘ayratiy. Bu baxt Parizod dilini yayratar, chehrasini gul-gul yashnatardi. X. Ahrorova, Orifning davlati. yashnoq kam qo‘ll. Yashnab turgan, go‘zal, jozibali. Yashnoq bog‘lar. Yashnoq dalalar",
@@ -11040,10 +11040,10 @@
   },
   {
     "word": "yaxshilanmoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "Yaxshilamoq fe’l o‘zl. va majh.n. Ish sifati yaxshilandi. Yo‘llar yaxshilandi. Kasalning ahvoli yaxshilandi.",
+        "definition": "Yaxshilamoq fe’lining o‘zlik nisbati va majh.n. Ish sifati yaxshilandi. Yo‘llar yaxshilandi. Kasalning ahvoli yaxshilandi.",
         "examples": [
           {
             "text": "Gulnor hozir Nurining mehribonchiligiga sevindi, Erga tegib, fe’li ancha yaxishlanibdi shekilli, deb o‘yladi. Oybek, Tanlangan asarlar",
@@ -11522,10 +11522,10 @@
   },
   {
     "word": "yayrashmoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "Yayramoq fe’l birg. n. Bolalar bog‘chada o‘ynab-kulib yayrashadi.",
+        "definition": "Yayramoq fe’lining birgalik nisbati Bolalar bog‘chada o‘ynab-kulib yayrashadi.",
         "examples": [
           {
             "text": "Bir oz yayrashamizmi, deb kelgan edim, shu yerda ham tinchlik bermadingiz! N. Safarov, Hayot maktabi",
@@ -12317,11 +12317,11 @@
   },
   {
     "word": "yechinmoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "number": "3",
-        "definition": "Yechmoq 3 fl. o‘zl. n.",
+        "definition": "Yechmoq 3 fe’lining o‘zlik nisbati",
         "examples": []
       }
     ]
@@ -12500,10 +12500,10 @@
   },
   {
     "word": "yechtirmoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "Yechmoq fe’l ort. n. Sochlarimni yechtiray ko‘klam eliga Ham uni men yuvdiray toshqin seliga. «Qo‘shiqlar».",
+        "definition": "Yechmoq fe’lining orttirma nisbati Sochlarimni yechtiray ko‘klam eliga Ham uni men yuvdiray toshqin seliga. «Qo‘shiqlar».",
         "examples": []
       }
     ],
@@ -12547,11 +12547,11 @@
   },
   {
     "word": "yedirmoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "number": "1",
-        "definition": "Yemoq fe’l ort. n. . ■■ .",
+        "definition": "Yemoq fe’lining orttirma nisbati . ■■ .",
         "examples": [
           {
             "text": "Ovqat yedirmoq. Yaxshi — qand yedirar, yomon — pand yedirar.",
@@ -16833,11 +16833,11 @@
   },
   {
     "word": "yetishtirmyuq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "number": "1",
-        "definition": "Yetishmoq fe’l ort. n.",
+        "definition": "Yetishmoq fe’lining orttirma nisbati",
         "examples": []
       },
       {
@@ -16942,11 +16942,11 @@
   },
   {
     "word": "yetkazmoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "number": "1",
-        "definition": "Yetmoq fe’l ort. n.",
+        "definition": "Yetmoq fe’lining orttirma nisbati",
         "examples": [
           {
             "text": "Xabar yetkazmoq. Ziyon yetkazmoq. Salomini yet-kazmoq. Oxiriga yetkazmoq. Voyaga yetkazmoq.",
@@ -17617,11 +17617,11 @@
   },
   {
     "word": "yeyilmoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
         "number": "1",
-        "definition": "Yemoq fe’l majh. va o‘zl. n.",
+        "definition": "Yemoq fe’lining majhul nisbati va o‘zl. n.",
         "examples": [
           {
             "text": "Osh euwidu. yash Taom ishtaha bilan yeyilgandan so‘ng…  akimboyvachcha achchiq choyni quya boshladi.",
@@ -20508,10 +20508,10 @@
   },
   {
     "word": "yirilmoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "Yirmoq fe’l o‘zl. va majh. n. Laylakning (Qarg‘aning) yurishini qilaman deb, chumchuqning chatanog‘i yirilibdi. Maqol.",
+        "definition": "Yirmoq fe’lining o‘zlik nisbati va majh. n. Laylakning (Qarg‘aning) yurishini qilaman deb, chumchuqning chatanog‘i yirilibdi. Maqol.",
         "examples": [
           {
             "text": "Erkaboy o‘tgan joydan sakrayman, deb butimiz yirilmasin [dedi Foziljon Saidga[ Y. Muqimov, Olov va nihollar",
@@ -21157,10 +21157,10 @@
   },
   {
     "word": "yo'llanmoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "Yo‘llamoq fe’l majh.",
+        "definition": "Yo‘llamoq fe’lining majhul nisbati",
         "examples": [
           "n.; jo‘natilmoq, yuborilmok. Marg‘ilon va o‘zga shaharlarning ishonchli ulamo va beklariga murojaatnomalar yo‘llandi — A. Qodiriy, O‘tgan kunlar"
         ]
@@ -26223,10 +26223,10 @@
   },
   {
     "word": "yopilmoq i",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "Yopmoq I fe’l majh. n. Eshik yopildi. Kitob yopildi. Aybi yopildi. Havo goh ochilardi, goh yopilardi.",
+        "definition": "Yopmoq I fe’lining majhul nisbati Eshik yopildi. Kitob yopildi. Aybi yopildi. Havo goh ochilardi, goh yopilardi.",
         "examples": []
       }
     ],
@@ -26234,10 +26234,10 @@
   },
   {
     "word": "yopilmoq ii",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "Yopmoq II 1 fl. majh. n. Tandirga non yopildi.",
+        "definition": "Yopmoq II 1 fe’lining majhul nisbati Tandirga non yopildi.",
         "examples": [
           {
             "text": "Har kun ikki yuz qozon osh damlanar, sakkiz yuz tandir non yopilar edi. A. Qodiriy, Mehrobdan chayon",
@@ -26325,7 +26325,7 @@
     "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "Yopmoq I 2 fl. o‘zl. n. [Gulnor bilan Unsin] Paranji-chachvonlarini yopinib, ko‘chaga chiqishdi. Oybek, Tanlangan asarlar. Qor choyshablar yopinib, Keksa tog‘lar uxlardi. H. Olimjon. Oyqora yopinmoq Choponning bir peshini boshga, bir peshini oyoqqa tortib yotmoq.",
+        "definition": "Yopmoq I 2 fe’lining o‘zlik nisbati [Gulnor bilan Unsin] Paranji-chachvonlarini yopinib, ko‘chaga chiqishdi. Oybek, Tanlangan asarlar. Qor choyshablar yopinib, Keksa tog‘lar uxlardi. H. Olimjon. Oyqora yopinmoq Choponning bir peshini boshga, bir peshini oyoqqa tortib yotmoq.",
         "examples": []
       }
     ],
@@ -26597,10 +26597,10 @@
   },
   {
     "word": "yopishmoq i",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "Yopmoq I fe’l birg. n.",
+        "definition": "Yopmoq I fe’lining birgalik nisbati",
         "examples": []
       }
     ],
@@ -26608,10 +26608,10 @@
   },
   {
     "word": "yopishmoq ii",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "Yopmoq II fe’l birg. n.",
+        "definition": "Yopmoq II fe’lining birgalik nisbati",
         "examples": []
       }
     ],
@@ -26781,7 +26781,7 @@
     "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "Yopishmoq III fe’l ort. n. Konvertga marka yopiiipirmoq.",
+        "definition": "Yopishmoq III fe’lining orttirma nisbati Konvertga marka yopiiipirmoq.",
         "examples": [
           {
             "text": "[Zargarov:] Bir albom bor, sekretarim qaerda dokladbop narsa ko‘rsa, qirqib, shunga yopishtirib yuradi. A. Qahhor, Og‘riq tishlar. Mastura paxsa devorga yopishtirib qurilgan tandirdan… patir uzayotir edi. Oybek, O. v. shabadalar. Og‘zidan olib, yoqasiga yopishtirmoq salb. Gap qaytarmoq; darhol javob qilmoq. [Barno] O‘zi haqidagi zarracha gapni darhol og‘zidan olib, yoqasiga yopishtiradigan bo‘ldi. I. Rahim, Zangori kema kapitani",
@@ -28910,7 +28910,7 @@
     "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "Yormoq fe’l birg. n. O‘tin yorishmoq.",
+        "definition": "Yormoq fe’lining birgalik nisbati O‘tin yorishmoq.",
         "examples": []
       }
     ],
@@ -31188,10 +31188,10 @@
   },
   {
     "word": "yotqizilmoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "Yotqizmoq fe’l majh.",
+        "definition": "Yotqizmoq fe’lining majhul nisbati",
         "examples": [
           "n. To‘rga Kumush yotqizilgan, uning oyog‘i tomonida O‘zbek oyim chaqaloqni ko‘tarib o‘tirgan edi — A. Qodiriy, O‘tgan kunlar",
           "Qor kuraldi, erga taxta yotqizildi. Oydin, Mardlik-mangulik. Mashina tosh yotqizilgan keng ko‘chadan shag‘al to‘kilgan yo‘lga chiqdi — R. Fayziy, Cho‘lga bahor keldi"
@@ -33245,7 +33245,7 @@
     "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "Yozmoq III 1 fl. ort. n. Aqldan yozdirmoq. To‘g‘ri yo‘ldan yozdirmoq.",
+        "definition": "Yozmoq III 1 fe’lining orttirma nisbati Aqldan yozdirmoq. To‘g‘ri yo‘ldan yozdirmoq.",
         "examples": []
       }
     ],
@@ -42326,7 +42326,7 @@
     "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "Yuqmoq fe’l ort. n. Ozoda kishi egniga gard yuqtirmaydi. Kasallik yuqtirib olmoq.",
+        "definition": "Yuqmoq fe’lining orttirma nisbati Ozoda kishi egniga gard yuqtirmaydi. Kasallik yuqtirib olmoq.",
         "examples": [
           {
             "text": "[Muattar:] Voy, voy… Qorakuyani qaerdan yuqtirding?N. Safarov, Sharq tongi. Sirtiga suv yuqtirmaslik q. sirt",
@@ -43507,10 +43507,10 @@
   },
   {
     "word": "yurgizilmoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "Yurgizmoq fe’l majh. n. Mashina arang yurgizildi. Dinga qarshi tashviqot yurgizildi.",
+        "definition": "Yurgizmoq fe’lining majhul nisbati Mashina arang yurgizildi. Dinga qarshi tashviqot yurgizildi.",
         "examples": []
       }
     ],
@@ -43889,10 +43889,10 @@
   },
   {
     "word": "yuritilmoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "Yuritmoq fe’l majh. n. Mashina bugun yuritiladimi ?",
+        "definition": "Yuritmoq fe’lining majhul nisbati Mashina bugun yuritiladimi ?",
         "examples": [
           {
             "text": "Bu to‘g‘rida yuritilgan fikr, o‘qilgan maqolalar uning [Elmurodning] ko‘zini yanada kattaroq ochib, mulohazasini chuqurlashtirdi. P. Tursun, O‘qituvchi. 2 …deb aytilmoq yoki atalmoq. Predmetni bildiruvchi so‘zlar ot deb yuritiladi",
@@ -44571,10 +44571,10 @@
   },
   {
     "word": "yutishmoq i",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "Yutmoq I fe’l birg. n. Bemorlar ikkitadan dori yutishdi.",
+        "definition": "Yutmoq I fe’lining birgalik nisbati Bemorlar ikkitadan dori yutishdi.",
         "examples": [
           {
             "text": "G‘ulomjonlar u yerga etib borguncha qing‘irqiyshiq ko‘chalarda… rosa tuzu tuproq yutishdi. M. Ismoiliy, Farg‘ona t. o",
@@ -44587,10 +44587,10 @@
   },
   {
     "word": "yutishmoq ii",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "Yutmoq fe’l birg. n. Bu galgi o‘yinda farg‘onalik qizlar yutishdi.",
+        "definition": "Yutmoq fe’lining birgalik nisbati Bu galgi o‘yinda farg‘onalik qizlar yutishdi.",
         "examples": []
       }
     ],
@@ -44852,10 +44852,10 @@
   },
   {
     "word": "yutqizmoq i",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "Yutmoq I fe’l ort. n. Bola shu ovqatni ham xarxashasiz yutqizmadi.",
+        "definition": "Yutmoq I fe’lining orttirma nisbati Bola shu ovqatni ham xarxashasiz yutqizmadi.",
         "examples": []
       }
     ],
@@ -44863,10 +44863,10 @@
   },
   {
     "word": "yutqizmoq ii",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "Yutmoq II fe’l ort. n. Gapimga kirsang, yutqizmaysan. Chempion shaxmatda olti partiyani yutqizib qo‘ydi. Futbolchilarimiz bu gal ham yutqizmadilar. Oshiq o‘ynab, bor-yo‘g‘ini yutqizib qo‘yibdi. Jahlni kechiktirgan yutar, ishni kechiktirgan yutqizar. Maqol.",
+        "definition": "Yutmoq II fe’lining orttirma nisbati Gapimga kirsang, yutqizmaysan. Chempion shaxmatda olti partiyani yutqizib qo‘ydi. Futbolchilarimiz bu gal ham yutqizmadilar. Oshiq o‘ynab, bor-yo‘g‘ini yutqizib qo‘yibdi. Jahlni kechiktirgan yutar, ishni kechiktirgan yutqizar. Maqol.",
         "examples": [
           {
             "text": "To‘kilgan shonalarni to‘latib olmasak, yutqizib qo‘yamiz. I. Rahim, Chin muhabbat. yutqinmoq ayn. yutinmoq. Yutqinib olgan o‘pishlarning yo‘qotdim salmog‘in. G‘. G‘ulom",

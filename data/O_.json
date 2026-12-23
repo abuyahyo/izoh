@@ -134,7 +134,7 @@
     "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "O‘dag‘aylamoq fe’l o‘zl. n. ayn. o‘dag‘aylamoq.",
+        "definition": "O‘dag‘aylamoq fe’lining o‘zlik nisbati ayn. o‘dag‘aylamoq.",
         "examples": []
       }
     ],
@@ -846,10 +846,10 @@
   },
   {
     "word": "o'pirilmoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "O‘pirmoq fe’l o‘zl.",
+        "definition": "O‘pirmoq fe’lining o‘zlik nisbati",
         "examples": [
           "va majh. n. Qish, to‘xtamay qor yog‘adi. Qadam bosgan eringiz o‘radek o‘pirilib qoladi. Oydin, Suhbati jonon. Chopib ketyapman-u, bir mahal oyog‘imning tagi gup etib o‘pirilib tushsa bo‘ladimi?! — E. Raimov, Ajab qishloq"
         ]

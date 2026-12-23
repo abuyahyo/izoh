@@ -30127,7 +30127,7 @@
     "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "1. fe’l oʻzl. va majh.n Mixlamoq.",
+        "definition": "1. fe’lining o‘zlik nisbati va majh.n Mixlamoq.",
         "examples": [
           {
             "text": "Mixlangan qopqoq.",
@@ -47006,7 +47006,7 @@
     "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "1. fe’l birg. n Mushtlamoq.",
+        "definition": "1. fe’lining birgalik nisbati Mushtlamoq.",
         "examples": [
           {
             "text": "Xamir mushtlash.",
@@ -47060,10 +47060,10 @@
   },
   {
     "word": "mushtlashmoq i",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "Mushtlamoq 2 fl. birg. n.",
+        "definition": "Mushtlamoq 2 fe’lining birgalik nisbati",
         "examples": []
       }
     ],

@@ -4014,10 +4014,10 @@
   },
   {
     "word": "iig'ilmoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "Iig‘moq fe’l o‘zl. va majh. n. O‘quvchilar yig‘ildi. Pul yig‘ildi.",
+        "definition": "Iig‘moq fe’lining o‘zlik nisbati va majh. n. O‘quvchilar yig‘ildi. Pul yig‘ildi.",
         "examples": [
           {
             "text": "To‘xta xola ko‘rpasi yig‘ilmagan so‘riga dasturxon yozib, qumg‘onda choy keltirdi. I. Rahim, Chin muhabbat",
@@ -25108,7 +25108,7 @@
         "examples": []
       },
       {
-        "definition": "Isimoq 2 fl. ort.",
+        "definition": "Isimoq 2 fe’lining orttirma nisbati",
         "examples": [
           "n. -Men qo‘rqamanki, — dedi u [Hamdamforma], — Buxoroning asl shoyisidan tikilgan hilpillama ko‘ylaklar… amirkoni botinkalar sening ko‘nglingni unga isitgan bo‘lmasin — S. Ayniy, Kullar Mana man asl duoxon… Isitib, sovitib qo‘yaman. Hamza, Kuzg‘unlar."
         ]
@@ -27028,10 +27028,10 @@
   },
   {
     "word": "istalmoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "Istamoq fe’l majh. n. Istalgan natijaga erishildi.",
+        "definition": "Istamoq fe’lining majhul nisbati Istalgan natijaga erishildi.",
         "examples": []
       }
     ],
@@ -30257,7 +30257,7 @@
     "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "Ivimoq I fe’l ort. n. Oshga no‘xatni ivitib solmoq.",
+        "definition": "Ivimoq I fe’lining orttirma nisbati Oshga no‘xatni ivitib solmoq.",
         "examples": [
           {
             "text": "Ular… tilxatlarni cho‘ntaklaridan chiqarib ko‘rsatdilar. Ulardan biri dedi: Biz bu tilxatlarni ueutib ichamizmi? S. Ayniy, Qullar",
@@ -30273,7 +30273,7 @@
     "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "Ivimoq II fe’l ort. n. Qatiq ivitmoq.",
+        "definition": "Ivimoq II fe’lining orttirma nisbati Qatiq ivitmoq.",
         "examples": []
       }
     ],

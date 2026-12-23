@@ -7041,10 +7041,10 @@
   },
   {
     "word": "parlanmoq i",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "Parlamoq fe’l majh. n.",
+        "definition": "Parlamoq fe’lining majhul nisbati",
         "examples": []
       }
     ],
@@ -17171,10 +17171,10 @@
   },
   {
     "word": "pichirlashmoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "Pichirlamoq fe’l birg.",
+        "definition": "Pichirlamoq fe’lining birgalik nisbati",
         "examples": [
           "n. Shu gapdan keyin kampir Inobatga uncha ro‘yxush bermay qo‘ydi. Ammo olti ovsin har kuni pichirlashib, nimanidir maslahat qilishardi — S. Ahmad, Saylanma",
           "Ozodaxon cholg‘uchilar bilan yangi aytiladigan qo‘shiq haqida pichirlashib turgan edi — N. Aminov, Qahqaha"
@@ -20786,10 +20786,10 @@
   },
   {
     "word": "pishilmoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "Pishmoq II fe’l majh.",
+        "definition": "Pishmoq II fe’lining majhul nisbati",
         "examples": [
           "n., ivimoq. Tabiat chindan ham bevaqt yo‘lga chiqqan bu yo‘lovchini suvga pishilgan naprandadek jabrlagan edi — P. Tursun, O‘qituvchi"
         ]
@@ -21105,7 +21105,7 @@
     "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "Pishmoq 1-5, 8-9 fl. ort. n. Oshni pishirmoq. Masalani pishirmoq.",
+        "definition": "Pishmoq 1-5, 8-9 fe’lining orttirma nisbati Oshni pishirmoq. Masalani pishirmoq.",
         "examples": [
           {
             "text": "U qayroq bug‘doy unidan yog‘li namup, somsa yopdi, qatlamalar pishirdi. I. Rahim, Chin muhabbat. Gapni avval Murodova bilan nushirib qo‘ygan ekansan-ku, nega menga ilgariroq aytmading. I. Rahim, Ixlos. Hoeeom pishirish ayniqsa qiyin.",
@@ -23007,10 +23007,10 @@
   },
   {
     "word": "piypalanmoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "Piypalamoq fe’l majh.",
+        "definition": "Piypalamoq fe’lining majhul nisbati",
         "examples": [
           "n. Hali vaqt ko‘p, tiqilinchda piypalanib nima qilaman, deb yarim yo‘lda gpushib qoldimda, nanupoc tutatib, sekin piyoda keta boshladim — U. Nazarov, Birinchi uchrashuv"
         ]
@@ -26960,7 +26960,7 @@
     "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "Poklamoq fe’l o‘zl. va majh. n. Gunohlardan poklanmoq.",
+        "definition": "Poklamoq fe’lining o‘zlik nisbati va majh. n. Gunohlardan poklanmoq.",
         "examples": [
           {
             "text": "…Biz iqtisodiy yo‘nalish, iqtisodiy rivojlanishning ma’naviy o‘nglanish, ma’naviy poklanish, ma’naviy yuksalish harakatlari bilan uyg‘un bo‘lishini istaymiz.",
