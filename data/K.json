@@ -59407,8 +59407,13 @@
     "part_of_speech": "ot",
     "meanings": [
       {
-        "definition": "Lochinsimonlar oilasiga mansub yirtqich qush. Don o‘g‘risi — yumronqoziqning shu qadar ding qulog‘i ham uni o‘tkir ko‘z kuykaning hujumidan saqlab qololmagan. Yo. Shukurov, Birinchi parvoz.",
-        "examples": []
+        "definition": "Lochinsimonlar oilasiga mansub yirtqich qush.",
+        "examples": [
+          {
+            "text": "Don o‘g‘risi — yumronqoziqning shu qadar ding qulog‘i ham uni o‘tkir ko‘z kuykaning hujumidan saqlab qololmagan.",
+            "source": "Yo. Shukurov, Birinchi parvoz"
+          }
+        ]
       }
     ],
     "idioms": []
