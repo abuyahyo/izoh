@@ -26477,11 +26477,20 @@
   },
   {
     "word": "chotmoq",
-    "part_of_speech": "",
+    "part_of_speech": "fe’l",
     "meanings": [
       {
-        "definition": "folklor Urmoq, savalamoq. Achchiqlansam, otga qamchi chotarman… «Alpomish». G‘ayrat qilib bu bekzot «Chuh», deb qamchini chotdi. «Intizor». choch so‘zlashuv tilida Soch, zulf. Turqi yaxshi bolam, sendan so‘rayman, Chochi uzun qizim, qayda borasan? «Erali va Sherali». chochvoq c.m. Sochbog‘. Xotinining kuchi yo‘q, Chochvog‘ining uchi yo‘q. «Qo‘shiqpar». Chochvoq o‘t Poyasi sutli yovvoyi o‘simlik.",
-        "examples": []
+        "definition": "folklor Urmoq, savalamoq.",
+        "examples": [
+          {
+            "text": "Achchiqlansam, otga qamchi chotarman...",
+            "source": "Alpomish"
+          },
+          {
+            "text": "G‘ayrat qilib bu bekzot «Chuh», deb qamchini chotdi.",
+            "source": "Intizor"
+          }
+        ]
       }
     ],
     "idioms": []
