@@ -517,8 +517,11 @@ async function resolveInlineXref(rec, view) {
     if (visited.has(exact.toLowerCase())) break;
     visited.add(exact.toLowerCase());
     let found = await findWord(exact);
-    if (!found && /moq$/i.test(curRaw)) {
-      found = await findWord(curRaw.replace(/moq$/i, ''));
+    if ((!found || !Array.isArray(found.meanings) || !found.meanings.length) && /moq$/i.test(curRaw)) {
+      const stemFound = await findWord(curRaw.replace(/moq$/i, ''));
+      if (stemFound && Array.isArray(stemFound.meanings) && stemFound.meanings.length) {
+        found = stemFound;
+      }
     }
     if (!found || !Array.isArray(found.meanings) || !found.meanings.length) break;
     targetRec = found;
