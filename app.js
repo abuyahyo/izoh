@@ -377,7 +377,7 @@ function renderWord(rec) {
     return `<div class="meaning">
       ${multi ? `<span class="meaning-num">${i + 1}</span>` : ''}
       <div class="meaning-body">
-        <p class="meaning-def">${marker ? `<span class="marker">${esc(toScript((m => m === 'aynan' ? "Ma’nosi shu so‘z bilan bir xil: " : m === 'q.' ? "Qarang: " : marker)(marker.trim().toLowerCase())))}</span>` : ''}${formatDefBody(marker, rest)}</p>
+        <p class="meaning-def">${marker ? `<span class="marker">${esc(toScript((m => m === 'aynan' ? "Ma’nosi shu so‘z bilan bir xil:" : m === 'q.' ? "Qarang:" : marker.trim())(marker.trim().toLowerCase())))}</span> ` : ''}${formatDefBody(marker, rest)}</p>
         ${fmtExamples(m.examples)}
       </div>
     </div>`;
