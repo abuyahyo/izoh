@@ -497,6 +497,7 @@ async function resolveInlineXref(rec, view) {
       if (om) targetRaw = om[1];
     }
   }
+  targetRaw = targetRaw.replace(/\s+\d+(?:[-–]\d+)?$/, '').trim();
   if (!targetRaw) return;
 
   const article = view.querySelector('.word-page');
