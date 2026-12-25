@@ -485,9 +485,14 @@ async function resolveInlineXref(rec, view) {
   const def = (meanings[0].definition || '').replace(/^\s*\d+\.\s*/, '');
   const { marker, rest } = splitDefMarker(def);
   const mk = (marker || '').trim().toLowerCase();
-  if (!/(?:^|[\s,])(?:aynan|q\.)$/i.test(mk)) return;
-
-  const targetRaw = (rest || '').split(/[;,]/)[0].replace(/[.?!]+$/, '').trim();
+  let targetRaw = '';
+  if (/(?:^|[\s,])(?:aynan|q\.)$/i.test(mk)) {
+    targetRaw = (rest || '').split(/[;,]/)[0].replace(/[.?!]+$/, '').trim();
+  } else {
+    const fm = def.match(/^([A-Za-z‘’'ʻʼ\-]+)\s+fe[‘’'ʻʼ]lining\b/i);
+    if (fm) targetRaw = fm[1];
+  }
+  if (!targetRaw) return;
   if (!targetRaw) return;
 
   const article = view.querySelector('.word-page');
