@@ -1292,3 +1292,21 @@ a.tag-word:hover,
 }
 
 a.tags-back { color: var(--accent) !important; text-decoration: none !important; }
+
+.xref-resolved {
+  margin-top: 1.15rem;
+  padding-top: 1rem;
+  border-top: 1px dashed var(--border);
+}
+.xref-resolved-head {
+  margin-bottom: 0.45rem;
+  font-weight: 700;
+  font-size: 1rem;
+}
+.xref-resolved-pos {
+  font-weight: 400;
+  font-style: italic;
+  font-size: 0.85em;
+  color: var(--muted);
+  margin-left: 0.35rem;
+}

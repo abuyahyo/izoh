@@ -471,6 +471,76 @@ function renderWord(rec) {
 }
 
 
+
+async function resolveInlineXref(rec, view) {
+  const meanings = rec && rec.meanings;
+  if (!Array.isArray(meanings) || meanings.length !== 1) return;
+  const def = (meanings[0].definition || '').replace(/^\s*\d+\.\s*/, '');
+  const { marker, rest } = splitDefMarker(def);
+  const mk = (marker || '').trim().toLowerCase();
+  if (mk !== 'aynan' && mk !== 'q.') return;
+
+  const targetRaw = (rest || '').split(/[;,]/)[0].replace(/[.?!]+$/, '').trim();
+  if (!targetRaw) return;
+
+  const article = view.querySelector('.word-page');
+  if (!article) return;
+  article.dataset.word = rec.word;
+
+  const visited = new Set([rec.word.toLowerCase()]);
+  let curRaw = targetRaw;
+  let targetRec = null;
+
+  for (let depth = 0; depth < 3; depth++) {
+    const exact = lookupExactWord(curRaw) || curRaw;
+    if (visited.has(exact.toLowerCase())) break;
+    visited.add(exact.toLowerCase());
+    const found = await findWord(exact);
+    if (!found || !Array.isArray(found.meanings) || !found.meanings.length) break;
+    targetRec = found;
+    if (found.meanings.length === 1) {
+      const d2 = (found.meanings[0].definition || '').replace(/^\s*\d+\.\s*/, '');
+      const sp2 = splitDefMarker(d2);
+      const mk2 = (sp2.marker || '').trim().toLowerCase();
+      if (mk2 === 'aynan' || mk2 === 'q.') {
+        const nextRaw = (sp2.rest || '').split(/[;,]/)[0].replace(/[.?!]+$/, '').trim();
+        if (nextRaw) { curRaw = nextRaw; continue; }
+      }
+    }
+    break;
+  }
+
+  if (!targetRec) return;
+  if (!view.contains(article) || article.dataset.word !== rec.word) return;
+
+  const tPos = targetRec.part_of_speech ? toScript(targetRec.part_of_speech) : '';
+  const tMeanings = targetRec.meanings || [];
+  const tMulti = tMeanings.length > 1;
+  const fmtEx = (list) => {
+    if (!Array.isArray(list) || !list.length) return '';
+    return `<ul class="examples">${list.filter(ex => ex && ex.text).map(ex =>
+      `<li><span class="ex-text">${esc(toScript(ex.text))}</span>${ex.source ? `<span class="ex-source"> — ${esc(toScript(ex.source))}</span>` : ''}</li>`
+    ).join('')}</ul>`;
+  };
+  const bodyHtml = tMeanings.map((m, i) => {
+    const d = (m.definition || '').replace(/^\s*\d+\.\s*/, '');
+    const sp = splitDefMarker(d);
+    const mLabel = sp.marker ? (sp.marker.trim().toLowerCase() === 'aynan' ? "Ma’nosi shu so‘z bilan bir xil: " : sp.marker.trim().toLowerCase() === 'q.' ? "Qarang: " : sp.marker) : '';
+    return `<div class="meaning">
+      ${tMulti ? `<span class="meaning-num">${i + 1}</span>` : ''}
+      <div class="meaning-body">
+        <p class="meaning-def">${mLabel ? `<span class="marker">${esc(toScript(mLabel))}</span>` : ''}${formatDefBody(sp.marker, sp.rest)}</p>
+        ${fmtEx(m.examples)}
+      </div>
+    </div>`;
+  }).join('');
+
+  const box = document.createElement('div');
+  box.className = 'xref-resolved';
+  box.innerHTML = `<div class="xref-resolved-head"><a class="xref-link" href="#/word/${encodeURIComponent(targetRec.word)}">${esc(toScript(targetRec.word))}</a>${tPos ? ` <span class="xref-resolved-pos">${esc(tPos)}</span>` : ''}</div>${bodyHtml}`;
+  article.appendChild(box);
+}
+
 // === Tags / Categories Browser ===
 let TAGS_INDEX = null;
 const TAG_PAGE_SIZE = 100;
@@ -647,6 +717,7 @@ async function route() {
         return;
       }
       view.innerHTML = renderWord(rec);
+      resolveInlineXref(rec, view);
       document.title = `${rec.word} — Izoh`;
       window.scrollTo(0, 0);
       return;
