@@ -490,7 +490,12 @@ async function resolveInlineXref(rec, view) {
     targetRaw = (rest || '').split(/[;,]/)[0].replace(/[.?!]+$/, '').trim();
   } else {
     const fm = def.match(/^([A-Za-z‘’'ʻʼ\-]+)\s+fe[‘’'ʻʼ]lining\b/i);
-    if (fm) targetRaw = fm[1];
+    if (fm) {
+      targetRaw = fm[1];
+    } else {
+      const om = def.match(/^([A-Za-z‘’'ʻʼ\-]{3,}?)(?:ga|ka|qa)\s+oid\b/i);
+      if (om) targetRaw = om[1];
+    }
   }
   if (!targetRaw) return;
   if (!targetRaw) return;
