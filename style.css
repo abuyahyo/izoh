@@ -1366,3 +1366,21 @@ a.tags-back { color: var(--accent) !important; text-decoration: none !important;
   font-size: 0.9em;
   opacity: 0.9;
 }
+
+/* === Xref & Meaning Link Harmony === */
+.meaning-def a,
+.xref-resolved-body a {
+  color: var(--accent) !important;
+  text-decoration: none !important;
+  border-bottom: 1px dashed color-mix(in srgb, var(--accent) 55%, transparent);
+  transition: border-color 0.15s;
+}
+.meaning-def a:hover,
+.meaning-def a:active,
+.xref-resolved-body a:hover,
+.xref-resolved-body a:active {
+  border-bottom-style: solid;
+}
+.xref-resolved-body .examples {
+  display: none;
+}

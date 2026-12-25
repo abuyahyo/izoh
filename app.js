@@ -535,6 +535,10 @@ async function resolveInlineXref(rec, view) {
         const nextRaw = (sp2.rest || '').split(/[;,]/)[0].replace(/[.?!]+$/, '').trim();
         if (nextRaw) { curRaw = nextRaw; continue; }
       }
+      const fm2 = d2.match(/^([A-Za-z‘’'ʻʼ\-]+)\s+fe[‘’'ʻʼ]lining\b/i);
+      if (fm2) { curRaw = fm2[1]; continue; }
+      const om2 = d2.match(/^([A-Za-z‘’'ʻʼ\-]{3,}?)(?:ga|ka|qa)\s+oid\b/i);
+      if (om2) { curRaw = om2[1]; continue; }
     }
     break;
   }
