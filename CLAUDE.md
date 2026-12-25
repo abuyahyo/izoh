@@ -10,7 +10,7 @@ C:\izoh\
 ├── style.css           # mobile-first stillar
 ├── app.js              # router + search + render
 ├── data/               # bo'lingan ma'lumotlar (build natijasi)
-│   ├── index.json      # 48,465 so'z ro'yxati (autocomplete uchun, 550 KB)
+│   ├── index.json      # 48,464 so'z ro'yxati (autocomplete uchun, 550 KB)
 │   ├── letters.json    # harflar manifesti
 │   └── <LETTER>.json   # har bir harf bo'yicha to'liq yozuvlar (28 fayl)
 ├── build/
