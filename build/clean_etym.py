@@ -38,7 +38,6 @@ ABBR_RE = re.compile(
     r'(?<![A-Za-zÀ-ÿ‘’\'\u0600-\u06FF])('
     + '|'.join(sorted(LANG_MAP.keys(), key=len, reverse=True))
     + r')\s*[\.•]\s*',
-    re.IGNORECASE,
 )
 FULL_LANG_DOT_RE = re.compile(
     r'\b(' + '|'.join(sorted(FULL_LANGS, key=len, reverse=True)) + r')\.\s*',
@@ -107,7 +106,7 @@ def main():
     checked = []
 
     for p in sorted(DATA_DIR.glob("*.json")):
-        if p.stem in ("index", "letters"):
+        if p.stem in ("index", "letters", "tags_index"):
             continue
         recs = json.loads(p.read_text(encoding="utf-8"))
         file_changed = False
