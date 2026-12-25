@@ -341,8 +341,15 @@ function renderNotFound(word) {
   `;
 }
 
+function normUzLat(s) {
+  if (!s) return '';
+  return String(s)
+    .replace(/([ogOG])['ʻʼ’]/g, '$1\u2018')
+    .replace(/([A-Za-z])['ʼ]([A-Za-z])/g, '$1\u2019$2');
+}
+
 function toScript(s) {
-  return SCRIPT === 'kiril' ? latToCyr(s) : s;
+  return SCRIPT === 'kiril' ? latToCyr(s) : normUzLat(s);
 }
 
 function fmtHeadwordHtml(word) {
