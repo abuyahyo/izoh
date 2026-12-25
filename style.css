@@ -1293,20 +1293,76 @@ a.tag-word:hover,
 
 a.tags-back { color: var(--accent) !important; text-decoration: none !important; }
 
+.meaning.xref-source-line .meaning-def {
+  color: var(--muted);
+  font-size: 0.94em;
+}
 .xref-resolved {
-  margin-top: 1.15rem;
-  padding-top: 1rem;
-  border-top: 1px dashed var(--border);
+  margin: 0.85rem 0 0.25rem;
+  background: var(--bg);
+  border: 1px solid var(--rule);
+  border-left: 3px solid var(--accent);
+  border-radius: 10px;
+  overflow: hidden;
 }
 .xref-resolved-head {
-  margin-bottom: 0.45rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.6rem 0.95rem;
+  background: var(--surface);
+  border-bottom: 1px solid var(--rule);
+  text-decoration: none;
+  color: var(--ink);
+  transition: opacity 0.15s ease;
+}
+.xref-resolved-head:hover,
+.xref-resolved-head:active {
+  opacity: 0.8;
+}
+.xref-head-left {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem;
+  font-size: 0.88em;
+}
+.xref-arrow-in {
+  color: var(--muted);
+  font-size: 0.95em;
+}
+.xref-trail {
+  color: var(--muted);
+  font-size: 0.9em;
+}
+.xref-head-word {
+  color: var(--accent);
   font-weight: 700;
-  font-size: 1rem;
+  font-size: 1.05em;
 }
 .xref-resolved-pos {
   font-weight: 400;
   font-style: italic;
-  font-size: 0.85em;
+  font-size: 0.88em;
   color: var(--muted);
-  margin-left: 0.35rem;
+  margin-left: 0.15rem;
+}
+.xref-head-go {
+  color: var(--accent);
+  font-size: 1em;
+  flex-shrink: 0;
+}
+.xref-resolved-body {
+  padding: 0.85rem 0.95rem 0.75rem;
+}
+.xref-resolved-body .meaning {
+  margin-bottom: 0.65rem;
+}
+.xref-resolved-body .meaning:last-child {
+  margin-bottom: 0;
+}
+.xref-resolved-body .examples {
+  font-size: 0.9em;
+  opacity: 0.9;
 }

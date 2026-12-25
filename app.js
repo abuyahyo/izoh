@@ -498,13 +498,13 @@ async function resolveInlineXref(rec, view) {
     }
   }
   if (!targetRaw) return;
-  if (!targetRaw) return;
 
   const article = view.querySelector('.word-page');
   if (!article) return;
   article.dataset.word = rec.word;
 
   const visited = new Set([rec.word.toLowerCase()]);
+  const chain = [];
   let curRaw = targetRaw;
   let targetRec = null;
 
@@ -522,6 +522,7 @@ async function resolveInlineXref(rec, view) {
     }
     if (!found || !Array.isArray(found.meanings) || !found.meanings.length) break;
     targetRec = found;
+    chain.push(found.word);
     if (found.meanings.length === 1) {
       const d2 = (found.meanings[0].definition || '').replace(/^\s*\d+\.\s*/, '');
       const sp2 = splitDefMarker(d2);
@@ -536,6 +537,9 @@ async function resolveInlineXref(rec, view) {
 
   if (!targetRec) return;
   if (!view.contains(article) || article.dataset.word !== rec.word) return;
+
+  const firstMeaning = article.querySelector('.meaning');
+  if (firstMeaning) firstMeaning.classList.add('xref-source-line');
 
   const tPos = targetRec.part_of_speech ? toScript(targetRec.part_of_speech) : '';
   const tMeanings = targetRec.meanings || [];
@@ -559,10 +563,14 @@ async function resolveInlineXref(rec, view) {
     </div>`;
   }).join('');
 
+  const trailHtml = chain.length > 1
+    ? `<span class="xref-trail">${chain.slice(0, -1).map(w => esc(toScript(w))).join(' → ')} → </span>`
+    : `<span class="xref-trail">${esc(toScript('Asosiy so‘z:'))} </span>`;
+
   const box = document.createElement('div');
   box.className = 'xref-resolved';
-  box.innerHTML = `<div class="xref-resolved-head"><a class="xref-link" href="#/word/${encodeURIComponent(targetRec.word)}">${esc(toScript(targetRec.word))}</a>${tPos ? ` <span class="xref-resolved-pos">${esc(tPos)}</span>` : ''}</div>${bodyHtml}`;
-  const firstMeaning = article.querySelector('.meaning');
+  box.innerHTML = `<a class="xref-resolved-head" href="#/word/${encodeURIComponent(targetRec.word)}"><span class="xref-head-left"><span class="xref-arrow-in">↳</span> ${trailHtml}<span class="xref-head-word">${esc(toScript(targetRec.word))}</span>${tPos ? ` <span class="xref-resolved-pos">${esc(tPos)}</span>` : ''}</span><span class="xref-head-go" aria-hidden="true">→</span></a><div class="xref-resolved-body">${bodyHtml}</div>`;
+
   if (firstMeaning && firstMeaning.nextSibling) {
     article.insertBefore(box, firstMeaning.nextSibling);
   } else {
