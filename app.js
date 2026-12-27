@@ -383,7 +383,7 @@ function renderWord(rec) {
     return `<div class="meaning">
       ${multi ? `<span class="meaning-num">${i + 1}</span>` : ''}
       <div class="meaning-body">
-        <p class="meaning-def">${marker ? `<span class="marker">${esc(toScript((m => ['aynan', 'ay.', 'q.', 'qar.'].includes(m) ? "Qarang:" : marker.trim())(marker.trim().toLowerCase())))}</span> ` : ''}${formatDefBody(marker, rest)}</p>
+        <p class="meaning-def">${marker ? `<span class="marker">${esc(toScript(marker.trim().replace(/(^|\s)(?:aynan|ay\.|q\.|qar\.)$/i, '$1Qarang:')))}</span> ` : ''}${formatDefBody(marker, rest)}</p>
         ${fmtExamples(m.examples)}
       </div>
     </div>`;
@@ -398,7 +398,7 @@ function renderWord(rec) {
           const idDef = (id.definition || '').trim();
           const { marker: idM, rest: idRest } = idDef ? splitDefMarker(idDef) : { marker: '', rest: '' };
           return `<div class="idiom">
-            <p class="idiom-def"><b>${esc(toScript(id.phrase || ''))}</b>${idDef ? ` — ${idM ? `<span class="marker">${esc(toScript((m => ['aynan', 'ay.', 'q.', 'qar.'].includes(m) ? "Qarang: " : idM.trimEnd() + ' ')(idM.trim().toLowerCase())))}</span>` : ''}${formatDefBody(idM, idRest)}` : ''}</p>
+            <p class="idiom-def"><b>${esc(toScript(id.phrase || ''))}</b>${idDef ? ` — ${idM ? `<span class="marker">${esc(toScript(idM.trimEnd().replace(/(^|\s)(?:aynan|ay\.|q\.|qar\.)$/i, '$1Qarang:') + ' ' ))}</span>` : ''}${formatDefBody(idM, idRest)}` : ''}</p>
             ${fmtExamples(id.examples)}
           </div>`;
         }).join('')}
@@ -567,7 +567,7 @@ async function resolveInlineXref(rec, view) {
   const bodyHtml = tMeanings.map((m, i) => {
     const d = (m.definition || '').replace(/^\s*\d+\.\s*/, '');
     const sp = splitDefMarker(d);
-    const mLabel = sp.marker ? (['aynan', 'ay.', 'q.', 'qar.'].includes(sp.marker.trim().toLowerCase()) ? "Qarang: " : sp.marker) : '';
+    const mLabel = sp.marker ? sp.marker.trimEnd().replace(/(^|\s)(?:aynan|ay\.|q\.|qar\.)$/i, '$1Qarang:') + ' ' : '';
     return `<div class="meaning">
       ${tMulti ? `<span class="meaning-num">${i + 1}</span>` : ''}
       <div class="meaning-body">
