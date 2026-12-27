@@ -352,7 +352,12 @@ function normUzLat(s) {
 function toScript(s) {
   if (SCRIPT !== 'kiril') return normUzLat(s);
   const romans = [];
-  const masked = String(s ?? '').replace(/(^|[\s(\[])(I{1,3}|IV|V)(?=[\s.,;:)\]]|$)/g, (_, pre, r) => {
+  const masked = String(s ?? '')
+    .replace(/(^|[\s,(\[])([A-Z][a-z]?)(?=\s*[—–-]\s*[a-z‘’'ʻ`ʼ]+\s+element)/g, (_, pre, sym) => {
+      romans.push(sym);
+      return `${pre}\uE000${romans.length - 1}\uE001`;
+    })
+    .replace(/(^|[\s(\[])(I{1,3}|IV|V)(?=[\s.,;:)\]]|$)/g, (_, pre, r) => {
     romans.push(r);
     return `${pre}\uE000${romans.length - 1}\uE001`;
   });
