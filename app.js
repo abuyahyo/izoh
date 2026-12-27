@@ -739,21 +739,54 @@ async function route() {
         view.innerHTML = renderTagsPage(data);
         return;
       }
-      view.innerHTML = `<div class="tags-page">
-        <div class="tags-head">
+      const capTag = (s) => s ? s.charAt(0).toUpperCase() + s.slice(1) : s;
+      const getLetter = (w) => {
+        const t = toScript(String(w || '').trim());
+        return t ? t.charAt(0).toUpperCase() : '';
+      };
+      const letters = [...new Set(words.map(getLetter).filter(Boolean))].sort((a, b) => a.localeCompare(b));
+      let activeLetter = '';
+      const alphaHtml = letters.length > 1
+        ? `<div class="tag-alpha" id="tag-alpha" role="navigation" aria-label="${esc(tagTx("Alifbo bo‘yicha"))}">
+            <button type="button" class="tag-alpha-btn is-active" data-letter="">${esc(tagTx("Hammasi"))}</button>
+            ${letters.map(l => `<button type="button" class="tag-alpha-btn" data-letter="${esc(l)}">${esc(l)}</button>`).join('')}
+          </div>`
+        : '';
+      view.innerHTML = `<div class="tags-page tag-detail-page">
+        <div class="tags-head tag-detail-head">
           <a class="tags-back" href="#/tags">${esc(tagTx("← Barcha bo‘limlar"))}</a>
-          <h1 class="tags-title">${esc(tagTx(tag))}</h1>
-          <p class="tags-sub" id="tag-count"></p>
+          <div class="tag-title-row">
+            <h1 class="tags-title">${esc(capTag(tagTx(tag)))}</h1>
+            <span class="tags-sub tag-inline-count" id="tag-count"></span>
+          </div>
         </div>
-        <input id="tag-filter" class="tag-filter" type="search" placeholder="${esc(tagTx("Shu bo‘limda qidirish…"))}" autocomplete="off">
-        <div class="tag-words" id="tag-words"></div>
+        <div class="tag-controls">
+          <input id="tag-filter" class="tag-filter tag-filter-compact" type="search" placeholder="${esc(tagTx("Bo‘limda filtrlash…"))}" autocomplete="off">
+          ${alphaHtml}
+        </div>
+        <div class="tag-words tag-words-index" id="tag-words"></div>
         <div id="tag-sentinel" style="height:1px"></div>
       </div>`;
-      document.title = `${tagTx(tag)} — Izoh`;
-      mountTagFeed(words, '');
+      document.title = `${capTag(tagTx(tag))} — Izoh`;
       const input = document.getElementById('tag-filter');
-      if (input) {
-        input.addEventListener('input', () => mountTagFeed(words, input.value));
+      const applyFilter = () => {
+        const subset = activeLetter ? words.filter(w => getLetter(w) === activeLetter) : words;
+        mountTagFeed(subset, input ? input.value : '');
+      };
+      applyFilter();
+      if (input) input.addEventListener('input', applyFilter);
+      const alphaEl = document.getElementById('tag-alpha');
+      if (alphaEl) {
+        alphaEl.addEventListener('click', (ev) => {
+          const btn = ev.target.closest('.tag-alpha-btn');
+          if (!btn) return;
+          const next = btn.dataset.letter || '';
+          activeLetter = (next && next === activeLetter) ? '' : next;
+          alphaEl.querySelectorAll('.tag-alpha-btn').forEach(b => {
+            b.classList.toggle('is-active', (b.dataset.letter || '') === activeLetter);
+          });
+          applyFilter();
+        });
       }
       window.scrollTo(0, 0);
       return;
