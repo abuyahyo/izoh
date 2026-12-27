@@ -10,7 +10,7 @@ GROUPS = {
     "uslubiy": [
         "sheva", "eskirgan", "kitobiy", "so‘zlashuv tilida",
         "bolalar nutqida", "kam qo‘llanadi", "ko‘chma", "folklor",
-        "poetik", "maxsus", "aynan", "salbiy", "so‘kish", "yuqori uslub",
+        "poetik", "maxsus", "salbiy", "so‘kish", "yuqori uslub",
     ],
     "soha": [
         "botanika", "tibbiyot", "huquqshunoslik", "tarixiy", "etnografiya",
