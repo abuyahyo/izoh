@@ -567,11 +567,11 @@ async function resolveInlineXref(rec, view) {
   const bodyHtml = tMeanings.map((m, i) => {
     const d = (m.definition || '').replace(/^\s*\d+\.\s*/, '');
     const sp = splitDefMarker(d);
-    const mLabel = sp.marker ? sp.marker.trimEnd().replace(/(^|\s)(?:aynan|ay\.|q\.|qar\.)$/i, '$1Qarang:') + ' ' : '';
+    const mLabel = sp.marker ? sp.marker.trim().replace(/(^|\s)(?:aynan|ay\.|q\.|qar\.)$/i, '$1Qarang:') : '';
     return `<div class="meaning">
       ${tMulti ? `<span class="meaning-num">${i + 1}</span>` : ''}
       <div class="meaning-body">
-        <p class="meaning-def">${mLabel ? `<span class="marker">${esc(toScript(mLabel))}</span>` : ''}${formatDefBody(sp.marker, sp.rest)}</p>
+        <p class="meaning-def">${mLabel ? `<span class="marker">${esc(toScript(mLabel))}</span> ` : ''}${formatDefBody(sp.marker, sp.rest)}</p>
         ${fmtEx(m.examples)}
       </div>
     </div>`;
