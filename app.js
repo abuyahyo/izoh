@@ -349,7 +349,13 @@ function normUzLat(s) {
 }
 
 function toScript(s) {
-  return SCRIPT === 'kiril' ? latToCyr(s) : normUzLat(s);
+  if (SCRIPT !== 'kiril') return normUzLat(s);
+  const romans = [];
+  const masked = String(s ?? '').replace(/(^|[\s(\[])(I{1,3}|IV|V)(?=[\s.,;:)\]]|$)/g, (_, pre, r) => {
+    romans.push(r);
+    return `${pre}\uE000${romans.length - 1}\uE001`;
+  });
+  return latToCyr(masked).replace(/\uE000(\d+)\uE001/g, (_, i) => romans[+i]);
 }
 
 function fmtHeadwordHtml(word) {
@@ -572,12 +578,12 @@ async function resolveInlineXref(rec, view) {
   }).join('');
 
   const trailHtml = chain.length > 1
-    ? `<span class="xref-trail">${chain.slice(0, -1).map(w => esc(toScript(w))).join(' → ')} → </span>`
+    ? `<span class="xref-trail">${chain.slice(0, -1).map(w => fmtHeadwordHtml(w)).join(' → ')} → </span>`
     : `<span class="xref-trail">${esc(toScript('Asosiy so‘z:'))} </span>`;
 
   const box = document.createElement('div');
   box.className = 'xref-resolved';
-  box.innerHTML = `<a class="xref-resolved-head" href="#/word/${encodeURIComponent(targetRec.word)}"><span class="xref-head-left"><span class="xref-arrow-in">↳</span> ${trailHtml}<span class="xref-head-word">${esc(toScript(targetRec.word))}</span>${tPos ? ` <span class="xref-resolved-pos">${esc(tPos)}</span>` : ''}</span><span class="xref-head-go" aria-hidden="true">→</span></a><div class="xref-resolved-body">${bodyHtml}</div>`;
+  box.innerHTML = `<a class="xref-resolved-head" href="#/word/${encodeURIComponent(targetRec.word)}"><span class="xref-head-left"><span class="xref-arrow-in">↳</span> ${trailHtml}<span class="xref-head-word">${fmtHeadwordHtml(targetRec.word)}</span>${tPos ? ` <span class="xref-resolved-pos">${esc(tPos)}</span>` : ''}</span><span class="xref-head-go" aria-hidden="true">→</span></a><div class="xref-resolved-body">${bodyHtml}</div>`;
 
   if (firstMeaning && firstMeaning.nextSibling) {
     article.insertBefore(box, firstMeaning.nextSibling);
