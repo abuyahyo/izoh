@@ -4,6 +4,8 @@
 
 **[Очиш → abuyahyo.github.io/izoh](https://abuyahyo.github.io/izoh/)**
 
+![Izoh dictionary app home screen](docs/images/preview.png)
+
 ## Имкониятлар
 - **Лотин ва кирилл қидирув** — иккала ёзувда ҳам қидириш ва ўқиш; турли апостроф белгилари (`'`, `‘`, `’`, `ʻ`) автоматик нормаллаштирилади.
 - **Бой луғат мақолалари** — рақамланган маънолар, омонимлар учун юқори индекс (`kustᴵᴵ`), ажратилган соҳа/туркум белгилари (`kitobiy`, `matematika`, `fizika`, `sifat ko‘chma`), алоҳида курсив адабий мисоллар ва манбалар, очилиб-ёпиладиган **Иборалар**, синоним/антонимлар ҳамда арабча RTL матнли этимологиялар.
@@ -42,6 +44,17 @@
     cd izoh
     python3 -m http.server 8000
 
+## Тестлар ва CI
+
+Ҳарфлар бўйича JSON файллар, қидирув индекси ва README’даги сўзлар сони мослигини текшириш:
+
+```bash
+node --check app.js
+node --test tests/data-integrity.test.mjs
+```
+
+GitHub Actions шу текширувларни pull request ва `main`’га push пайтида бажаради.
+
 ## Манбалар
 
 - Асосий манба: `Izohli_Lugat_5jild.pdf` (5 жилдли ўзбек тилининг изоҳли луғати).
@@ -59,6 +72,8 @@ An offline-first single-page web application (PWA) for searching and reading **4
 
 **[Live Demo → abuyahyo.github.io/izoh](https://abuyahyo.github.io/izoh/)**
 
+![Izoh dictionary app home screen](docs/images/preview.png)
+
 ### Key Features
 
 - **Dual-script search & reading** in both Latin and Cyrillic Uzbek with apostrophe normalization (`'`, `‘`, `’`, `ʻ`)
@@ -72,3 +87,10 @@ An offline-first single-page web application (PWA) for searching and reading **4
     git clone https://github.com/abuyahyo/izoh.git
     cd izoh
     python3 -m http.server 8000
+
+### Tests and CI
+```bash
+node --check app.js
+node --test tests/data-integrity.test.mjs
+```
+GitHub Actions runs these checks on pull requests and pushes to `main`.
