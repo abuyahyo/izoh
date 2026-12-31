@@ -479,15 +479,14 @@ function renderWord(rec) {
   const isArabEtym = /arabcha|арабча/i.test(etymRaw);
   const arabWord = String(rec.word || '').replace(/\s+(?:i|ii|iii|iv|v)$/i, '').trim();
   const arabLinkHtml = (isArabEtym && arabWord)
-    ? `<div class="arab-cross-link"><a class="xref-link" href="https://abuyahyo.github.io/arab/#q=${encodeURIComponent(arabWord)}" target="_blank" rel="noopener">${esc(toScript('Arab lug‘atida ko‘rish'))} ↗</a></div>`
+    ? `<div class="arab-cross-link"><a class="xref-link arab-head-link" href="https://abuyahyo.github.io/arab/#q=${encodeURIComponent(arabWord)}" target="_blank" rel="noopener">${esc(toScript('Arabda'))} ↗</a></div>`
     : '';
 
   return `
     <article class="word-page">
-      <h1>${fmtHeadwordHtml(rec.word)}</h1>
+      <div class="word-head-row"><h1>${fmtHeadwordHtml(rec.word)}</h1>${arabLinkHtml}</div>
       ${pos ? `<p class="pos">${esc(pos)}</p>` : ''}
       ${etymHtml}
-      ${arabLinkHtml}
       ${meaningsHtml || ((!idiomsHtml && !synonyms && !antonyms && !etymHtml) ? `<p style="color:var(--muted);">${esc(toScript('Bu so‘z uchun izoh hali kiritilmagan.'))}</p>` : '')}
       ${idiomsHtml}${synonyms ? `<div class="synonyms"><b>${esc(toScript('Sinonimlari:'))}</b> ${synonyms}</div>` : ''}
       ${antonyms ? `<div class="antonyms"><b>${esc(toScript('Antonimlari:'))}</b> ${antonyms}</div>` : ''}
