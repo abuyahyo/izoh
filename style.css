@@ -1493,3 +1493,9 @@ a.tags-back { color: var(--accent) !important; text-decoration: none !important;
 .arab-cross-link{margin:0;font-size:.82rem;white-space:nowrap}
 .arab-head-link{color:var(--accent);opacity:.85;text-decoration:underline;text-underline-offset:3px;border-bottom:0}
 .arab-head-link:hover{opacity:1}
+
+html .word-page h1::after,
+html[data-theme="dark"] .word-page h1::after {
+  display: none;
+  content: none;
+}
