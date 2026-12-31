@@ -1487,3 +1487,6 @@ a.tags-back { color: var(--accent) !important; text-decoration: none !important;
   background: color-mix(in srgb, var(--accent) 10%, var(--surface));
   color: var(--accent);
 }
+
+.arab-cross-link{margin:6px 0 12px;font-size:.9rem}
+.arab-cross-link a{text-decoration:none}
