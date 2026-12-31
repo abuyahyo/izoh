@@ -988,7 +988,7 @@ function setupTheme() {
   const mq = window.matchMedia('(prefers-color-scheme: dark)');
   mq.addEventListener('change', e => {
     if (localStorage.getItem('theme') !== 'light' && localStorage.getItem('theme') !== 'dark') {
-      document.documentElement.setAttribute('data-theme', e.matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', 'light');
     }
   });
   btn.addEventListener('click', () => {
