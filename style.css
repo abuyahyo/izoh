@@ -1488,7 +1488,7 @@ a.tags-back { color: var(--accent) !important; text-decoration: none !important;
   color: var(--accent);
 }
 
-.word-head-row{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.word-head-row{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:16px}
 .word-head-row h1{margin:0}
 .arab-cross-link{margin:0;font-size:.82rem;white-space:nowrap}
 .arab-head-link{color:var(--accent);opacity:.85;text-decoration:underline;text-underline-offset:3px;border-bottom:0}

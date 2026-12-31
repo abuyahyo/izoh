@@ -1,3 +1,8 @@
+const ARAB_WORDS = new Set();
+const normArabKey = s => String(s || '').trim().toLowerCase().replace(/[‘’ʻʼ`´]/g, "'").replace(/\s+/g, ' ');
+fetch('data/arab_words.json').then(r => r.ok ? r.json() : []).then(arr => {
+  if (Array.isArray(arr)) arr.forEach(w => ARAB_WORDS.add(w));
+}).catch(() => {});
 // Izoh — O'zbek tilining izohli lug'ati (SPA)
 'use strict';
 
@@ -478,7 +483,7 @@ function renderWord(rec) {
   const antonyms = fmtLinkedList(rec.antonyms);
   const isArabEtym = /arabcha|арабча/i.test(etymRaw);
   const arabWord = String(rec.word || '').replace(/\s+(?:i|ii|iii|iv|v)$/i, '').trim();
-  const arabLinkHtml = (isArabEtym && arabWord)
+  const arabLinkHtml = (isArabEtym && arabWord && ARAB_WORDS.has(normArabKey(arabWord)))
     ? `<div class="arab-cross-link"><a class="xref-link arab-head-link" href="https://abuyahyo.github.io/arab/#q=${encodeURIComponent(arabWord)}" target="_blank" rel="noopener">${esc(toScript('Arabda'))} ↗</a></div>`
     : '';
 
